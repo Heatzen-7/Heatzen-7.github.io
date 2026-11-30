@@ -1,19 +1,19 @@
 {
  "items": [
   {
+   "sha": "37702bed1f87efd6526767f1c099aa299ee40e70",
+   "tanggal": "2026-12-01T05:29:18+07:00",
+   "kategori": "Projects",
+   "judul": "Halaman Projects diperbarui",
+   "url": "/projects/",
+   "ringkasan": ""
+  },
+  {
    "sha": "b35cb9b0ff741515ebfe96f1e83a2e315e6ff83b",
    "tanggal": "2026-11-30T01:50:12Z",
    "kategori": "Anime",
    "judul": "Daftar anime dan manga diperbarui",
    "url": "/anime-list/",
-   "ringkasan": ""
-  },
-  {
-   "sha": "63f8785934ced230f21752eb52992474403c94bd",
-   "tanggal": "2026-10-31T17:39:15+07:00",
-   "kategori": "Projects",
-   "judul": "Halaman Projects diperbarui",
-   "url": "/projects/",
    "ringkasan": ""
   },
   {
