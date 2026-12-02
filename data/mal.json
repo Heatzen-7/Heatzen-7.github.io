@@ -23,7 +23,7 @@
   {
    "id": 39995,
    "title": "Super Senko-san Time Episode 12",
-   "image": "https://cdn.myanimelist.net/images/anime/1861/101663.webp",
+   "image": "https://cdn.myanimelist.net/images/anime/1861/101663.jpg",
    "url": "https://myanimelist.net/anime/39995",
    "status": "completed",
    "score": 0,
@@ -33,7 +33,7 @@
   {
    "id": 28677,
    "title": "Yamada-kun to 7-nin no Majo",
-   "image": "https://cdn.myanimelist.net/images/anime/2/73700.jpg",
+   "image": "https://cdn.myanimelist.net/images/anime/2/73700.webp",
    "url": "https://myanimelist.net/anime/28677",
    "status": "completed",
    "score": 0,
@@ -43,7 +43,7 @@
   {
    "id": 6512,
    "title": "Nyan Koi!",
-   "image": "https://cdn.myanimelist.net/images/anime/10/18299.webp",
+   "image": "https://cdn.myanimelist.net/images/anime/10/18299.jpg",
    "url": "https://myanimelist.net/anime/6512",
    "status": "completed",
    "score": 0,
@@ -53,7 +53,7 @@
   {
    "id": 53439,
    "title": "Boushoku no Berserk",
-   "image": "https://cdn.myanimelist.net/images/anime/1951/138462.jpg",
+   "image": "https://cdn.myanimelist.net/images/anime/1951/138462.webp",
    "url": "https://myanimelist.net/anime/53439",
    "status": "completed",
    "score": 0,
@@ -83,7 +83,7 @@
   {
    "id": 34561,
    "title": "Re:Creators",
-   "image": "https://cdn.myanimelist.net/images/anime/11/85469.webp",
+   "image": "https://cdn.myanimelist.net/images/anime/11/85469.jpg",
    "url": "https://myanimelist.net/anime/34561",
    "status": "completed",
    "score": 0,
@@ -123,6 +123,16 @@
  ],
  "manga": [
   {
+   "id": 171310,
+   "title": "Haitatsusaki no Oneesan ga Kowasugiru",
+   "image": "https://cdn.myanimelist.net/images/manga/1/304504.jpg",
+   "url": "https://myanimelist.net/manga/171310",
+   "status": "reading",
+   "score": 0,
+   "progress": 0,
+   "total": 0
+  },
+  {
    "id": 197860,
    "title": "Futari wa Sekai to Kamiawanai",
    "image": "https://cdn.myanimelist.net/images/manga/2/351910.jpg",
@@ -135,7 +145,7 @@
   {
    "id": 139742,
    "title": "Tonari no Kuroki-san wa Nomu to Yabai",
-   "image": "https://cdn.myanimelist.net/images/manga/2/253219.webp",
+   "image": "https://cdn.myanimelist.net/images/manga/2/253219.jpg",
    "url": "https://myanimelist.net/manga/139742",
    "status": "completed",
    "score": 0,
@@ -195,7 +205,7 @@
   {
    "id": 144152,
    "title": "Otaku ni Yasashii Gal wa Inai!?",
-   "image": "https://cdn.myanimelist.net/images/manga/2/257957.jpg",
+   "image": "https://cdn.myanimelist.net/images/manga/2/257957.webp",
    "url": "https://myanimelist.net/manga/144152",
    "status": "reading",
    "score": 0,
@@ -205,7 +215,7 @@
   {
    "id": 147528,
    "title": "Jirai nan desu ka? Chihara-san",
-   "image": "https://cdn.myanimelist.net/images/manga/3/264972.webp",
+   "image": "https://cdn.myanimelist.net/images/manga/3/264972.jpg",
    "url": "https://myanimelist.net/manga/147528",
    "status": "reading",
    "score": 0,
@@ -231,16 +241,6 @@
    "score": 0,
    "progress": 152,
    "total": 152
-  },
-  {
-   "id": 162733,
-   "title": "Mairimashita! Iruma-kun: If Episode of Mafia",
-   "image": "https://cdn.myanimelist.net/images/manga/3/293165.jpg",
-   "url": "https://myanimelist.net/manga/162733",
-   "status": "reading",
-   "score": 0,
-   "progress": 0,
-   "total": 0
   }
  ]
 }
