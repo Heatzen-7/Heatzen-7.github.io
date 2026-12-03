@@ -1,6 +1,26 @@
 {
  "anime": [
   {
+   "id": 20847,
+   "title": "Seitokai Yakuindomo*",
+   "image": "https://cdn.myanimelist.net/images/anime/9/56941.jpg",
+   "url": "https://myanimelist.net/anime/20847",
+   "status": "completed",
+   "score": 0,
+   "progress": 13,
+   "total": 13
+  },
+  {
+   "id": 8675,
+   "title": "Seitokai Yakuindomo",
+   "image": "https://cdn.myanimelist.net/images/anime/4/75550.jpg",
+   "url": "https://myanimelist.net/anime/8675",
+   "status": "completed",
+   "score": 0,
+   "progress": 13,
+   "total": 13
+  },
+  {
    "id": 47158,
    "title": "Tomodachi no Imouto ga Ore ni dake Uzai",
    "image": "https://cdn.myanimelist.net/images/anime/1699/151694.webp",
@@ -23,7 +43,7 @@
   {
    "id": 39995,
    "title": "Super Senko-san Time Episode 12",
-   "image": "https://cdn.myanimelist.net/images/anime/1861/101663.jpg",
+   "image": "https://cdn.myanimelist.net/images/anime/1861/101663.webp",
    "url": "https://myanimelist.net/anime/39995",
    "status": "completed",
    "score": 0,
@@ -53,7 +73,7 @@
   {
    "id": 53439,
    "title": "Boushoku no Berserk",
-   "image": "https://cdn.myanimelist.net/images/anime/1951/138462.webp",
+   "image": "https://cdn.myanimelist.net/images/anime/1951/138462.jpg",
    "url": "https://myanimelist.net/anime/53439",
    "status": "completed",
    "score": 0,
@@ -99,26 +119,6 @@
    "score": 0,
    "progress": 12,
    "total": 12
-  },
-  {
-   "id": 15335,
-   "title": "Gintama Movie 2: Kanketsu-hen - Yorozuya yo Eien Nare",
-   "image": "https://cdn.myanimelist.net/images/anime/10/51723.jpg",
-   "url": "https://myanimelist.net/anime/15335",
-   "status": "completed",
-   "score": 0,
-   "progress": 1,
-   "total": 1
-  },
-  {
-   "id": 4224,
-   "title": "Toradora!",
-   "image": "https://cdn.myanimelist.net/images/anime/13/22128.webp",
-   "url": "https://myanimelist.net/anime/4224",
-   "status": "completed",
-   "score": 0,
-   "progress": 25,
-   "total": 25
   }
  ],
  "manga": [
@@ -135,7 +135,7 @@
   {
    "id": 197860,
    "title": "Futari wa Sekai to Kamiawanai",
-   "image": "https://cdn.myanimelist.net/images/manga/2/351910.jpg",
+   "image": "https://cdn.myanimelist.net/images/manga/2/351910.webp",
    "url": "https://myanimelist.net/manga/197860",
    "status": "reading",
    "score": 0,
@@ -205,7 +205,7 @@
   {
    "id": 144152,
    "title": "Otaku ni Yasashii Gal wa Inai!?",
-   "image": "https://cdn.myanimelist.net/images/manga/2/257957.webp",
+   "image": "https://cdn.myanimelist.net/images/manga/2/257957.jpg",
    "url": "https://myanimelist.net/manga/144152",
    "status": "reading",
    "score": 0,
@@ -235,7 +235,7 @@
   {
    "id": 122448,
    "title": "Kubo-san wa Mob wo Yurusanai",
-   "image": "https://cdn.myanimelist.net/images/manga/3/227284.webp",
+   "image": "https://cdn.myanimelist.net/images/manga/3/227284.jpg",
    "url": "https://myanimelist.net/manga/122448",
    "status": "completed",
    "score": 0,
