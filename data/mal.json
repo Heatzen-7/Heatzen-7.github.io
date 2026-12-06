@@ -13,7 +13,7 @@
   {
    "id": 8675,
    "title": "Seitokai Yakuindomo",
-   "image": "https://cdn.myanimelist.net/images/anime/4/75550.jpg",
+   "image": "https://cdn.myanimelist.net/images/anime/4/75550.webp",
    "url": "https://myanimelist.net/anime/8675",
    "status": "completed",
    "score": 0,
@@ -33,7 +33,7 @@
   {
    "id": 16353,
    "title": "Love Lab",
-   "image": "https://cdn.myanimelist.net/images/anime/1900/147887.webp",
+   "image": "https://cdn.myanimelist.net/images/anime/1900/147887.jpg",
    "url": "https://myanimelist.net/anime/16353",
    "status": "completed",
    "score": 0,
@@ -43,7 +43,7 @@
   {
    "id": 39995,
    "title": "Super Senko-san Time Episode 12",
-   "image": "https://cdn.myanimelist.net/images/anime/1861/101663.webp",
+   "image": "https://cdn.myanimelist.net/images/anime/1861/101663.jpg",
    "url": "https://myanimelist.net/anime/39995",
    "status": "completed",
    "score": 0,
@@ -73,7 +73,7 @@
   {
    "id": 53439,
    "title": "Boushoku no Berserk",
-   "image": "https://cdn.myanimelist.net/images/anime/1951/138462.jpg",
+   "image": "https://cdn.myanimelist.net/images/anime/1951/138462.webp",
    "url": "https://myanimelist.net/anime/53439",
    "status": "completed",
    "score": 0,
@@ -103,7 +103,7 @@
   {
    "id": 34561,
    "title": "Re:Creators",
-   "image": "https://cdn.myanimelist.net/images/anime/11/85469.jpg",
+   "image": "https://cdn.myanimelist.net/images/anime/11/85469.webp",
    "url": "https://myanimelist.net/anime/34561",
    "status": "completed",
    "score": 0,
@@ -113,7 +113,7 @@
   {
    "id": 49470,
    "title": "Mamahaha no Tsurego ga Motokano datta",
-   "image": "https://cdn.myanimelist.net/images/anime/1708/123281.webp",
+   "image": "https://cdn.myanimelist.net/images/anime/1708/123281.jpg",
    "url": "https://myanimelist.net/anime/49470",
    "status": "completed",
    "score": 0,
@@ -122,6 +122,16 @@
   }
  ],
  "manga": [
+  {
+   "id": 156725,
+   "title": "Jimoto no Ijimekko-tachi ni Shikaeshi Shiyou to Shitara, Betsu no Tatakai ga Hajimatta.",
+   "image": "https://cdn.myanimelist.net/images/manga/1/286352.jpg",
+   "url": "https://myanimelist.net/manga/156725",
+   "status": "reading",
+   "score": 0,
+   "progress": 0,
+   "total": 0
+  },
   {
    "id": 196505,
    "title": "Yowakute Kawaii Kimi ga Suki",
@@ -155,7 +165,7 @@
   {
    "id": 139742,
    "title": "Tonari no Kuroki-san wa Nomu to Yabai",
-   "image": "https://cdn.myanimelist.net/images/manga/2/253219.jpg",
+   "image": "https://cdn.myanimelist.net/images/manga/2/253219.webp",
    "url": "https://myanimelist.net/manga/139742",
    "status": "completed",
    "score": 0,
@@ -195,7 +205,7 @@
   {
    "id": 142433,
    "title": "Kisaragi-san wa Gankoukeiki",
-   "image": "https://cdn.myanimelist.net/images/manga/1/257680.webp",
+   "image": "https://cdn.myanimelist.net/images/manga/1/257680.jpg",
    "url": "https://myanimelist.net/manga/142433",
    "status": "completed",
    "score": 0,
@@ -205,7 +215,7 @@
   {
    "id": 35003,
    "title": "Yamada-kun to 7-nin no Majo",
-   "image": "https://cdn.myanimelist.net/images/manga/1/191685.webp",
+   "image": "https://cdn.myanimelist.net/images/manga/1/191685.jpg",
    "url": "https://myanimelist.net/manga/35003",
    "status": "reading",
    "score": 0,
@@ -215,7 +225,7 @@
   {
    "id": 144152,
    "title": "Otaku ni Yasashii Gal wa Inai!?",
-   "image": "https://cdn.myanimelist.net/images/manga/2/257957.webp",
+   "image": "https://cdn.myanimelist.net/images/manga/2/257957.jpg",
    "url": "https://myanimelist.net/manga/144152",
    "status": "reading",
    "score": 0,
@@ -227,16 +237,6 @@
    "title": "Jirai nan desu ka? Chihara-san",
    "image": "https://cdn.myanimelist.net/images/manga/3/264972.jpg",
    "url": "https://myanimelist.net/manga/147528",
-   "status": "reading",
-   "score": 0,
-   "progress": 0,
-   "total": 0
-  },
-  {
-   "id": 173243,
-   "title": "Momose Akira no Hatsukoi Hatanchuu.",
-   "image": "https://cdn.myanimelist.net/images/manga/3/316683.jpg",
-   "url": "https://myanimelist.net/manga/173243",
    "status": "reading",
    "score": 0,
    "progress": 0,
