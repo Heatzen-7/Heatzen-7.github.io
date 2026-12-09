@@ -3,7 +3,7 @@
   {
    "id": 20847,
    "title": "Seitokai Yakuindomo*",
-   "image": "https://cdn.myanimelist.net/images/anime/9/56941.jpg",
+   "image": "https://cdn.myanimelist.net/images/anime/9/56941.webp",
    "url": "https://myanimelist.net/anime/20847",
    "status": "completed",
    "score": 0,
@@ -23,7 +23,7 @@
   {
    "id": 47158,
    "title": "Tomodachi no Imouto ga Ore ni dake Uzai",
-   "image": "https://cdn.myanimelist.net/images/anime/1699/151694.webp",
+   "image": "https://cdn.myanimelist.net/images/anime/1699/151694.jpg",
    "url": "https://myanimelist.net/anime/47158",
    "status": "completed",
    "score": 0,
@@ -73,7 +73,7 @@
   {
    "id": 53439,
    "title": "Boushoku no Berserk",
-   "image": "https://cdn.myanimelist.net/images/anime/1951/138462.jpg",
+   "image": "https://cdn.myanimelist.net/images/anime/1951/138462.webp",
    "url": "https://myanimelist.net/anime/53439",
    "status": "completed",
    "score": 0,
@@ -83,7 +83,7 @@
   {
    "id": 52482,
    "title": "Sasaki to Pii-chan",
-   "image": "https://cdn.myanimelist.net/images/anime/1624/139672.webp",
+   "image": "https://cdn.myanimelist.net/images/anime/1624/139672.jpg",
    "url": "https://myanimelist.net/anime/52482",
    "status": "completed",
    "score": 0,
@@ -93,7 +93,7 @@
   {
    "id": 60310,
    "title": "Mairimashita! Iruma-kun 4th Season",
-   "image": "https://cdn.myanimelist.net/images/anime/1434/154048.webp",
+   "image": "https://cdn.myanimelist.net/images/anime/1434/154048.jpg",
    "url": "https://myanimelist.net/anime/60310",
    "status": "completed",
    "score": 0,
@@ -113,7 +113,7 @@
   {
    "id": 49470,
    "title": "Mamahaha no Tsurego ga Motokano datta",
-   "image": "https://cdn.myanimelist.net/images/anime/1708/123281.jpg",
+   "image": "https://cdn.myanimelist.net/images/anime/1708/123281.webp",
    "url": "https://myanimelist.net/anime/49470",
    "status": "completed",
    "score": 0,
@@ -122,6 +122,16 @@
   }
  ],
  "manga": [
+  {
+   "id": 187839,
+   "title": "Kurokami Seiso no Reikoku Bishoujo wo Tasuketara, Ore to Futarikiri no Toki dake Dereru You ni Natta Ken",
+   "image": "https://cdn.myanimelist.net/images/manga/3/341226.jpg",
+   "url": "https://myanimelist.net/manga/187839",
+   "status": "reading",
+   "score": 0,
+   "progress": 0,
+   "total": 0
+  },
   {
    "id": 156725,
    "title": "Jimoto no Ijimekko-tachi ni Shikaeshi Shiyou to Shitara, Betsu no Tatakai ga Hajimatta.",
@@ -175,7 +185,7 @@
   {
    "id": 184643,
    "title": "Janome-san wa Hohoemitai!",
-   "image": "https://cdn.myanimelist.net/images/manga/2/343682.jpg",
+   "image": "https://cdn.myanimelist.net/images/manga/2/343682.webp",
    "url": "https://myanimelist.net/manga/184643",
    "status": "reading",
    "score": 0,
@@ -227,16 +237,6 @@
    "title": "Otaku ni Yasashii Gal wa Inai!?",
    "image": "https://cdn.myanimelist.net/images/manga/2/257957.jpg",
    "url": "https://myanimelist.net/manga/144152",
-   "status": "reading",
-   "score": 0,
-   "progress": 0,
-   "total": 0
-  },
-  {
-   "id": 147528,
-   "title": "Jirai nan desu ka? Chihara-san",
-   "image": "https://cdn.myanimelist.net/images/manga/3/264972.jpg",
-   "url": "https://myanimelist.net/manga/147528",
    "status": "reading",
    "score": 0,
    "progress": 0,
