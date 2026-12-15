@@ -1,9 +1,19 @@
 {
  "anime": [
   {
+   "id": 51711,
+   "title": "Hyouken no Majutsushi ga Sekai wo Suberu",
+   "image": "https://cdn.myanimelist.net/images/anime/1049/131580.jpg",
+   "url": "https://myanimelist.net/anime/51711",
+   "status": "completed",
+   "score": 0,
+   "progress": 12,
+   "total": 12
+  },
+  {
    "id": 20847,
    "title": "Seitokai Yakuindomo*",
-   "image": "https://cdn.myanimelist.net/images/anime/9/56941.jpg",
+   "image": "https://cdn.myanimelist.net/images/anime/9/56941.webp",
    "url": "https://myanimelist.net/anime/20847",
    "status": "completed",
    "score": 0,
@@ -43,7 +53,7 @@
   {
    "id": 39995,
    "title": "Super Senko-san Time Episode 12",
-   "image": "https://cdn.myanimelist.net/images/anime/1861/101663.jpg",
+   "image": "https://cdn.myanimelist.net/images/anime/1861/101663.webp",
    "url": "https://myanimelist.net/anime/39995",
    "status": "completed",
    "score": 0,
@@ -73,7 +83,7 @@
   {
    "id": 53439,
    "title": "Boushoku no Berserk",
-   "image": "https://cdn.myanimelist.net/images/anime/1951/138462.webp",
+   "image": "https://cdn.myanimelist.net/images/anime/1951/138462.jpg",
    "url": "https://myanimelist.net/anime/53439",
    "status": "completed",
    "score": 0,
@@ -109,16 +119,6 @@
    "score": 0,
    "progress": 22,
    "total": 22
-  },
-  {
-   "id": 49470,
-   "title": "Mamahaha no Tsurego ga Motokano datta",
-   "image": "https://cdn.myanimelist.net/images/anime/1708/123281.jpg",
-   "url": "https://myanimelist.net/anime/49470",
-   "status": "completed",
-   "score": 0,
-   "progress": 12,
-   "total": 12
   }
  ],
  "manga": [
@@ -185,7 +185,7 @@
   {
    "id": 184643,
    "title": "Janome-san wa Hohoemitai!",
-   "image": "https://cdn.myanimelist.net/images/manga/2/343682.jpg",
+   "image": "https://cdn.myanimelist.net/images/manga/2/343682.webp",
    "url": "https://myanimelist.net/manga/184643",
    "status": "reading",
    "score": 0,
@@ -235,7 +235,7 @@
   {
    "id": 144152,
    "title": "Otaku ni Yasashii Gal wa Inai!?",
-   "image": "https://cdn.myanimelist.net/images/manga/2/257957.webp",
+   "image": "https://cdn.myanimelist.net/images/manga/2/257957.jpg",
    "url": "https://myanimelist.net/manga/144152",
    "status": "reading",
    "score": 0,
