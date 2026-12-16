@@ -53,7 +53,7 @@
   {
    "id": 39995,
    "title": "Super Senko-san Time Episode 12",
-   "image": "https://cdn.myanimelist.net/images/anime/1861/101663.webp",
+   "image": "https://cdn.myanimelist.net/images/anime/1861/101663.jpg",
    "url": "https://myanimelist.net/anime/39995",
    "status": "completed",
    "score": 0,
@@ -63,7 +63,7 @@
   {
    "id": 28677,
    "title": "Yamada-kun to 7-nin no Majo",
-   "image": "https://cdn.myanimelist.net/images/anime/2/73700.jpg",
+   "image": "https://cdn.myanimelist.net/images/anime/2/73700.webp",
    "url": "https://myanimelist.net/anime/28677",
    "status": "completed",
    "score": 0,
@@ -122,6 +122,16 @@
   }
  ],
  "manga": [
+  {
+   "id": 149973,
+   "title": "Seitokai ni mo Ana wa Aru!",
+   "image": "https://cdn.myanimelist.net/images/manga/1/268631.jpg",
+   "url": "https://myanimelist.net/manga/149973",
+   "status": "reading",
+   "score": 0,
+   "progress": 0,
+   "total": 0
+  },
   {
    "id": 187839,
    "title": "Kurokami Seiso no Reikoku Bishoujo wo Tasuketara, Ore to Futarikiri no Toki dake Dereru You ni Natta Ken",
@@ -185,7 +195,7 @@
   {
    "id": 184643,
    "title": "Janome-san wa Hohoemitai!",
-   "image": "https://cdn.myanimelist.net/images/manga/2/343682.webp",
+   "image": "https://cdn.myanimelist.net/images/manga/2/343682.jpg",
    "url": "https://myanimelist.net/manga/184643",
    "status": "reading",
    "score": 0,
@@ -231,16 +241,6 @@
    "score": 0,
    "progress": 0,
    "total": 246
-  },
-  {
-   "id": 144152,
-   "title": "Otaku ni Yasashii Gal wa Inai!?",
-   "image": "https://cdn.myanimelist.net/images/manga/2/257957.jpg",
-   "url": "https://myanimelist.net/manga/144152",
-   "status": "reading",
-   "score": 0,
-   "progress": 0,
-   "total": 0
   }
  ]
 }
