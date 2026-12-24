@@ -1,0 +1,2184 @@
+[
+ {
+  "id": "TWK-0031",
+  "paket": 2,
+  "subtes": "TWK",
+  "materi": "Nasionalisme",
+  "level": "HOTS",
+  "soal": "Tim menolak mempelajari sistem transportasi negara lain karena “bangsa kita pasti lebih tahu”. Penilaian paling tepat …",
+  "opsi": {
+   "A": "Sikap itu tepat asalkan dinyatakan atas nama persatuan",
+   "B": "Negara lain boleh ditiru seluruhnya tanpa penyesuaian",
+   "C": "Kebanggaan itu keliru arah bila menutup pelajaran yang dapat disesuaikan bagi kepentingan bangsa",
+   "D": "Urusan teknis tidak pernah berhubungan dengan nasionalisme, sebab kebanggaan nasional mensyaratkan seluruh solusi lahir di dalam negeri",
+   "E": "Sikap itu tepat karena meniru selalu menghapus identitas"
+  },
+  "pembahasan": "Nasionalisme terbuka, chauvinisme menutup diri.",
+  "kunci": "C"
+ },
+ {
+  "id": "TWK-0032",
+  "paket": 2,
+  "subtes": "TWK",
+  "materi": "Nasionalisme",
+  "level": "HOTS",
+  "soal": "Warganet memprotes pengiriman tim SAR ke negara lain karena “bukan urusan bangsa kita”. Argumen balasan yang paling berdasar …",
+  "opsi": {
+   "A": "Bantuan itu otomatis menjadikan negara penerima sekutu militer",
+   "B": "Nasionalisme hanya berlaku pada masa perang",
+   "C": "Kepentingan nasional tidak boleh dipertimbangkan dalam diplomasi tanpa memperhitungkan kemampuan keuangan negara",
+   "D": "Pembukaan UUD 1945 memuat peran ikut melaksanakan ketertiban dunia",
+   "E": "Semua anggaran negara wajib dibagi rata dengan negara tetangga"
+  },
+  "pembahasan": "Alinea keempat Pembukaan.",
+  "kunci": "D"
+ },
+ {
+  "id": "TWK-0033",
+  "paket": 2,
+  "subtes": "TWK",
+  "materi": "Nasionalisme",
+  "level": "HOTS",
+  "soal": "Peneliti Indonesia di luar negeri belum dapat pulang. Wujud nasionalisme yang paling berdampak …",
+  "opsi": {
+   "A": "Menyatakan bahwa bangsa lain tidak layak dipercaya disertai ajakan agar diaspora lain melakukan hal serupa",
+   "B": "Menunggu pensiun untuk mulai berkontribusi",
+   "C": "Mengirim data riset milik lembaganya tanpa izin",
+   "D": "Mengunggah foto bendera setiap hari besar",
+   "E": "Membimbing periset dalam negeri dan membuka akses kolaborasi yang sah"
+  },
+  "pembahasan": "Kontribusi tidak dibatasi lokasi, tetapi tetap taat aturan.",
+  "kunci": "E"
+ },
+ {
+  "id": "TWK-0034",
+  "paket": 2,
+  "subtes": "TWK",
+  "materi": "Nasionalisme",
+  "level": "HOTS",
+  "soal": "Sebuah usaha memberi lapangan kerja tetapi membuang limbah ke sungai adat. Sikap yang paling mencerminkan cinta tanah air …",
+  "opsi": {
+   "A": "Mendorong penegakan aturan limbah sambil mencari cara usaha tetap berjalan bersih",
+   "B": "Memindahkan warga adat ke tempat lain",
+   "C": "Mengimbau warga membeli air kemasan",
+   "D": "Membiarkan karena pertumbuhan ekonomi selalu didahulukan selama usaha itu masih membayar pajak daerah",
+   "E": "Merusak fasilitas usaha agar pembuangan berhenti"
+  },
+  "pembahasan": "Tanah air dijaga tanpa mengabaikan hukum dan kesejahteraan.",
+  "kunci": "A"
+ },
+ {
+  "id": "TWK-0035",
+  "paket": 2,
+  "subtes": "TWK",
+  "materi": "Nasionalisme",
+  "level": "HOTS",
+  "soal": "Politik Etis bertujuan terbatas bagi pemerintah kolonial, tetapi turut mengubah perjuangan. Penjelasan paling tepat …",
+  "opsi": {
+   "A": "Irigasi membuat seluruh rakyat menjadi anggota parlemen melalui sekolah yang didirikan untuk pegawai rendahan",
+   "B": "Kolonial sengaja merancang kemerdekaan penuh sejak awal",
+   "C": "Perlawanan bersenjata dilarang oleh organisasi pemuda",
+   "D": "Transmigrasi menghasilkan teks Sumpah Pemuda",
+   "E": "Perluasan pendidikan melahirkan kaum terpelajar yang membangun organisasi modern"
+  },
+  "pembahasan": "Elite terdidik menjadi motor organisasi.",
+  "kunci": "E"
+ },
+ {
+  "id": "TWK-0036",
+  "paket": 2,
+  "subtes": "TWK",
+  "materi": "Nasionalisme",
+  "level": "MOTS",
+  "soal": "Perbedaan mendasar pergerakan sesudah 1908 dibanding banyak perlawanan sebelumnya …",
+  "opsi": {
+   "A": "Seluruhnya dipimpin raja dengan senjata tradisional",
+   "B": "Mengandalkan bantuan militer negara asing",
+   "C": "Diorganisasi secara modern dengan kesadaran yang makin melampaui kedaerahan",
+   "D": "Hanya berlangsung di luar wilayah Nusantara",
+   "E": "Tidak lagi memiliki tujuan memperbaiki nasib rakyat"
+  },
+  "pembahasan": "Organisasi dan wawasan kebangsaan.",
+  "kunci": "C"
+ },
+ {
+  "id": "TWK-0037",
+  "paket": 2,
+  "subtes": "TWK",
+  "materi": "Integritas",
+  "level": "HOTS",
+  "soal": "Kepala seksi melarang rapat molor, tetapi rapatnya sendiri selalu lewat waktu. Dampak integritas paling serius …",
+  "opsi": {
+   "A": "Anggota harus membawa jam sendiri",
+   "B": "Notulen menjadi lebih panjang daripada biasanya sehingga memperlambat penyebaran hasil rapat",
+   "C": "Ruang rapat tidak dapat dipakai unit lain",
+   "D": "Agenda perlu dicetak dua kali",
+   "E": "Aturan kehilangan wibawa karena ucapan dan teladan tidak selaras"
+  },
+  "pembahasan": "Konsistensi pemimpin membentuk budaya.",
+  "kunci": "E"
+ },
+ {
+  "id": "TWK-0038",
+  "paket": 2,
+  "subtes": "TWK",
+  "materi": "Integritas",
+  "level": "HOTS",
+  "soal": "Anda terlanjur menjanjikan bantuan data ke unit lain, lalu tahu data itu baru tersedia bulan depan. Tindakan paling berintegritas …",
+  "opsi": {
+   "A": "Menyalahkan unit penyedia data dalam rapat",
+   "B": "Segera memberi tahu keadaan sebenarnya beserta apa yang masih dapat dibantu",
+   "C": "Diam sampai mereka menagih pada hari yang dijanjikan",
+   "D": "Mengirim angka perkiraan seolah data final",
+   "E": "Membatalkan janji tanpa penjelasan"
+  },
+  "pembahasan": "Jujur sejak dini memberi pihak lain ruang menyesuaikan.",
+  "kunci": "B"
+ },
+ {
+  "id": "TWK-0039",
+  "paket": 2,
+  "subtes": "TWK",
+  "materi": "Integritas",
+  "level": "MOTS",
+  "soal": "Kendaraan dinas searah dengan lokasi pesta keluarga pada hari libur. Alasan paling tepat tidak memakainya …",
+  "opsi": {
+   "A": "Warna pelatnya kurang cocok untuk acara keluarga",
+   "B": "Fasilitas negara diperuntukkan bagi tugas, bukan karena searah atau hemat",
+   "C": "Kendaraan hanya boleh dipakai pimpinan tertinggi",
+   "D": "Pemakaian boleh asalkan tidak ada yang melihat",
+   "E": "Bahan bakar pribadi membuat pemakaian otomatis sah"
+  },
+  "pembahasan": "Peruntukan fasilitas melekat pada tugas.",
+  "kunci": "B"
+ },
+ {
+  "id": "TWK-0040",
+  "paket": 2,
+  "subtes": "TWK",
+  "materi": "Integritas",
+  "level": "HOTS",
+  "soal": "Naskah kebijakan Anda memakai analisis mantan rekan yang belum pernah dipublikasikan. Sebaiknya …",
+  "opsi": {
+   "A": "Mengubah susunan kalimat agar tidak terlacak",
+   "B": "Meminta izin bila perlu dan mencantumkan sumbangannya secara jelas",
+   "C": "Menyebutnya sebagai hasil diskusi tanpa nama",
+   "D": "Menghapus data pendukung tetapi mempertahankan analisis sambil menambahkan data baru di beberapa bagian",
+   "E": "Memakainya karena ia sudah pindah instansi"
+  },
+  "pembahasan": "Kejujuran intelektual.",
+  "kunci": "B"
+ },
+ {
+  "id": "TWK-0041",
+  "paket": 2,
+  "subtes": "TWK",
+  "materi": "Integritas",
+  "level": "HOTS",
+  "soal": "Biaya penginapan lebih murah daripada pagu. Rekan menyarankan kuitansi disamakan dengan pagu. Cacat utama saran itu …",
+  "opsi": {
+   "A": "Penginapan murah tidak boleh dipakai pegawai dan kerap ditolak saat proses verifikasi keuangan",
+   "B": "Pagu hanya berlaku untuk pejabat",
+   "C": "Kuitansi tulisan tangan sulit dibaca auditor",
+   "D": "Pagu adalah batas tertinggi, bukan hak untuk mengklaim biaya yang tidak terjadi",
+   "E": "Selisihnya seharusnya dibagi kepada tim"
+  },
+  "pembahasan": "Klaim harus sesuai pengeluaran nyata sesuai ketentuan.",
+  "kunci": "D"
+ },
+ {
+  "id": "TWK-0042",
+  "paket": 2,
+  "subtes": "TWK",
+  "materi": "Integritas",
+  "level": "HOTS",
+  "soal": "Tim sepakat membuang jawaban responden yang tidak puas agar skor survei layanan naik. Keberatan paling mendasar …",
+  "opsi": {
+   "A": "Hasilnya menyesatkan keputusan karena data dipilih untuk mendukung kesan yang diinginkan",
+   "B": "Jumlah responden berkurang sehingga grafik laporan menjadi kurang menarik untuk dipresentasikan",
+   "C": "Skor tinggi akan membuat target tahun berikutnya lebih sulit dicapai oleh tim",
+   "D": "Penghapusan baru boleh dilakukan setelah seluruh anggota tim menandatangani kesepakatan",
+   "E": "Responden yang tidak puas seharusnya diminta mengisi ulang sampai merasa puas"
+  },
+  "pembahasan": "Kejujuran data adalah dasar perbaikan layanan.",
+  "kunci": "A"
+ },
+ {
+  "id": "TWK-0043",
+  "paket": 2,
+  "subtes": "TWK",
+  "materi": "Bela Negara",
+  "level": "HOTS",
+  "soal": "Gelombang disinformasi terkoordinasi berlangsung bersamaan dengan pelanggaran wilayah oleh pasukan asing. Menurut UU 23/2019, kombinasi ini paling tepat disebut ancaman …",
+  "opsi": {
+   "A": "nonmiliter murni",
+   "B": "hibrida",
+   "C": "militer murni",
+   "D": "administratif",
+   "E": "alamiah"
+  },
+  "pembahasan": "Ancaman hibrida memadukan unsur militer dan nonmiliter.",
+  "kunci": "B"
+ },
+ {
+  "id": "TWK-0044",
+  "paket": 2,
+  "subtes": "TWK",
+  "materi": "Bela Negara",
+  "level": "HOTS",
+  "soal": "Seorang pegawai swasta diminta atasannya dipaksa mendaftar Komponen Cadangan. Menurut UU 23/2019, keikutsertaan warga negara bersifat …",
+  "opsi": {
+   "A": "wajib bila ditunjuk perusahaan",
+   "B": "sukarela dengan persyaratan dan seleksi",
+   "C": "wajib bagi semua pegawai swasta",
+   "D": "seumur hidup tanpa pelatihan",
+   "E": "otomatis sejak usia 17 tahun"
+  },
+  "pembahasan": "Komponen Cadangan bagi warga negara bersifat sukarela.",
+  "kunci": "B"
+ },
+ {
+  "id": "TWK-0045",
+  "paket": 2,
+  "subtes": "TWK",
+  "materi": "Bela Negara",
+  "level": "HOTS",
+  "soal": "Kenalan dari lembaga asing meminta peta infrastruktur terbatas “untuk riset”. Tindakan bela negara yang tepat …",
+  "opsi": {
+   "A": "Tidak memberikan dan mengarahkan permintaan ke prosedur resmi",
+   "B": "Memberikan versi lengkap agar riset akurat",
+   "C": "Memberi sebagian tanpa memberi tahu siapa pun",
+   "D": "Menukarnya dengan data milik lembaga itu",
+   "E": "Mengirim lewat surel pribadi agar tidak membebani kantor setelah ia menyatakan tujuan risetnya secara tertulis"
+  },
+  "pembahasan": "Informasi terbatas hanya keluar lewat kewenangan.",
+  "kunci": "A"
+ },
+ {
+  "id": "TWK-0046",
+  "paket": 2,
+  "subtes": "TWK",
+  "materi": "Bela Negara",
+  "level": "HOTS",
+  "soal": "Desa bergantung pada satu pasokan pangan dari luar. Program yang paling menguatkan daya tahan nasional dari tingkat desa …",
+  "opsi": {
+   "A": "Mengadakan lomba poster tahunan saja",
+   "B": "Melarang seluruh perdagangan antardaerah dengan pengawasan agar harga tidak naik",
+   "C": "Menimbun beras di rumah aparat",
+   "D": "Menunggu bantuan saat krisis datang",
+   "E": "Diversifikasi produksi lokal, cadangan pangan, dan kelembagaan warga"
+  },
+  "pembahasan": "Ketahanan dibangun sebelum krisis.",
+  "kunci": "E"
+ },
+ {
+  "id": "TWK-0047",
+  "paket": 2,
+  "subtes": "TWK",
+  "materi": "Bela Negara",
+  "level": "MOTS",
+  "soal": "“Membela negara hanya kewajiban, jadi warga tidak punya hak terlibat.” Koreksi menurut Pasal 27 ayat (3) …",
+  "opsi": {
+   "A": "Keikutsertaan warga bersifat hak tanpa kewajiban",
+   "B": "Pasal itu mengatur pembagian wilayah provinsi",
+   "C": "Pembelaan negara hanya hak anggota TNI",
+   "D": "Upaya itu hanya berlaku bagi pria dewasa",
+   "E": "Setiap warga negara berhak dan wajib ikut serta dalam upaya pembelaan negara"
+  },
+  "pembahasan": "Berhak dan wajib.",
+  "kunci": "E"
+ },
+ {
+  "id": "TWK-0048",
+  "paket": 2,
+  "subtes": "TWK",
+  "materi": "Bela Negara",
+  "level": "HOTS",
+  "soal": "Bidan diminta bertugas di pulau terpencil. Pertimbangan yang paling sejalan dengan bela negara …",
+  "opsi": {
+   "A": "Menerima lalu jarang hadir di tempat tugas",
+   "B": "Menerima penugasan sah sambil menyampaikan kebutuhan keselamatan dan sarana layanan",
+   "C": "Meminta rekan junior menggantikan diam-diam",
+   "D": "Hanya berangkat bila diliput media",
+   "E": "Menolak karena bela negara hanya dilakukan dengan senjata"
+  },
+  "pembahasan": "Rela berkorban yang bertanggung jawab.",
+  "kunci": "B"
+ },
+ {
+  "id": "TWK-0049",
+  "paket": 2,
+  "subtes": "TWK",
+  "materi": "Empat Konsensus",
+  "level": "HOTS",
+  "soal": "Dua sekolah mendapat dana perbaikan sama besar, padahal satu rusak berat dan satu ringan. Perbaikan menurut sila kelima …",
+  "opsi": {
+   "A": "Pertahankan sama rata karena adil berarti identik agar kedua sekolah merasa diperlakukan setara",
+   "B": "Berikan semua ke sekolah dengan murid terbanyak",
+   "C": "Tunda sampai kedua sekolah sama rusaknya",
+   "D": "Undi agar tidak ada tuduhan memihak",
+   "E": "Alokasikan sesuai tingkat kebutuhan dengan kriteria terbuka"
+  },
+  "pembahasan": "Keadilan sosial bersifat proporsional.",
+  "kunci": "E"
+ },
+ {
+  "id": "TWK-0050",
+  "paket": 2,
+  "subtes": "TWK",
+  "materi": "Empat Konsensus",
+  "level": "HOTS",
+  "soal": "Contoh yang tepat mencerminkan Pancasila sebagai ideologi terbuka …",
+  "opsi": {
+   "A": "Semua ideologi asing diterima tanpa saringan",
+   "B": "Nilai praktis tidak boleh berubah sama sekali",
+   "C": "Sila dapat diganti setiap pergantian pemerintahan mengikuti program politik yang sedang berkuasa",
+   "D": "Penafsiran ditutup sejak 1945",
+   "E": "Penerapan nilai dasarnya disesuaikan dengan tantangan baru tanpa mengganti nilai itu"
+  },
+  "pembahasan": "Nilai dasar tetap, penjabaran dinamis.",
+  "kunci": "E"
+ },
+ {
+  "id": "TWK-0051",
+  "paket": 2,
+  "subtes": "TWK",
+  "materi": "Empat Konsensus",
+  "level": "HOTS",
+  "soal": "Petugas menyita gerobak pedagang tanpa dasar aturan, demi kerapian kota. Prinsip konstitusi yang paling dilanggar …",
+  "opsi": {
+   "A": "Presiden memegang kekuasaan pemerintahan",
+   "B": "Indonesia adalah negara hukum",
+   "C": "Kedaulatan wilayah meliputi laut",
+   "D": "Bahasa negara ialah bahasa Indonesia",
+   "E": "Bendera negara adalah Sang Merah Putih"
+  },
+  "pembahasan": "Pasal 1 ayat (3).",
+  "kunci": "B"
+ },
+ {
+  "id": "TWK-0052",
+  "paket": 2,
+  "subtes": "TWK",
+  "materi": "Empat Konsensus",
+  "level": "HOTS",
+  "soal": "Sebuah provinsi ingin membuka sendiri hubungan diplomatik resmi dengan negara lain. Analisisnya …",
+  "opsi": {
+   "A": "Dapat, asalkan disetujui DPRD provinsi",
+   "B": "Dapat, karena otonomi meliputi semua urusan dan dilaporkan kepada kementerian setelah berjalan",
+   "C": "Tidak dapat hanya pada masa darurat",
+   "D": "Tidak dapat, sebab politik luar negeri adalah urusan pemerintah pusat",
+   "E": "Dapat bila gubernur dipilih langsung"
+  },
+  "pembahasan": "Politik luar negeri termasuk urusan absolut.",
+  "kunci": "D"
+ },
+ {
+  "id": "TWK-0053",
+  "paket": 2,
+  "subtes": "TWK",
+  "materi": "Empat Konsensus",
+  "level": "HOTS",
+  "soal": "DPR berpendapat Presiden melakukan pelanggaran berat. Sebelum usul pemberhentian diajukan ke MPR, pendapat itu harus …",
+  "opsi": {
+   "A": "dinilai Komisi Yudisial",
+   "B": "disetujui Dewan Perwakilan Daerah",
+   "C": "diputus melalui referendum",
+   "D": "diperiksa, diadili, dan diputus Mahkamah Konstitusi",
+   "E": "disahkan Mahkamah Agung melalui kasasi"
+  },
+  "pembahasan": "Pasal 7B.",
+  "kunci": "D"
+ },
+ {
+  "id": "TWK-0054",
+  "paket": 2,
+  "subtes": "TWK",
+  "materi": "Empat Konsensus",
+  "level": "HOTS",
+  "soal": "Sumber air yang menentukan hajat hidup warga hendak diserahkan penuh kepada satu pihak tanpa kendali negara. Keberatan konstitusional utamanya …",
+  "opsi": {
+   "A": "Air hanya boleh dikelola pemerintah desa",
+   "B": "Setiap usaha swasta dilarang di Indonesia termasuk usaha kecil yang memakai air sumur",
+   "C": "Pengelolaan air termasuk urusan peradilan",
+   "D": "Bumi, air, dan kekayaan alam dikuasai negara untuk sebesar-besar kemakmuran rakyat",
+   "E": "Kontrak apa pun harus disetujui MPR"
+  },
+  "pembahasan": "Pasal 33.",
+  "kunci": "D"
+ },
+ {
+  "id": "TWK-0055",
+  "paket": 2,
+  "subtes": "TWK",
+  "materi": "Bahasa Indonesia",
+  "level": "HOTS",
+  "soal": "“Antrean daring memangkas waktu tunggu. Namun, warga tanpa gawai justru tersisih. Karena itu, loket bantuan perlu disediakan.” Gagasan utamanya …",
+  "opsi": {
+   "A": "Warga wajib membeli gawai",
+   "B": "Waktu tunggu tidak pernah berubah",
+   "C": "Antrean daring harus dihapus seluruhnya",
+   "D": "Loket bantuan menyebabkan antrean",
+   "E": "Antrean daring perlu dilengkapi bantuan agar semua warga terlayani"
+  },
+  "pembahasan": "Simpulan paragraf memuat gagasan utama.",
+  "kunci": "E"
+ },
+ {
+  "id": "TWK-0056",
+  "paket": 2,
+  "subtes": "TWK",
+  "materi": "Bahasa Indonesia",
+  "level": "MOTS",
+  "soal": "“Anggaran unit dipangkas. …, jumlah layanan tetap ditargetkan naik.” Konjungsi yang tepat …",
+  "opsi": {
+   "A": "Meskipun demikian",
+   "B": "Oleh karena itu",
+   "C": "Selain itu",
+   "D": "Dengan demikian",
+   "E": "Sebaliknya daripada"
+  },
+  "pembahasan": "Hubungan pertentangan konsesif.",
+  "kunci": "A"
+ },
+ {
+  "id": "TWK-0057",
+  "paket": 2,
+  "subtes": "TWK",
+  "materi": "Bahasa Indonesia",
+  "level": "MOTS",
+  "soal": "Kalimat yang seluruh katanya baku …",
+  "opsi": {
+   "A": "Analisis risiko itu dikirim ke apotek sesuai jadual.",
+   "B": "Analisa risiko itu dikirim ke apotek sesuai jadwal.",
+   "C": "Analisis resiko itu dikirim ke apotek sesuai jadwal.",
+   "D": "Analisis risiko itu dikirim ke apotek sesuai jadwal.",
+   "E": "Analisis risiko itu dikirim ke apotik sesuai jadwal."
+  },
+  "pembahasan": "Analisis, risiko, apotek, jadwal.",
+  "kunci": "D"
+ },
+ {
+  "id": "TWK-0058",
+  "paket": 2,
+  "subtes": "TWK",
+  "materi": "Bahasa Indonesia",
+  "level": "HOTS",
+  "soal": "Manakah yang paling tepat digolongkan sebagai fakta yang dapat diverifikasi?",
+  "opsi": {
+   "A": "Pelayanan loket kami paling menyenangkan.",
+   "B": "Antrean itu terasa sangat melelahkan.",
+   "C": "Ruang tunggu baru tampak lebih pantas.",
+   "D": "Petugas seharusnya lebih sering tersenyum.",
+   "E": "Loket menerima 120 berkas pada hari Senin."
+  },
+  "pembahasan": "Dapat dicek dari catatan.",
+  "kunci": "E"
+ },
+ {
+  "id": "TWK-0059",
+  "paket": 2,
+  "subtes": "TWK",
+  "materi": "Bahasa Indonesia",
+  "level": "HOTS",
+  "soal": "Perbaikan tepat untuk “Setelah membaca laporan, keputusan diambil oleh direktur.” …",
+  "opsi": {
+   "A": "Membaca laporan, maka keputusan diambil direktur.",
+   "B": "Setelah membaca laporan, direktur mengambil keputusan.",
+   "C": "Setelah dibaca keputusan, direktur mengambil laporan.",
+   "D": "Keputusan setelah membaca laporan diambil direktur.",
+   "E": "Setelah membaca laporan, keputusan itu diambil."
+  },
+  "pembahasan": "Pelaku anak kalimat dan induk kalimat harus sama.",
+  "kunci": "B"
+ },
+ {
+  "id": "TWK-0060",
+  "paket": 2,
+  "subtes": "TWK",
+  "materi": "Bahasa Indonesia",
+  "level": "MOTS",
+  "soal": "(1) Arsip digital perlu cadangan. (2) Cadangan disimpan terpisah. (3) Kantin kantor menambah menu. (4) Pemulihannya diuji berkala. Kalimat yang merusak kepaduan …",
+  "opsi": {
+   "A": "Tidak ada",
+   "B": "Kalimat (1)",
+   "C": "Kalimat (4)",
+   "D": "Kalimat (3)",
+   "E": "Kalimat (2)"
+  },
+  "pembahasan": "Tidak berkaitan dengan cadangan arsip.",
+  "kunci": "D"
+ },
+ {
+  "id": "TIU-0036",
+  "paket": 2,
+  "subtes": "TIU",
+  "materi": "Silogisme",
+  "level": "HOTS",
+  "soal": "Setiap peserta magang mengambil kelas data atau hukum, tidak keduanya. Semua peserta kelas hukum hadir Sabtu. Rani peserta magang dan tidak hadir Sabtu. Maka …",
+  "opsi": {
+   "A": "Rani mengambil kedua kelas",
+   "B": "Tidak ada simpulan",
+   "C": "Rani mengambil kelas data",
+   "D": "Rani mengambil kelas hukum",
+   "E": "Semua peserta kelas data absen Sabtu"
+  },
+  "pembahasan": "Ia bukan peserta hukum.",
+  "kunci": "C"
+ },
+ {
+  "id": "TIU-0037",
+  "paket": 2,
+  "subtes": "TIU",
+  "materi": "Silogisme",
+  "level": "HOTS",
+  "soal": "Ingkaran dari “Jika petugas lengkap, semua loket buka” adalah …",
+  "opsi": {
+   "A": "Petugas lengkap dan semua loket tutup",
+   "B": "Petugas lengkap dan ada loket yang tidak buka",
+   "C": "Petugas tidak lengkap dan semua loket buka",
+   "D": "Jika ada loket tutup, petugas tidak lengkap",
+   "E": "Jika petugas tidak lengkap, semua loket tutup"
+  },
+  "pembahasan": "¬(p→q) = p ∧ ¬q.",
+  "kunci": "B"
+ },
+ {
+  "id": "TIU-0038",
+  "paket": 2,
+  "subtes": "TIU",
+  "materi": "Silogisme",
+  "level": "HOTS",
+  "soal": "“Izin tidak terbit kecuali syarat dipenuhi.” Pernyataan yang setara …",
+  "opsi": {
+   "A": "Izin terbit atau syarat dipenuhi",
+   "B": "Jika izin terbit, syarat dipenuhi",
+   "C": "Jika izin tidak terbit, syarat tidak dipenuhi",
+   "D": "Jika syarat tidak dipenuhi, izin terbit",
+   "E": "Jika syarat dipenuhi, izin terbit"
+  },
+  "pembahasan": "Syarat adalah keharusan, bukan jaminan.",
+  "kunci": "B"
+ },
+ {
+  "id": "TIU-0039",
+  "paket": 2,
+  "subtes": "TIU",
+  "materi": "Silogisme",
+  "level": "HOTS",
+  "soal": "Semua auditor bersertifikat. Sebagian orang bersertifikat menguasai bahasa asing. Simpulan yang benar …",
+  "opsi": {
+   "A": "Semua auditor menguasai bahasa asing",
+   "B": "Tidak ada auditor yang menguasai bahasa asing",
+   "C": "Semua yang bersertifikat adalah auditor",
+   "D": "Belum tentu ada auditor yang menguasai bahasa asing",
+   "E": "Sebagian auditor pasti menguasai bahasa asing"
+  },
+  "pembahasan": "Irisan tidak dijamin.",
+  "kunci": "D"
+ },
+ {
+  "id": "TIU-0040",
+  "paket": 2,
+  "subtes": "TIU",
+  "materi": "Penalaran Induktif",
+  "level": "HOTS",
+  "soal": "Hasil cetak: (A4, warna, sore) gagal; (F4, warna, pagi) gagal; (A4, hitam, sore) berhasil; (F4, hitam, sore) berhasil; (A4, warna, pagi) gagal. Dugaan terkuat: kegagalan berkaitan dengan …",
+  "opsi": {
+   "A": "kertas A4",
+   "B": "cetak warna",
+   "C": "waktu sore",
+   "D": "kertas F4",
+   "E": "waktu pagi"
+  },
+  "pembahasan": "Hanya “warna” hadir pada semua kegagalan dan absen pada keberhasilan.",
+  "kunci": "B"
+ },
+ {
+  "id": "TIU-0041",
+  "paket": 2,
+  "subtes": "TIU",
+  "materi": "Penalaran Induktif",
+  "level": "HOTS",
+  "soal": "Keluhan/pengguna per triwulan: 200/10.000; 240/16.000; 270/22.500. Simpulan paling tepat …",
+  "opsi": {
+   "A": "jumlah dan tingkat keluhan sama-sama naik",
+   "B": "layanan pasti bebas keluhan tahun depan",
+   "C": "jumlah keluhan naik, tetapi tingkat keluhan turun",
+   "D": "jumlah keluhan turun, tingkatnya naik",
+   "E": "tingkat keluhan tetap"
+  },
+  "pembahasan": "Tingkat 2%, 1,5%, 1,2%.",
+  "kunci": "C"
+ },
+ {
+  "id": "TIU-0042",
+  "paket": 2,
+  "subtes": "TIU",
+  "materi": "Penalaran Induktif",
+  "level": "HOTS",
+  "soal": "Kode sah: KU-03-24, KP-07-25, HK-12-26. Tidak sah: KU-13-24, kp-01-25, K-05-24. Kode yang paling mungkin sah …",
+  "opsi": {
+   "A": "hm-09-23",
+   "B": "HM-00-23",
+   "C": "H-09-23",
+   "D": "HM-14-23",
+   "E": "HM-09-23"
+  },
+  "pembahasan": "Dua huruf kapital, bulan 01–12, dua digit tahun.",
+  "kunci": "E"
+ },
+ {
+  "id": "TIU-0043",
+  "paket": 2,
+  "subtes": "TIU",
+  "materi": "Analitis",
+  "level": "HOTS",
+  "soal": "A–F duduk melingkar searah jarum jam. D berhadapan dengan A; B satu kursi searah jarum jam dari A; C tidak bersebelahan dengan A; E bersebelahan dengan D tetapi tidak dengan B. Yang berhadapan dengan B adalah …",
+  "opsi": {
+   "A": "E",
+   "B": "C",
+   "C": "D",
+   "D": "F",
+   "E": "A"
+  },
+  "pembahasan": "Susunan: A-B-C-D-E-F",
+  "kunci": "A"
+ },
+ {
+  "id": "TIU-0044",
+  "paket": 2,
+  "subtes": "TIU",
+  "materi": "Analitis",
+  "level": "HOTS",
+  "soal": "P, Q, R, S, T, U dibagi dua tim beranggota tiga. P dan Q berbeda tim; R dan S satu tim; T dan U berbeda tim. Rekan setim P adalah …",
+  "opsi": {
+   "A": "tidak dapat ditentukan",
+   "B": "R dan T",
+   "C": "T dan U",
+   "D": "S dan U",
+   "E": "R dan S"
+  },
+  "pembahasan": "Sisa dua kursi di tim P harus R–S, sebab T dan U dipisah.",
+  "kunci": "E"
+ },
+ {
+  "id": "TIU-0045",
+  "paket": 2,
+  "subtes": "TIU",
+  "materi": "Analitis",
+  "level": "HOTS",
+  "soal": "Rina, Sari, Tono, Umar memegang arsip, data, loket, surat (satu-satu). Rina bukan arsip/loket; Sari arsip atau data; Tono tidak data dan tidak surat; bila Tono di loket maka Sari di arsip; Umar bukan surat maupun data. Tugas Umar …",
+  "opsi": {
+   "A": "data",
+   "B": "surat",
+   "C": "loket",
+   "D": "tidak dapat ditentukan",
+   "E": "arsip"
+  },
+  "pembahasan": "[{'R': 'surat', 'S': 'data', 'T': 'arsip', 'U': 'loket'}]",
+  "kunci": "C"
+ },
+ {
+  "id": "TIU-0046",
+  "paket": 2,
+  "subtes": "TIU",
+  "materi": "Analitis",
+  "level": "HOTS",
+  "soal": "Satu dari Amir, Budi, Citra menghapus berkas. Amir: “Budi pelakunya.” Budi: “Bukan saya.” Citra: “Bukan saya.” Hanya satu pernyataan benar. Pelakunya …",
+  "opsi": {
+   "A": "Budi",
+   "B": "Amir dan Budi",
+   "C": "tidak dapat ditentukan",
+   "D": "Amir",
+   "E": "Citra"
+  },
+  "pembahasan": "Hanya bila Citra pelaku, tepat satu pernyataan benar.",
+  "kunci": "E"
+ },
+ {
+  "id": "TIU-0047",
+  "paket": 2,
+  "subtes": "TIU",
+  "materi": "Analitis",
+  "level": "HOTS",
+  "soal": "Unit K, L, M, N, O menempati lantai 1–5. M di lantai 3; K dua lantai di atas L; N tidak bersebelahan lantai dengan O. Yang pasti benar …",
+  "opsi": {
+   "A": "N berada di lantai 1",
+   "B": "O berada di atas K",
+   "C": "K berada di lantai 5",
+   "D": "L berada di lantai 1",
+   "E": "L berada di bawah M"
+  },
+  "pembahasan": "Kemungkinan (bawah ke atas): NLMKO, OLMKN",
+  "kunci": "E"
+ },
+ {
+  "id": "TIU-0048",
+  "paket": 2,
+  "subtes": "TIU",
+  "materi": "Berhitung",
+  "level": "MOTS",
+  "soal": "2/5 × 350 + 0,125 × 240 − 15% × 80 = …",
+  "opsi": {
+   "A": "170",
+   "B": "146",
+   "C": "158",
+   "D": "162",
+   "E": "182"
+  },
+  "pembahasan": "140 + 30 − 12.",
+  "kunci": "C"
+ },
+ {
+  "id": "TIU-0049",
+  "paket": 2,
+  "subtes": "TIU",
+  "materi": "Berhitung",
+  "level": "MOTS",
+  "soal": "48 × 52 − 46 × 54 = …",
+  "opsi": {
+   "A": "8",
+   "B": "20",
+   "C": "4",
+   "D": "16",
+   "E": "12"
+  },
+  "pembahasan": "2496 − 2484.",
+  "kunci": "E"
+ },
+ {
+  "id": "TIU-0050",
+  "paket": 2,
+  "subtes": "TIU",
+  "materi": "Berhitung",
+  "level": "MOTS",
+  "soal": "(√1,44 + √0,09) : 0,05 = …",
+  "opsi": {
+   "A": "30",
+   "B": "15",
+   "C": "300",
+   "D": "3",
+   "E": "24"
+  },
+  "pembahasan": "1,5 : 0,05.",
+  "kunci": "A"
+ },
+ {
+  "id": "TIU-0051",
+  "paket": 2,
+  "subtes": "TIU",
+  "materi": "Berhitung",
+  "level": "MOTS",
+  "soal": "3/8 : 0,25 + 2² × 1¼ = …",
+  "opsi": {
+   "A": "6,5",
+   "B": "7",
+   "C": "8",
+   "D": "6",
+   "E": "5,5"
+  },
+  "pembahasan": "1,5 + 5.",
+  "kunci": "A"
+ },
+ {
+  "id": "TIU-0052",
+  "paket": 2,
+  "subtes": "TIU",
+  "materi": "Deret Angka",
+  "level": "HOTS",
+  "soal": "81, 27, 54, 18, 36, 12, …",
+  "opsi": {
+   "A": "4",
+   "B": "36",
+   "C": "6",
+   "D": "18",
+   "E": "24"
+  },
+  "pembahasan": "Bergantian :3 dan ×2.",
+  "kunci": "E"
+ },
+ {
+  "id": "TIU-0053",
+  "paket": 2,
+  "subtes": "TIU",
+  "materi": "Deret Angka",
+  "level": "HOTS",
+  "soal": "2, 5, 10, 17, 28, …",
+  "opsi": {
+   "A": "41",
+   "B": "45",
+   "C": "37",
+   "D": "43",
+   "E": "39"
+  },
+  "pembahasan": "Selisih bilangan prima 3, 5, 7, 11, 13.",
+  "kunci": "A"
+ },
+ {
+  "id": "TIU-0054",
+  "paket": 2,
+  "subtes": "TIU",
+  "materi": "Deret Angka",
+  "level": "HOTS",
+  "soal": "7, 10, 8, 13, 11, 18, 16, …",
+  "opsi": {
+   "A": "27",
+   "B": "25",
+   "C": "21",
+   "D": "14",
+   "E": "23"
+  },
+  "pembahasan": "+3, −2, +5, −2, +7, −2, +9.",
+  "kunci": "B"
+ },
+ {
+  "id": "TIU-0055",
+  "paket": 2,
+  "subtes": "TIU",
+  "materi": "Deret Angka",
+  "level": "HOTS",
+  "soal": "4, 6, 10, 16, 26, 42, …",
+  "opsi": {
+   "A": "68",
+   "B": "58",
+   "C": "84",
+   "D": "72",
+   "E": "64"
+  },
+  "pembahasan": "Jumlah dua suku sebelumnya.",
+  "kunci": "A"
+ },
+ {
+  "id": "TIU-0056",
+  "paket": 2,
+  "subtes": "TIU",
+  "materi": "Perbandingan Kuantitatif",
+  "level": "HOTS",
+  "soal": "x = 37% dari 45; y = 45% dari 37.",
+  "opsi": {
+   "A": "x = y",
+   "B": "x < y",
+   "C": "hubungan tidak dapat ditentukan",
+   "D": "x + y = 0",
+   "E": "x > y"
+  },
+  "pembahasan": "Perkalian bersifat komutatif.",
+  "kunci": "A"
+ },
+ {
+  "id": "TIU-0057",
+  "paket": 2,
+  "subtes": "TIU",
+  "materi": "Perbandingan Kuantitatif",
+  "level": "HOTS",
+  "soal": "x = luas persegi berkeliling 44; y = luas lingkaran berkeliling 44 (π = 22/7).",
+  "opsi": {
+   "A": "x + y = 0",
+   "B": "hubungan tidak dapat ditentukan",
+   "C": "x > y",
+   "D": "x < y",
+   "E": "x = y"
+  },
+  "pembahasan": "121 < 154.",
+  "kunci": "D"
+ },
+ {
+  "id": "TIU-0058",
+  "paket": 2,
+  "subtes": "TIU",
+  "materi": "Perbandingan Kuantitatif",
+  "level": "HOTS",
+  "soal": "n bilangan bulat; x = n²; y = 2n.",
+  "opsi": {
+   "A": "x < y",
+   "B": "x + y = 0",
+   "C": "x = y",
+   "D": "hubungan tidak dapat ditentukan",
+   "E": "x > y"
+  },
+  "pembahasan": "n=1: x<y; n=3: x>y.",
+  "kunci": "D"
+ },
+ {
+  "id": "TIU-0059",
+  "paket": 2,
+  "subtes": "TIU",
+  "materi": "Perbandingan Kuantitatif",
+  "level": "HOTS",
+  "soal": "x = rata-rata lima bilangan bulat berurutan; y = mediannya.",
+  "opsi": {
+   "A": "hubungan tidak dapat ditentukan",
+   "B": "x + y = 0",
+   "C": "x = y",
+   "D": "x > y",
+   "E": "x < y"
+  },
+  "pembahasan": "Deret simetris.",
+  "kunci": "C"
+ },
+ {
+  "id": "TIU-0060",
+  "paket": 2,
+  "subtes": "TIU",
+  "materi": "Soal Cerita",
+  "level": "HOTS",
+  "soal": "Mesin A menyelesaikan cetakan 6 jam, mesin B 4 jam. A bekerja sendiri 2 jam, lalu B ikut. Sisa pekerjaan selesai dalam …",
+  "opsi": {
+   "A": "1 jam 12 menit",
+   "B": "1 jam 36 menit",
+   "C": "2 jam 24 menit",
+   "D": "2 jam",
+   "E": "1 jam 20 menit"
+  },
+  "pembahasan": "(2/3) : (5/12) = 1,6 jam.",
+  "kunci": "B"
+ },
+ {
+  "id": "TIU-0061",
+  "paket": 2,
+  "subtes": "TIU",
+  "materi": "Soal Cerita",
+  "level": "HOTS",
+  "soal": "Air yang ditambahkan ke 20 liter larutan 30% agar menjadi 12% adalah …",
+  "opsi": {
+   "A": "18 liter",
+   "B": "36 liter",
+   "C": "30 liter",
+   "D": "25 liter",
+   "E": "50 liter"
+  },
+  "pembahasan": "6 / 0,12 = 50 liter.",
+  "kunci": "C"
+ },
+ {
+  "id": "TIU-0062",
+  "paket": 2,
+  "subtes": "TIU",
+  "materi": "Soal Cerita",
+  "level": "HOTS",
+  "soal": "70% pegawai memakai aplikasi, 50% memakai web, 10% tidak keduanya. Pemakai keduanya …",
+  "opsi": {
+   "A": "20%",
+   "B": "40%",
+   "C": "25%",
+   "D": "30%",
+   "E": "10%"
+  },
+  "pembahasan": "70 + 50 − 90.",
+  "kunci": "D"
+ },
+ {
+  "id": "TIU-0063",
+  "paket": 2,
+  "subtes": "TIU",
+  "materi": "Soal Cerita",
+  "level": "HOTS",
+  "soal": "Ada 4 map merah dan 6 biru. Dua diambil tanpa pengembalian. Peluang keduanya biru …",
+  "opsi": {
+   "A": "3/10",
+   "B": "9/25",
+   "C": "2/5",
+   "D": "1/5",
+   "E": "1/3"
+  },
+  "pembahasan": "6/10 × 5/9.",
+  "kunci": "E"
+ },
+ {
+  "id": "TIU-0064",
+  "paket": 2,
+  "subtes": "TIU",
+  "materi": "Soal Cerita",
+  "level": "HOTS",
+  "soal": "Dua barang dijual masing-masing Rp120.000; satu untung 20%, satu rugi 20% dari harga beli. Secara total …",
+  "opsi": {
+   "A": "rugi 4%",
+   "B": "rugi 2%",
+   "C": "impas",
+   "D": "untung 4%",
+   "E": "rugi 10%"
+  },
+  "pembahasan": "Modal 250.000, hasil 240.000.",
+  "kunci": "A"
+ },
+ {
+  "id": "TIU-0065",
+  "paket": 2,
+  "subtes": "TIU",
+  "materi": "Figural Serial",
+  "level": "HOTS",
+  "soal": "Petak hitam berikutnya …",
+  "opsi": {
+   "A": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"60\" height=\"60\"><rect x=\"3\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"21\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"39\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"3\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"21\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"39\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"3\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"21\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"39\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/></svg>",
+   "B": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"60\" height=\"60\"><rect x=\"3\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"21\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"39\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"3\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"21\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"39\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"3\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"21\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"39\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/></svg>",
+   "C": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"60\" height=\"60\"><rect x=\"3\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"21\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"39\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"3\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"21\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"39\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"3\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"21\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"39\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/></svg>",
+   "D": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"60\" height=\"60\"><rect x=\"3\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"21\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"39\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"3\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"21\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"39\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"3\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"21\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"39\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/></svg>",
+   "E": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"60\" height=\"60\"><rect x=\"3\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"21\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"39\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"3\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"21\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"39\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"3\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"21\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"39\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/></svg>"
+  },
+  "pembahasan": "Bergerak searah jarum jam 1, 2, 3, lalu 4 langkah di tepi.",
+  "gambar_urut": [
+   "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"60\" height=\"60\"><rect x=\"3\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"21\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"39\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"3\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"21\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"39\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"3\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"21\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"39\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/></svg>",
+   "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"60\" height=\"60\"><rect x=\"3\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"21\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"39\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"3\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"21\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"39\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"3\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"21\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"39\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/></svg>",
+   "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"60\" height=\"60\"><rect x=\"3\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"21\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"39\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"3\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"21\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"39\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"3\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"21\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"39\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/></svg>",
+   "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"60\" height=\"60\"><rect x=\"3\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"21\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"39\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"3\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"21\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"39\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"3\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"21\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"39\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/></svg>"
+  ],
+  "kunci": "B"
+ },
+ {
+  "id": "TIU-0066",
+  "paket": 2,
+  "subtes": "TIU",
+  "materi": "Figural Serial",
+  "level": "HOTS",
+  "soal": "Gambar berikutnya …",
+  "opsi": {
+   "A": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"60\" height=\"60\"><rect x=\"3\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"21\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"39\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"3\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"21\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"39\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"3\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"21\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"39\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/></svg>",
+   "B": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"60\" height=\"60\"><rect x=\"3\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"21\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"39\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"3\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"21\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"39\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"3\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"21\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"39\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/></svg>",
+   "C": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"60\" height=\"60\"><rect x=\"3\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"21\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"39\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"3\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"21\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"39\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"3\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"21\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"39\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/></svg>",
+   "D": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"60\" height=\"60\"><rect x=\"3\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"21\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"39\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"3\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"21\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"39\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"3\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"21\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"39\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/></svg>",
+   "E": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"60\" height=\"60\"><rect x=\"3\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"21\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"39\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"3\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"21\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"39\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"3\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"21\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"39\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/></svg>"
+  },
+  "pembahasan": "Sudut berputar; pusat muncul selang-seling.",
+  "gambar_urut": [
+   "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"60\" height=\"60\"><rect x=\"3\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"21\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"39\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"3\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"21\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"39\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"3\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"21\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"39\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/></svg>",
+   "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"60\" height=\"60\"><rect x=\"3\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"21\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"39\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"3\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"21\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"39\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"3\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"21\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"39\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/></svg>",
+   "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"60\" height=\"60\"><rect x=\"3\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"21\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"39\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"3\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"21\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"39\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"3\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"21\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"39\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/></svg>",
+   "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"60\" height=\"60\"><rect x=\"3\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"21\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"39\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"3\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"21\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"39\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"3\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"21\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"39\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/></svg>"
+  ],
+  "kunci": "A"
+ },
+ {
+  "id": "TIU-0067",
+  "paket": 2,
+  "subtes": "TIU",
+  "materi": "Figural Analogi",
+  "level": "HOTS",
+  "soal": "Gambar 1 : gambar 2 = gambar 3 : …",
+  "opsi": {
+   "A": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"60\" height=\"60\"><rect x=\"3\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"21\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"39\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"3\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"21\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"39\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"3\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"21\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"39\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/></svg>",
+   "B": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"60\" height=\"60\"><rect x=\"3\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"21\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"39\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"3\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"21\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"39\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"3\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"21\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"39\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/></svg>",
+   "C": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"60\" height=\"60\"><rect x=\"3\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"21\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"39\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"3\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"21\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"39\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"3\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"21\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"39\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/></svg>",
+   "D": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"60\" height=\"60\"><rect x=\"3\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"21\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"39\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"3\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"21\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"39\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"3\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"21\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"39\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/></svg>",
+   "E": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"60\" height=\"60\"><rect x=\"3\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"21\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"39\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"3\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"21\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"39\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"3\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"21\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"39\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/></svg>"
+  },
+  "pembahasan": "Pencerminan kiri–kanan.",
+  "gambar_urut": [
+   "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"60\" height=\"60\"><rect x=\"3\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"21\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"39\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"3\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"21\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"39\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"3\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"21\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"39\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/></svg>",
+   "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"60\" height=\"60\"><rect x=\"3\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"21\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"39\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"3\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"21\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"39\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"3\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"21\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"39\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/></svg>",
+   "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"60\" height=\"60\"><rect x=\"3\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"21\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"39\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"3\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"21\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"39\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"3\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"21\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"39\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/></svg>"
+  ],
+  "kunci": "E"
+ },
+ {
+  "id": "TIU-0068",
+  "paket": 2,
+  "subtes": "TIU",
+  "materi": "Figural Analogi",
+  "level": "HOTS",
+  "soal": "Gambar 1 : gambar 2 = gambar 3 : …",
+  "opsi": {
+   "A": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"60\" height=\"60\"><rect x=\"3\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"21\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"39\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"3\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"21\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"39\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"3\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"21\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"39\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/></svg>",
+   "B": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"60\" height=\"60\"><rect x=\"3\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"21\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"39\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"3\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"21\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"39\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"3\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"21\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"39\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/></svg>",
+   "C": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"60\" height=\"60\"><rect x=\"3\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"21\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"39\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"3\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"21\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"39\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"3\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"21\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"39\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/></svg>",
+   "D": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"60\" height=\"60\"><rect x=\"3\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"21\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"39\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"3\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"21\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"39\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"3\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"21\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"39\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/></svg>",
+   "E": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"60\" height=\"60\"><rect x=\"3\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"21\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"39\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"3\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"21\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"39\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"3\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"21\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"39\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/></svg>"
+  },
+  "pembahasan": "Hitam dan putih ditukar.",
+  "gambar_urut": [
+   "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"60\" height=\"60\"><rect x=\"3\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"21\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"39\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"3\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"21\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"39\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"3\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"21\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"39\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/></svg>",
+   "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"60\" height=\"60\"><rect x=\"3\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"21\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"39\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"3\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"21\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"39\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"3\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"21\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"39\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/></svg>",
+   "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"60\" height=\"60\"><rect x=\"3\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"21\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"39\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"3\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"21\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"39\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"3\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"21\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"39\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/></svg>"
+  ],
+  "kunci": "E"
+ },
+ {
+  "id": "TIU-0069",
+  "paket": 2,
+  "subtes": "TIU",
+  "materi": "Figural Matriks",
+  "level": "HOTS",
+  "soal": "Tiap baris berpola. Gambar ke-9 …",
+  "opsi": {
+   "A": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"60\" height=\"60\"><rect x=\"3\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"21\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"39\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"3\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"21\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"39\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"3\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"21\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"39\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/></svg>",
+   "B": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"60\" height=\"60\"><rect x=\"3\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"21\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"39\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"3\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"21\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"39\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"3\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"21\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"39\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/></svg>",
+   "C": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"60\" height=\"60\"><rect x=\"3\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"21\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"39\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"3\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"21\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"39\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"3\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"21\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"39\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/></svg>",
+   "D": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"60\" height=\"60\"><rect x=\"3\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"21\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"39\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"3\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"21\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"39\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"3\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"21\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"39\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/></svg>",
+   "E": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"60\" height=\"60\"><rect x=\"3\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"21\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"39\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"3\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"21\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"39\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"3\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"21\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"39\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/></svg>"
+  },
+  "pembahasan": "Petak yang sama saling meniadakan.",
+  "gambar_urut": [
+   "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"60\" height=\"60\"><rect x=\"3\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"21\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"39\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"3\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"21\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"39\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"3\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"21\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"39\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/></svg>",
+   "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"60\" height=\"60\"><rect x=\"3\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"21\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"39\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"3\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"21\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"39\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"3\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"21\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"39\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/></svg>",
+   "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"60\" height=\"60\"><rect x=\"3\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"21\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"39\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"3\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"21\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"39\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"3\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"21\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"39\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/></svg>",
+   "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"60\" height=\"60\"><rect x=\"3\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"21\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"39\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"3\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"21\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"39\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"3\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"21\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"39\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/></svg>",
+   "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"60\" height=\"60\"><rect x=\"3\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"21\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"39\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"3\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"21\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"39\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"3\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"21\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"39\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/></svg>",
+   "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"60\" height=\"60\"><rect x=\"3\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"21\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"39\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"3\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"21\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"39\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"3\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"21\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"39\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/></svg>",
+   "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"60\" height=\"60\"><rect x=\"3\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"21\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"39\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"3\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"21\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"39\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"3\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"21\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"39\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/></svg>",
+   "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"60\" height=\"60\"><rect x=\"3\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"21\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"39\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"3\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"21\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"39\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"3\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"21\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"39\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/></svg>"
+  ],
+  "kunci": "D"
+ },
+ {
+  "id": "TIU-0070",
+  "paket": 2,
+  "subtes": "TIU",
+  "materi": "Figural Matriks",
+  "level": "HOTS",
+  "soal": "Tiap baris berpola. Gambar ke-9 …",
+  "opsi": {
+   "A": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"60\" height=\"60\"><rect x=\"3\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"21\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"39\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"3\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"21\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"39\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"3\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"21\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"39\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/></svg>",
+   "B": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"60\" height=\"60\"><rect x=\"3\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"21\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"39\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"3\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"21\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"39\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"3\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"21\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"39\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/></svg>",
+   "C": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"60\" height=\"60\"><rect x=\"3\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"21\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"39\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"3\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"21\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"39\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"3\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"21\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"39\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/></svg>",
+   "D": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"60\" height=\"60\"><rect x=\"3\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"21\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"39\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"3\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"21\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"39\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"3\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"21\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"39\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/></svg>",
+   "E": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"60\" height=\"60\"><rect x=\"3\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"21\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"39\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"3\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"21\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"39\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"3\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"21\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"39\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/></svg>"
+  },
+  "pembahasan": "Hanya petak yang hitam pada keduanya.",
+  "gambar_urut": [
+   "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"60\" height=\"60\"><rect x=\"3\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"21\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"39\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"3\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"21\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"39\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"3\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"21\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"39\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/></svg>",
+   "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"60\" height=\"60\"><rect x=\"3\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"21\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"39\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"3\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"21\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"39\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"3\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"21\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"39\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/></svg>",
+   "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"60\" height=\"60\"><rect x=\"3\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"21\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"39\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"3\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"21\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"39\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"3\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"21\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"39\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/></svg>",
+   "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"60\" height=\"60\"><rect x=\"3\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"21\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"39\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"3\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"21\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"39\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"3\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"21\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"39\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/></svg>",
+   "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"60\" height=\"60\"><rect x=\"3\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"21\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"39\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"3\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"21\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"39\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"3\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"21\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"39\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/></svg>",
+   "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"60\" height=\"60\"><rect x=\"3\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"21\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"39\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"3\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"21\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"39\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"3\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"21\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"39\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/></svg>",
+   "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"60\" height=\"60\"><rect x=\"3\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"21\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"39\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"3\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"21\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"39\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"3\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"21\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"39\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/></svg>",
+   "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"60\" height=\"60\"><rect x=\"3\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"21\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"39\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"3\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"21\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"39\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"3\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"21\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"39\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/></svg>"
+  ],
+  "kunci": "C"
+ },
+ {
+  "id": "TKP-0046",
+  "paket": 2,
+  "subtes": "TKP",
+  "materi": "Pelayanan Publik",
+  "level": "HOTS",
+  "soal": "Warga mengunggah keluhan yang sebagian faktanya salah dan mulai ramai.",
+  "opsi": {
+   "A": "Teruskan ke pengelola kanal resmi beserta kronologi dan data yang benar",
+   "B": "Minta rekan-rekan membanjiri unggahan dengan pembelaan",
+   "C": "Hubungi warga itu untuk memahami dan menyelesaikan masalah pokoknya, lalu kabari penanggung jawab humas mengenai hasil pembicaraan itu",
+   "D": "Tunggu sampai perbincangannya mereda dengan sendirinya",
+   "E": "Balas dari akun pribadi dengan meluruskan fakta secara sopan"
+  },
+  "pembahasan": "Urutan skor menimbang layanan yang tepat, adil, dan memperbaiki pengalaman warga; pilihan teratas paling sesuai dengan kondisi kasus ini.",
+  "skor": {
+   "A": 5,
+   "B": 1,
+   "C": 4,
+   "D": 2,
+   "E": 3
+  }
+ },
+ {
+  "id": "TKP-0047",
+  "paket": 2,
+  "subtes": "TKP",
+  "materi": "Pelayanan Publik",
+  "level": "HOTS",
+  "soal": "Seusai warga pulang, Anda sadar telah menyebut syarat yang keliru kepadanya.",
+  "opsi": {
+   "A": "Perbarui papan syarat supaya warga berikutnya tidak keliru",
+   "B": "Hubungi dia segera, koreksi, dan minta maaf",
+   "C": "Biarkan karena ia pasti akan bertanya ulang",
+   "D": "Terima berkasnya nanti walau syaratnya tidak terpenuhi",
+   "E": "Titip koreksi di loket agar disampaikan saat ia datang lagi, dan beri catatan kepada petugas yang akan menerima berkasnya"
+  },
+  "pembahasan": "Urutan skor menimbang layanan yang tepat, adil, dan memperbaiki pengalaman warga; pilihan teratas paling sesuai dengan kondisi kasus ini.",
+  "skor": {
+   "A": 3,
+   "B": 5,
+   "C": 1,
+   "D": 2,
+   "E": 4
+  }
+ },
+ {
+  "id": "TKP-0048",
+  "paket": 2,
+  "subtes": "TKP",
+  "materi": "Pelayanan Publik",
+  "level": "HOTS",
+  "soal": "Salah satu dokumen pemohon tampak diubah, dan ia menunggu di depan antrean.",
+  "opsi": {
+   "A": "Tahan proses dan verifikasi sesuai prosedur tanpa menuduhnya di depan umum",
+   "B": "Terima dahulu dan beri catatan untuk diperiksa bagian berikutnya",
+   "C": "Tanyakan secara terbuka apakah ia mengubah dokumennya",
+   "D": "Panggil penanggung jawab verifikasi untuk melihat dokumen itu",
+   "E": "Kembalikan berkas dan sarankan ia memperbaiki tampilannya"
+  },
+  "pembahasan": "Urutan skor menimbang layanan yang tepat, adil, dan memperbaiki pengalaman warga; pilihan teratas paling sesuai dengan kondisi kasus ini.",
+  "skor": {
+   "A": 5,
+   "B": 2,
+   "C": 3,
+   "D": 4,
+   "E": 1
+  }
+ },
+ {
+  "id": "TKP-0049",
+  "paket": 2,
+  "subtes": "TKP",
+  "materi": "Pelayanan Publik",
+  "level": "HOTS",
+  "soal": "Pekan depan separuh loket ditutup karena renovasi.",
+  "opsi": {
+   "A": "Tempel pemberitahuan di pintu pada hari renovasi dimulai",
+   "B": "Biarkan antrean menyesuaikan dengan jumlah loket",
+   "C": "Usulkan jadwal datang bertahap bagi jenis layanan yang padat selama masa renovasi, lalu pantau kepadatan antreannya setiap hari",
+   "D": "Minta petugas bekerja lebih cepat selama renovasi berlangsung",
+   "E": "Susun jalur alternatif dan umumkan jauh hari, termasuk ke warga tanpa internet"
+  },
+  "pembahasan": "Urutan skor menimbang layanan yang tepat, adil, dan memperbaiki pengalaman warga; pilihan teratas paling sesuai dengan kondisi kasus ini.",
+  "skor": {
+   "A": 3,
+   "B": 1,
+   "C": 4,
+   "D": 2,
+   "E": 5
+  }
+ },
+ {
+  "id": "TKP-0050",
+  "paket": 2,
+  "subtes": "TKP",
+  "materi": "Pelayanan Publik",
+  "level": "HOTS",
+  "soal": "Seorang lansia datang hampir tiap hari menanyakan hal yang sama.",
+  "opsi": {
+   "A": "Jelaskan lagi dari awal setiap kali ia datang",
+   "B": "Minta petugas keamanan menemaninya menunggu di luar",
+   "C": "Katakan bahwa hal itu sudah dijawab kemarin",
+   "D": "Tuliskan jawabannya besar-besar dan minta ia menyimpannya di rumah agar dapat dibaca kembali kapan saja ia merasa ragu",
+   "E": "Layani dengan sabar, tuliskan jawabannya, dan dengan izinnya kabari keluarga"
+  },
+  "pembahasan": "Urutan skor menimbang layanan yang tepat, adil, dan memperbaiki pengalaman warga; pilihan teratas paling sesuai dengan kondisi kasus ini.",
+  "skor": {
+   "A": 3,
+   "B": 2,
+   "C": 1,
+   "D": 4,
+   "E": 5
+  }
+ },
+ {
+  "id": "TKP-0051",
+  "paket": 2,
+  "subtes": "TKP",
+  "materi": "Pelayanan Publik",
+  "level": "HOTS",
+  "soal": "Anda melihat orang menawarkan “jalur cepat” kepada pemohon di halaman kantor.",
+  "opsi": {
+   "A": "Tegur orang itu sendirian agar segera pergi",
+   "B": "Laporkan ke pengawas dengan rincian, dan ingatkan pemohon soal jalur resmi",
+   "C": "Abaikan selama ia tidak masuk ke ruang layanan",
+   "D": "Pasang informasi biaya dan alur resmi di halaman kantor, lengkap dengan nomor pengaduan yang dapat dihubungi pemohon",
+   "E": "Arahkan pemohon yang terburu-buru kepadanya"
+  },
+  "pembahasan": "Urutan skor menimbang layanan yang tepat, adil, dan memperbaiki pengalaman warga; pilihan teratas paling sesuai dengan kondisi kasus ini.",
+  "skor": {
+   "A": 3,
+   "B": 5,
+   "C": 2,
+   "D": 4,
+   "E": 1
+  }
+ },
+ {
+  "id": "TKP-0052",
+  "paket": 2,
+  "subtes": "TKP",
+  "materi": "Pelayanan Publik",
+  "level": "HOTS",
+  "soal": "Seorang warga membentak, tetapi usulnya soal alur antrean ternyata masuk akal.",
+  "opsi": {
+   "A": "Minta ia bicara sopan sebelum urusannya dilanjutkan",
+   "B": "Abaikan usulnya karena disampaikan dengan kasar",
+   "C": "Tenangkan suasana, catat usulnya, dan bawa ke evaluasi alur",
+   "D": "Selesaikan urusannya dulu dan minta ia mengisi formulir saran",
+   "E": "Terima keluhannya dengan diam sampai ia selesai bicara"
+  },
+  "pembahasan": "Urutan skor menimbang layanan yang tepat, adil, dan memperbaiki pengalaman warga; pilihan teratas paling sesuai dengan kondisi kasus ini.",
+  "skor": {
+   "A": 2,
+   "B": 1,
+   "C": 5,
+   "D": 4,
+   "E": 3
+  }
+ },
+ {
+  "id": "TKP-0053",
+  "paket": 2,
+  "subtes": "TKP",
+  "materi": "Pelayanan Publik",
+  "level": "HOTS",
+  "soal": "Aturan yang berlaku besok menghapus satu syarat. Pemohon hari ini belum memiliki syarat itu.",
+  "opsi": {
+   "A": "Proses hari ini sesuai aturan lama dan tolak karena tidak lengkap",
+   "B": "Jelaskan perubahan itu dan bantu ia menjadwalkan pengajuan besok",
+   "C": "Tanyakan penanggung jawab apakah ada ketentuan peralihan baginya",
+   "D": "Terima hari ini tetapi tanggali berkasnya besok",
+   "E": "Loloskan hari ini karena syaratnya toh akan dihapus"
+  },
+  "pembahasan": "Urutan skor menimbang layanan yang tepat, adil, dan memperbaiki pengalaman warga; pilihan teratas paling sesuai dengan kondisi kasus ini.",
+  "skor": {
+   "A": 3,
+   "B": 5,
+   "C": 4,
+   "D": 2,
+   "E": 1
+  }
+ },
+ {
+  "id": "TKP-0054",
+  "paket": 2,
+  "subtes": "TKP",
+  "materi": "Jejaring Kerja",
+  "level": "HOTS",
+  "soal": "Mitra ingin publikasi hanya menonjolkan lembaganya, padahal banyak pihak bekerja.",
+  "opsi": {
+   "A": "Buat publikasi sendiri yang menonjolkan instansi Anda",
+   "B": "Sampaikan keberatan kepada pimpinan untuk dibahas antarlembaga sebelum publikasi itu diterbitkan oleh pihak mitra",
+   "C": "Ajak sepakati pencantuman peran semua pihak sebelum publikasi terbit",
+   "D": "Setujui agar mitra tetap mau bekerja sama berikutnya",
+   "E": "Ungkit sumbangan pihak lain di kolom komentar publik"
+  },
+  "pembahasan": "Urutan skor menimbang kolaborasi yang terbuka tanpa melampaui kewenangan; pilihan teratas paling sesuai dengan kondisi kasus ini.",
+  "skor": {
+   "A": 3,
+   "B": 4,
+   "C": 5,
+   "D": 2,
+   "E": 1
+  }
+ },
+ {
+  "id": "TKP-0055",
+  "paket": 2,
+  "subtes": "TKP",
+  "materi": "Jejaring Kerja",
+  "level": "HOTS",
+  "soal": "Di tengah proyek, mitra meminta tambahan pekerjaan di luar kesepakatan dan ingin Anda langsung mengiyakan.",
+  "opsi": {
+   "A": "Sanggupi bagian yang ringan dahulu sambil menunggu keputusan untuk bagian lainnya",
+   "B": "Tolak seluruhnya karena kesepakatan awal tidak boleh diubah dengan alasan apa pun",
+   "C": "Catat permintaannya dan konsultasikan kepada atasan sebelum memberi jawaban apa pun kepada mitra",
+   "D": "Bahas dampaknya bersama dan ajukan perubahan kesepakatan kepada yang berwenang",
+   "E": "Iyakan agar hubungan tetap baik lalu atur beban tim belakangan"
+  },
+  "pembahasan": "Kolaborasi dijaga tanpa melampaui kewenangan.",
+  "skor": {
+   "A": 3,
+   "B": 2,
+   "C": 4,
+   "D": 5,
+   "E": 1
+  }
+ },
+ {
+  "id": "TKP-0056",
+  "paket": 2,
+  "subtes": "TKP",
+  "materi": "Jejaring Kerja",
+  "level": "HOTS",
+  "soal": "Mitra yang sedang Anda evaluasi mengundang makan malam pribadi.",
+  "opsi": {
+   "A": "Hadir karena menjaga hubungan baik itu penting",
+   "B": "Hadir bersama rekan dan bayar bagian sendiri",
+   "C": "Tanyakan unit pengawasan sebelum memberi jawaban",
+   "D": "Tolak dengan santun dan usulkan pembahasan di forum resmi",
+   "E": "Hadir asalkan tidak membicarakan evaluasi"
+  },
+  "pembahasan": "Urutan skor menimbang kolaborasi yang terbuka tanpa melampaui kewenangan; pilihan teratas paling sesuai dengan kondisi kasus ini.",
+  "skor": {
+   "A": 1,
+   "B": 3,
+   "C": 4,
+   "D": 5,
+   "E": 2
+  }
+ },
+ {
+  "id": "TKP-0057",
+  "paket": 2,
+  "subtes": "TKP",
+  "materi": "Jejaring Kerja",
+  "level": "HOTS",
+  "soal": "Rencana penataan pasar hampir final, tetapi perwakilan pedagang belum pernah diajak bicara.",
+  "opsi": {
+   "A": "Lanjutkan karena perubahan akan memperlambat jadwal",
+   "B": "Kirim ringkasan rencana kepada pedagang untuk diberi masukan secara tertulis sebelum rencana itu disahkan bulan depan",
+   "C": "Minta finalisasi ditahan untuk mendengar pedagang dan menguji rencana",
+   "D": "Undang pedagang saat sosialisasi setelah rencana disahkan",
+   "E": "Wakili suara pedagang berdasarkan pengamatan tim sendiri"
+  },
+  "pembahasan": "Urutan skor menimbang kolaborasi yang terbuka tanpa melampaui kewenangan; pilihan teratas paling sesuai dengan kondisi kasus ini.",
+  "skor": {
+   "A": 1,
+   "B": 4,
+   "C": 5,
+   "D": 3,
+   "E": 2
+  }
+ },
+ {
+  "id": "TKP-0058",
+  "paket": 2,
+  "subtes": "TKP",
+  "materi": "Jejaring Kerja",
+  "level": "HOTS",
+  "soal": "Sponsor tempat kegiatan membatalkan dukungan dua minggu sebelum acara.",
+  "opsi": {
+   "A": "Hubungi sponsor untuk memahami alasan dan mencari dukungan sebagian dari mereka, misalnya berupa peminjaman ruang atau peralatan",
+   "B": "Kurangi skala kegiatan sesuai dana yang masih ada",
+   "C": "Tunda pemberitahuan sampai menemukan pengganti",
+   "D": "Sebarkan kekecewaan agar sponsor merasa tertekan",
+   "E": "Beri tahu pimpinan, petakan dampak, dan jajaki mitra pengganti yang layak"
+  },
+  "pembahasan": "Urutan skor menimbang kolaborasi yang terbuka tanpa melampaui kewenangan; pilihan teratas paling sesuai dengan kondisi kasus ini.",
+  "skor": {
+   "A": 4,
+   "B": 3,
+   "C": 2,
+   "D": 1,
+   "E": 5
+  }
+ },
+ {
+  "id": "TKP-0059",
+  "paket": 2,
+  "subtes": "TKP",
+  "materi": "Jejaring Kerja",
+  "level": "HOTS",
+  "soal": "Dua anggota tim gabungan dari instansi lain saling menyindir di grup kerja.",
+  "opsi": {
+   "A": "Laporkan kepada atasan masing-masing instansi",
+   "B": "Ingatkan di grup agar pembahasan kembali pada pekerjaan tanpa menyebut nama, lalu pantau apakah sindiran berlanjut",
+   "C": "Biarkan karena mereka bukan pegawai unit Anda",
+   "D": "Ajak keduanya bicara terpisah, lalu sepakati aturan komunikasi tim",
+   "E": "Buat grup baru tanpa salah satu dari mereka"
+  },
+  "pembahasan": "Urutan skor menimbang kolaborasi yang terbuka tanpa melampaui kewenangan; pilihan teratas paling sesuai dengan kondisi kasus ini.",
+  "skor": {
+   "A": 3,
+   "B": 4,
+   "C": 1,
+   "D": 5,
+   "E": 2
+  }
+ },
+ {
+  "id": "TKP-0060",
+  "paket": 2,
+  "subtes": "TKP",
+  "materi": "Jejaring Kerja",
+  "level": "HOTS",
+  "soal": "Instansi pesaing lomba inovasi meminta cara Anda membangun layanan yang berhasil.",
+  "opsi": {
+   "A": "Berikan informasi yang sengaja dibuat tidak lengkap",
+   "B": "Tolak karena keunggulan instansi harus dirahasiakan",
+   "C": "Dengan persetujuan pimpinan, bagikan pelajaran dan ajak saling memberi masukan",
+   "D": "Undang mereka berkunjung setelah penilaian lomba selesai",
+   "E": "Berikan penjelasan umum yang sudah ada di situs"
+  },
+  "pembahasan": "Urutan skor menimbang kolaborasi yang terbuka tanpa melampaui kewenangan; pilihan teratas paling sesuai dengan kondisi kasus ini.",
+  "skor": {
+   "A": 2,
+   "B": 1,
+   "C": 5,
+   "D": 4,
+   "E": 3
+  }
+ },
+ {
+  "id": "TKP-0061",
+  "paket": 2,
+  "subtes": "TKP",
+  "materi": "Sosial Budaya",
+  "level": "HOTS",
+  "soal": "Anda baru sadar gestur yang Anda pakai dianggap tidak sopan oleh warga setempat.",
+  "opsi": {
+   "A": "Hentikan gestur itu dan berhati-hati pada pertemuan berikutnya dengan lebih dahulu mengamati kebiasaan warga di sana",
+   "B": "Minta maaf dengan tulus dan tanyakan cara yang lebih patut",
+   "C": "Minta rekan lokal menyampaikan maaf tanpa Anda hadir",
+   "D": "Jelaskan bahwa di daerah asal Anda gestur itu biasa",
+   "E": "Anggap wajar karena pendatang tidak mungkin tahu"
+  },
+  "pembahasan": "Urutan skor menimbang penghormatan yang aktif terhadap perbedaan; pilihan teratas paling sesuai dengan kondisi kasus ini.",
+  "skor": {
+   "A": 4,
+   "B": 5,
+   "C": 2,
+   "D": 3,
+   "E": 1
+  }
+ },
+ {
+  "id": "TKP-0062",
+  "paket": 2,
+  "subtes": "TKP",
+  "materi": "Sosial Budaya",
+  "level": "HOTS",
+  "soal": "Keluarga rekan berduka dengan tata cara yang tidak Anda kenal.",
+  "opsi": {
+   "A": "Tanyakan kepada kerabatnya cara melayat yang pantas, lalu hadir",
+   "B": "Hadir dengan kebiasaan Anda sendiri karena niatnya baik",
+   "C": "Titipkan sumbangan tanpa menyampaikan pesan apa pun",
+   "D": "Sampaikan belasungkawa dan bantuan secara pribadi kepada rekan yang sekiranya ia butuhkan selama masa berkabung itu",
+   "E": "Tidak datang agar tidak keliru bersikap"
+  },
+  "pembahasan": "Urutan skor menimbang penghormatan yang aktif terhadap perbedaan; pilihan teratas paling sesuai dengan kondisi kasus ini.",
+  "skor": {
+   "A": 5,
+   "B": 3,
+   "C": 2,
+   "D": 4,
+   "E": 1
+  }
+ },
+ {
+  "id": "TKP-0063",
+  "paket": 2,
+  "subtes": "TKP",
+  "materi": "Sosial Budaya",
+  "level": "HOTS",
+  "soal": "Dalam rapat, usul pegawai baru dipotong dengan komentar “anak baru belum paham”.",
+  "opsi": {
+   "A": "Minta ia menyelesaikan penjelasannya dan nilai usul dari isinya",
+   "B": "Sampaikan kepada pemotong secara pribadi bahwa ucapannya kurang pas",
+   "C": "Tertawakan bersama agar suasana tidak tegang",
+   "D": "Ajak pegawai baru itu membahas usulnya sesudah rapat",
+   "E": "Sarankan pegawai baru menunggu sampai lebih senior"
+  },
+  "pembahasan": "Urutan skor menimbang penghormatan yang aktif terhadap perbedaan; pilihan teratas paling sesuai dengan kondisi kasus ini.",
+  "skor": {
+   "A": 5,
+   "B": 3,
+   "C": 1,
+   "D": 4,
+   "E": 2
+  }
+ },
+ {
+  "id": "TKP-0064",
+  "paket": 2,
+  "subtes": "TKP",
+  "materi": "Sosial Budaya",
+  "level": "HOTS",
+  "soal": "Rekan tuli sering tertinggal karena rapat berlangsung cepat dan bersahutan.",
+  "opsi": {
+   "A": "Kirim notulen lengkap kepadanya setelah rapat selesai",
+   "B": "Tanyakan dukungan yang ia butuhkan, lalu sepakati tata cara rapatnya",
+   "C": "Aktifkan teks otomatis dan minta peserta bicara bergantian agar ia dapat mengikuti jalannya pembahasan",
+   "D": "Minta seorang rekan membisikkan inti pembicaraan",
+   "E": "Bebaskan ia dari rapat agar tidak merasa tertinggal"
+  },
+  "pembahasan": "Urutan skor menimbang penghormatan yang aktif terhadap perbedaan; pilihan teratas paling sesuai dengan kondisi kasus ini.",
+  "skor": {
+   "A": 3,
+   "B": 5,
+   "C": 4,
+   "D": 2,
+   "E": 1
+  }
+ },
+ {
+  "id": "TKP-0065",
+  "paket": 2,
+  "subtes": "TKP",
+  "materi": "Sosial Budaya",
+  "level": "HOTS",
+  "soal": "Jadwal piket hari raya selalu dibebankan pada pegawai beragama tertentu atau lajang.",
+  "opsi": {
+   "A": "Usulkan giliran terbuka berbasis kesepakatan dan diterapkan untuk semua hari raya",
+   "B": "Beri mereka bingkisan sebagai tanda terima kasih",
+   "C": "Tanyakan apakah mereka keberatan secara pribadi",
+   "D": "Pertahankan karena sudah menjadi kebiasaan kantor",
+   "E": "Tawarkan diri mengambil satu giliran pada tahun ini"
+  },
+  "pembahasan": "Urutan skor menimbang penghormatan yang aktif terhadap perbedaan; pilihan teratas paling sesuai dengan kondisi kasus ini.",
+  "skor": {
+   "A": 5,
+   "B": 2,
+   "C": 3,
+   "D": 1,
+   "E": 4
+  }
+ },
+ {
+  "id": "TKP-0066",
+  "paket": 2,
+  "subtes": "TKP",
+  "materi": "Sosial Budaya",
+  "level": "HOTS",
+  "soal": "Warga hanya fasih bahasa daerah yang tidak Anda kuasai, dan urusannya cukup rinci.",
+  "opsi": {
+   "A": "Minta keluarga yang mendampingi membantu menerjemahkan",
+   "B": "Ulangi penjelasan bahasa Indonesia dengan suara lebih keras",
+   "C": "Minta ia kembali setelah mampu berbahasa Indonesia",
+   "D": "Minta bantuan rekan penutur dengan izinnya, lalu cek pemahamannya",
+   "E": "Gunakan aplikasi terjemahan dan gambar alur layanan"
+  },
+  "pembahasan": "Urutan skor menimbang penghormatan yang aktif terhadap perbedaan; pilihan teratas paling sesuai dengan kondisi kasus ini.",
+  "skor": {
+   "A": 4,
+   "B": 2,
+   "C": 1,
+   "D": 5,
+   "E": 3
+  }
+ },
+ {
+  "id": "TKP-0067",
+  "paket": 2,
+  "subtes": "TKP",
+  "materi": "Sosial Budaya",
+  "level": "HOTS",
+  "soal": "Rekan-rekan mengajak Anda membahas perceraian seorang pegawai.",
+  "opsi": {
+   "A": "Tidak ikut dan katakan bahwa itu urusan pribadinya",
+   "B": "Dengarkan tanpa menambahkan komentar apa pun",
+   "C": "Beri tahu pegawai itu siapa saja yang membicarakannya",
+   "D": "Alihkan pembicaraan ke topik pekerjaan",
+   "E": "Luruskan gosip dengan cerita versi yang Anda tahu"
+  },
+  "pembahasan": "Urutan skor menimbang penghormatan yang aktif terhadap perbedaan; pilihan teratas paling sesuai dengan kondisi kasus ini.",
+  "skor": {
+   "A": 5,
+   "B": 3,
+   "C": 2,
+   "D": 4,
+   "E": 1
+  }
+ },
+ {
+  "id": "TKP-0068",
+  "paket": 2,
+  "subtes": "TKP",
+  "materi": "TIK",
+  "level": "HOTS",
+  "soal": "Anda baru saja memasukkan kata sandi kantor di halaman yang ternyata palsu.",
+  "opsi": {
+   "A": "Ganti sandi lewat situs resmi lalu pantau aktivitas akun selama beberapa hari untuk memastikan tidak disalahgunakan",
+   "B": "Tunggu apakah muncul aktivitas yang mencurigakan",
+   "C": "Diam agar tidak dianggap ceroboh",
+   "D": "Segera lapor admin TI dan ganti sandi lewat situs resmi",
+   "E": "Jalankan pemindaian antivirus pada komputer Anda"
+  },
+  "pembahasan": "Urutan skor menimbang pemanfaatan teknologi yang aman dan etis; pilihan teratas paling sesuai dengan kondisi kasus ini.",
+  "skor": {
+   "A": 4,
+   "B": 2,
+   "C": 1,
+   "D": 5,
+   "E": 3
+  }
+ },
+ {
+  "id": "TKP-0069",
+  "paket": 2,
+  "subtes": "TKP",
+  "materi": "TIK",
+  "level": "HOTS",
+  "soal": "Komputer rekan menampilkan data warga dan ia sedang pergi di ruang layanan.",
+  "opsi": {
+   "A": "Biarkan karena itu tanggung jawabnya sendiri",
+   "B": "Kunci layarnya, lalu ingatkan ia secara pribadi",
+   "C": "Panggil ia agar segera kembali ke mejanya",
+   "D": "Tutup semua aplikasinya termasuk yang belum disimpan",
+   "E": "Balikkan monitor sampai ia datang"
+  },
+  "pembahasan": "Urutan skor menimbang pemanfaatan teknologi yang aman dan etis; pilihan teratas paling sesuai dengan kondisi kasus ini.",
+  "skor": {
+   "A": 1,
+   "B": 5,
+   "C": 4,
+   "D": 2,
+   "E": 3
+  }
+ },
+ {
+  "id": "TKP-0070",
+  "paket": 2,
+  "subtes": "TKP",
+  "materi": "TIK",
+  "level": "HOTS",
+  "soal": "Foto tim yang sudah diunggah ternyata memperlihatkan layar berisi data pribadi.",
+  "opsi": {
+   "A": "Minta warganet tidak memperbesar fotonya",
+   "B": "Biarkan karena tulisannya terlalu kecil",
+   "C": "Simpan bukti dan sampaikan pada rapat mingguan",
+   "D": "Minta pengelola akun segera menarik foto dan laporkan paparannya",
+   "E": "Hubungi pengunggah agar mengganti dengan versi yang disamarkan, kemudian informasikan kepada atasan setelah foto diganti"
+  },
+  "pembahasan": "Urutan skor menimbang pemanfaatan teknologi yang aman dan etis; pilihan teratas paling sesuai dengan kondisi kasus ini.",
+  "skor": {
+   "A": 2,
+   "B": 1,
+   "C": 3,
+   "D": 5,
+   "E": 4
+  }
+ },
+ {
+  "id": "TKP-0071",
+  "paket": 2,
+  "subtes": "TKP",
+  "materi": "TIK",
+  "level": "HOTS",
+  "soal": "Tim memakai aplikasi gratis yang belum disetujui untuk mengolah data layanan.",
+  "opsi": {
+   "A": "Pakai terus selama belum ada kejadian kebocoran",
+   "B": "Ajak unit lain memakai agar manfaatnya meluas",
+   "C": "Pakai terus dengan akun khusus tim yang bersandi kuat",
+   "D": "Sampaikan risikonya kepada atasan dan minta arahan",
+   "E": "Hentikan pemakaian data asli dan ajukan penilaian resmi dengan alasan kebutuhannya"
+  },
+  "pembahasan": "Urutan skor menimbang pemanfaatan teknologi yang aman dan etis; pilihan teratas paling sesuai dengan kondisi kasus ini.",
+  "skor": {
+   "A": 2,
+   "B": 1,
+   "C": 3,
+   "D": 4,
+   "E": 5
+  }
+ },
+ {
+  "id": "TKP-0072",
+  "paket": 2,
+  "subtes": "TKP",
+  "materi": "TIK",
+  "level": "HOTS",
+  "soal": "Portal pelaporan tidak dapat diakses satu jam sebelum batas pengiriman.",
+  "opsi": {
+   "A": "Kirim ke surel pribadi pengelola yang Anda kenal",
+   "B": "Ubah tanggal berkas agar tampak tepat waktu",
+   "C": "Dokumentasikan gangguan, lapor pengelola, dan ikuti jalur darurat resmi",
+   "D": "Coba lagi berkala sambil menyiapkan berkas cadangan beserta tangkapan layar yang menunjukkan waktu kejadian",
+   "E": "Tunggu portal pulih lalu kirim tanpa keterangan"
+  },
+  "pembahasan": "Urutan skor menimbang pemanfaatan teknologi yang aman dan etis; pilihan teratas paling sesuai dengan kondisi kasus ini.",
+  "skor": {
+   "A": 3,
+   "B": 1,
+   "C": 5,
+   "D": 4,
+   "E": 2
+  }
+ },
+ {
+  "id": "TKP-0073",
+  "paket": 2,
+  "subtes": "TKP",
+  "materi": "TIK",
+  "level": "HOTS",
+  "soal": "Seseorang mengirim dokumen rahasia ke grup besar pegawai.",
+  "opsi": {
+   "A": "Ingatkan di grup agar tidak ada yang meneruskan dan mengingatkan kembali aturan berbagi dokumen kantor",
+   "B": "Unduh untuk disimpan sebagai bukti di ponsel",
+   "C": "Minta ia menghapus untuk semua, lalu laporkan paparannya",
+   "D": "Hapus berkas itu dari perangkat Anda sendiri",
+   "E": "Teruskan ke atasan lewat grup lain"
+  },
+  "pembahasan": "Urutan skor menimbang pemanfaatan teknologi yang aman dan etis; pilihan teratas paling sesuai dengan kondisi kasus ini.",
+  "skor": {
+   "A": 4,
+   "B": 2,
+   "C": 5,
+   "D": 3,
+   "E": 1
+  }
+ },
+ {
+  "id": "TKP-0074",
+  "paket": 2,
+  "subtes": "TKP",
+  "materi": "TIK",
+  "level": "HOTS",
+  "soal": "Pelatihan sistem baru berbenturan dengan periode tersibuk unit Anda.",
+  "opsi": {
+   "A": "Utus satu orang dan minta ia merangkum bila sempat",
+   "B": "Atur giliran peserta bersama atasan lalu bagikan hasil belajarnya",
+   "C": "Isi presensi daring sambil tetap melayani",
+   "D": "Tunda belajar sampai sistem lama dimatikan",
+   "E": "Ikuti sesi rekaman pada minggu yang sama di jam luang"
+  },
+  "pembahasan": "Urutan skor menimbang pemanfaatan teknologi yang aman dan etis; pilihan teratas paling sesuai dengan kondisi kasus ini.",
+  "skor": {
+   "A": 3,
+   "B": 5,
+   "C": 1,
+   "D": 2,
+   "E": 4
+  }
+ },
+ {
+  "id": "TKP-0075",
+  "paket": 2,
+  "subtes": "TKP",
+  "materi": "TIK",
+  "level": "HOTS",
+  "soal": "Draf buatan alat AI mengutip pasal yang tidak dapat Anda temukan.",
+  "opsi": {
+   "A": "Pakai karena bahasanya meyakinkan",
+   "B": "Cek ke sumber resmi dan buang rujukan yang tidak terbukti",
+   "C": "Tanyakan ulang kepada AI apakah pasal itu benar",
+   "D": "Minta rekan bagian hukum memeriksa seluruh rujukannya",
+   "E": "Hapus nomor pasalnya tetapi pertahankan klaimnya"
+  },
+  "pembahasan": "Urutan skor menimbang pemanfaatan teknologi yang aman dan etis; pilihan teratas paling sesuai dengan kondisi kasus ini.",
+  "skor": {
+   "A": 1,
+   "B": 5,
+   "C": 3,
+   "D": 4,
+   "E": 2
+  }
+ },
+ {
+  "id": "TKP-0076",
+  "paket": 2,
+  "subtes": "TKP",
+  "materi": "Profesionalisme",
+  "level": "HOTS",
+  "soal": "Atasan meminta kajian dua minggu diselesaikan dalam dua hari.",
+  "opsi": {
+   "A": "Serahkan kajian lama dengan tanggal baru",
+   "B": "Diam lalu minta perpanjangan pada hari terakhir",
+   "C": "Minta tambahan anggota untuk mengejar tenggat dengan pembagian bagian yang jelas sejak hari pertama",
+   "D": "Kerjakan lembur sebisanya lalu serahkan hasilnya",
+   "E": "Sampaikan sejak awal apa yang realistis dan tawarkan versi ringkas dengan batasannya"
+  },
+  "pembahasan": "Urutan skor menimbang akuntabilitas dan komitmen pada mutu; pilihan teratas paling sesuai dengan kondisi kasus ini.",
+  "skor": {
+   "A": 2,
+   "B": 1,
+   "C": 4,
+   "D": 3,
+   "E": 5
+  }
+ },
+ {
+  "id": "TKP-0077",
+  "paket": 2,
+  "subtes": "TKP",
+  "materi": "Profesionalisme",
+  "level": "HOTS",
+  "soal": "Atasan mencoret hampir seluruh konsep Anda dengan komentar tajam.",
+  "opsi": {
+   "A": "Kerjakan seadanya karena pasti dicoret lagi",
+   "B": "Jelaskan alasan di balik setiap pilihan Anda",
+   "C": "Minta contoh bagian yang diharapkan, lalu perbaiki",
+   "D": "Perbaiki berdasarkan coretan yang dapat dipahami",
+   "E": "Minta rekan menulis ulang konsep itu"
+  },
+  "pembahasan": "Urutan skor menimbang akuntabilitas dan komitmen pada mutu; pilihan teratas paling sesuai dengan kondisi kasus ini.",
+  "skor": {
+   "A": 1,
+   "B": 3,
+   "C": 5,
+   "D": 4,
+   "E": 2
+  }
+ },
+ {
+  "id": "TKP-0078",
+  "paket": 2,
+  "subtes": "TKP",
+  "materi": "Profesionalisme",
+  "level": "HOTS",
+  "soal": "Target jumlah berkas tercapai, tetapi banyak berkas dikembalikan karena keliru.",
+  "opsi": {
+   "A": "Sampaikan temuan itu dan usulkan ukuran yang juga menilai ketepatan",
+   "B": "Tambahkan pemeriksaan sampel sebelum berkas dikirim sambil mencatat jenis kekeliruan yang paling sering muncul",
+   "C": "Laporkan capaian jumlah saja sesuai indikator",
+   "D": "Perbaiki berkas yang dikembalikan satu per satu",
+   "E": "Hitung berkas yang diperbaiki sebagai capaian baru"
+  },
+  "pembahasan": "Urutan skor menimbang akuntabilitas dan komitmen pada mutu; pilihan teratas paling sesuai dengan kondisi kasus ini.",
+  "skor": {
+   "A": 5,
+   "B": 4,
+   "C": 2,
+   "D": 3,
+   "E": 1
+  }
+ },
+ {
+  "id": "TKP-0079",
+  "paket": 2,
+  "subtes": "TKP",
+  "materi": "Profesionalisme",
+  "level": "HOTS",
+  "soal": "Anda ditawari proyek berbayar dari perusahaan yang perizinannya diproses unit Anda.",
+  "opsi": {
+   "A": "Tolak dan beri tahu atasan tentang tawaran tersebut",
+   "B": "Tunda menerima sampai izin perusahaan itu terbit",
+   "C": "Tanyakan unit kepegawaian sebelum menjawab tawaran, disertai salinan pesan penawaran yang Anda terima",
+   "D": "Terima dengan memakai nama anggota keluarga",
+   "E": "Terima karena dikerjakan di luar jam kantor"
+  },
+  "pembahasan": "Urutan skor menimbang akuntabilitas dan komitmen pada mutu; pilihan teratas paling sesuai dengan kondisi kasus ini.",
+  "skor": {
+   "A": 5,
+   "B": 3,
+   "C": 4,
+   "D": 2,
+   "E": 1
+  }
+ },
+ {
+  "id": "TKP-0080",
+  "paket": 2,
+  "subtes": "TKP",
+  "materi": "Profesionalisme",
+  "level": "HOTS",
+  "soal": "Urusan keluarga membuat Anda beberapa kali keliru dalam pekerjaan penting.",
+  "opsi": {
+   "A": "Minta rekan diam-diam menutupi kekeliruan Anda",
+   "B": "Terbuka secukupnya kepada atasan dan atur sementara pembagian serta pemeriksaan tugas",
+   "C": "Tambah jam kerja untuk memeriksa ulang sendiri",
+   "D": "Abaikan karena urusan pribadi tak boleh disebut",
+   "E": "Ajukan cuti setelah menyerahterimakan tugas mendesak"
+  },
+  "pembahasan": "Urutan skor menimbang akuntabilitas dan komitmen pada mutu; pilihan teratas paling sesuai dengan kondisi kasus ini.",
+  "skor": {
+   "A": 2,
+   "B": 5,
+   "C": 3,
+   "D": 1,
+   "E": 4
+  }
+ },
+ {
+  "id": "TKP-0081",
+  "paket": 2,
+  "subtes": "TKP",
+  "materi": "Profesionalisme",
+  "level": "HOTS",
+  "soal": "Anda dipindahkan ke unit yang jauh dari minat Anda.",
+  "opsi": {
+   "A": "Ajukan keberatan resmi sebelum mulai bekerja",
+   "B": "Kerjakan hanya yang tertulis sampai dipindah lagi",
+   "C": "Jalani dulu sambil mencatat keahlian lama yang berguna",
+   "D": "Pelajari tugas barunya dan sepakati sasaran belajar dengan atasan",
+   "E": "Tunjukkan kekecewaan agar segera dikembalikan"
+  },
+  "pembahasan": "Urutan skor menimbang akuntabilitas dan komitmen pada mutu; pilihan teratas paling sesuai dengan kondisi kasus ini.",
+  "skor": {
+   "A": 3,
+   "B": 2,
+   "C": 4,
+   "D": 5,
+   "E": 1
+  }
+ },
+ {
+  "id": "TKP-0082",
+  "paket": 2,
+  "subtes": "TKP",
+  "materi": "Profesionalisme",
+  "level": "HOTS",
+  "soal": "Saat presentasi, pimpinan menanyakan data yang tidak Anda miliki.",
+  "opsi": {
+   "A": "Sebutkan angka perkiraan dengan nada yakin",
+   "B": "Jelaskan data terdekat yang ada beserta keterbatasannya",
+   "C": "Minta rekan di ruangan menjawab pertanyaan itu",
+   "D": "Alihkan ke bagian presentasi yang Anda kuasai",
+   "E": "Katakan belum punya datanya dan janjikan waktu penyampaian yang pasti"
+  },
+  "pembahasan": "Urutan skor menimbang akuntabilitas dan komitmen pada mutu; pilihan teratas paling sesuai dengan kondisi kasus ini.",
+  "skor": {
+   "A": 1,
+   "B": 4,
+   "C": 3,
+   "D": 2,
+   "E": 5
+  }
+ },
+ {
+  "id": "TKP-0083",
+  "paket": 2,
+  "subtes": "TKP",
+  "materi": "Profesionalisme",
+  "level": "HOTS",
+  "soal": "Satu langkah SOP kini tidak berguna dan memperlambat layanan.",
+  "opsi": {
+   "A": "Jalankan seperti biasa karena revisi bukan tugas Anda",
+   "B": "Bahas di rapat unit untuk mencari pendapat rekan sebelum memutuskan perlu tidaknya mengusulkan perubahan",
+   "C": "Hapus langkah itu dan ajari tim cara baru",
+   "D": "Tetap jalankan sambil mengajukan revisi disertai bukti dampaknya",
+   "E": "Lewati langkah itu bila antrean sedang panjang"
+  },
+  "pembahasan": "Urutan skor menimbang akuntabilitas dan komitmen pada mutu; pilihan teratas paling sesuai dengan kondisi kasus ini.",
+  "skor": {
+   "A": 3,
+   "B": 4,
+   "C": 1,
+   "D": 5,
+   "E": 2
+  }
+ },
+ {
+  "id": "TKP-0084",
+  "paket": 2,
+  "subtes": "TKP",
+  "materi": "Anti Radikalisme",
+  "level": "HOTS",
+  "soal": "Di acara kantor, penceramah mulai menghasut peserta membenci kelompok tertentu.",
+  "opsi": {
+   "A": "Tinggalkan ruangan tanpa memberi keterangan",
+   "B": "Beri tanda kepada moderator untuk mengalihkan materi tanpa membuat peserta merasa acara sedang terganggu",
+   "C": "Biarkan karena kebebasan berbicara tanpa batas",
+   "D": "Sebagai panitia, hentikan sesi dengan santun dan laporkan kepada pimpinan",
+   "E": "Sampaikan keberatan setelah acara selesai"
+  },
+  "pembahasan": "Urutan skor menimbang penolakan pemaksaan secara bijak dengan tetap menghargai hak; pilihan teratas paling sesuai dengan kondisi kasus ini.",
+  "skor": {
+   "A": 2,
+   "B": 4,
+   "C": 1,
+   "D": 5,
+   "E": 3
+  }
+ },
+ {
+  "id": "TKP-0085",
+  "paket": 2,
+  "subtes": "TKP",
+  "materi": "Anti Radikalisme",
+  "level": "HOTS",
+  "soal": "Adik Anda mulai memutus hubungan dengan teman berbeda keyakinan dan memuji aksi kekerasan.",
+  "opsi": {
+   "A": "Debat setiap hari sampai ia menyerah",
+   "B": "Ajak orang tua bersama-sama berbicara dengannya",
+   "C": "Jaga kedekatan, dengarkan, ajak pendamping ahli, dan lapor bila ada rencana bahaya",
+   "D": "Sita ponselnya dan batasi pergaulannya",
+   "E": "Jauhi agar nama Anda tidak terbawa"
+  },
+  "pembahasan": "Urutan skor menimbang penolakan pemaksaan secara bijak dengan tetap menghargai hak; pilihan teratas paling sesuai dengan kondisi kasus ini.",
+  "skor": {
+   "A": 2,
+   "B": 4,
+   "C": 5,
+   "D": 3,
+   "E": 1
+  }
+ },
+ {
+  "id": "TKP-0086",
+  "paket": 2,
+  "subtes": "TKP",
+  "materi": "Anti Radikalisme",
+  "level": "HOTS",
+  "soal": "Tetangga meminta Anda menandatangani penolakan rumah ibadah yang perizinannya sah.",
+  "opsi": {
+   "A": "Minta ketua lingkungan yang memutuskan sikap Anda",
+   "B": "Tidak menandatangani dan tidak membahasnya lagi dengan tetangga mana pun demi menjaga hubungan",
+   "C": "Tanda tangani karena mayoritas sudah setuju",
+   "D": "Tolak dengan santun dan ajak keberatan dibahas lewat dialog yang difasilitasi",
+   "E": "Tanda tangani tanpa ikut aksi lapangan"
+  },
+  "pembahasan": "Urutan skor menimbang penolakan pemaksaan secara bijak dengan tetap menghargai hak; pilihan teratas paling sesuai dengan kondisi kasus ini.",
+  "skor": {
+   "A": 3,
+   "B": 4,
+   "C": 1,
+   "D": 5,
+   "E": 2
+  }
+ },
+ {
+  "id": "TKP-0087",
+  "paket": 2,
+  "subtes": "TKP",
+  "materi": "Anti Radikalisme",
+  "level": "HOTS",
+  "soal": "Sekelompok pegawai mewajibkan rekan lain mengikuti gaya berpakaian berdasarkan keyakinan mereka.",
+  "opsi": {
+   "A": "Sarankan kelompok itu mengimbau dengan lebih halus",
+   "B": "Dukung rekan yang ditekan untuk menyampaikan keberatan kepada atasan dengan disertai catatan kejadiannya",
+   "C": "Sarankan rekan mengikuti demi menghindari konflik",
+   "D": "Tegaskan bahwa aturan resmi yang berlaku dan teruskan ke pengelola kepegawaian",
+   "E": "Buat aturan tandingan yang melarang gaya mereka"
+  },
+  "pembahasan": "Urutan skor menimbang penolakan pemaksaan secara bijak dengan tetap menghargai hak; pilihan teratas paling sesuai dengan kondisi kasus ini.",
+  "skor": {
+   "A": 3,
+   "B": 4,
+   "C": 2,
+   "D": 5,
+   "E": 1
+  }
+ },
+ {
+  "id": "TKP-0088",
+  "paket": 2,
+  "subtes": "TKP",
+  "materi": "Anti Radikalisme",
+  "level": "HOTS",
+  "soal": "Rekan mengkritik keras kebijakan pemerintah dengan data dan tanpa hasutan. Ada yang ingin melaporkannya sebagai radikal.",
+  "opsi": {
+   "A": "Ikut melaporkan supaya tidak dianggap sepaham",
+   "B": "Sarankan rekan menyampaikannya lewat kanal internal",
+   "C": "Diam karena urusan itu di luar tugas Anda",
+   "D": "Sarankan ia berhenti bicara agar aman",
+   "E": "Jelaskan bahwa kritik damai berbeda dari radikalisme dan nilai isinya pada forum tepat"
+  },
+  "pembahasan": "Urutan skor menimbang penolakan pemaksaan secara bijak dengan tetap menghargai hak; pilihan teratas paling sesuai dengan kondisi kasus ini.",
+  "skor": {
+   "A": 1,
+   "B": 4,
+   "C": 3,
+   "D": 2,
+   "E": 5
+  }
+ },
+ {
+  "id": "TKP-0089",
+  "paket": 2,
+  "subtes": "TKP",
+  "materi": "Anti Radikalisme",
+  "level": "HOTS",
+  "soal": "Grup alumni menggalang dana “perjuangan” dengan penerima yang dirahasiakan.",
+  "opsi": {
+   "A": "Sumbang sedikit untuk menghargai pengajaknya",
+   "B": "Teruskan ajakan karena tujuannya terdengar mulia",
+   "C": "Tidak menyumbang dan ingatkan anggota agar memeriksa dulu",
+   "D": "Tahan donasi, minta kejelasan, dan laporkan bila ada indikasi mendukung kekerasan",
+   "E": "Keluar dari grup tanpa berkata apa pun"
+  },
+  "pembahasan": "Urutan skor menimbang penolakan pemaksaan secara bijak dengan tetap menghargai hak; pilihan teratas paling sesuai dengan kondisi kasus ini.",
+  "skor": {
+   "A": 3,
+   "B": 1,
+   "C": 4,
+   "D": 5,
+   "E": 2
+  }
+ },
+ {
+  "id": "TKP-0090",
+  "paket": 2,
+  "subtes": "TKP",
+  "materi": "Anti Radikalisme",
+  "level": "HOTS",
+  "soal": "Warga hendak menutup paksa warung yang mereka anggap melanggar ajaran.",
+  "opsi": {
+   "A": "Sarankan pemilik warung tutup sementara",
+   "B": "Ajak tokoh setempat menenangkan dan membuka dialog antara warga dan pemilik warung di balai pertemuan",
+   "C": "Cegah eskalasi dan segera hubungi aparat berwenang",
+   "D": "Ikut hadir sebagai bentuk kebersamaan warga",
+   "E": "Rekam dan sebarkan agar menjadi pelajaran"
+  },
+  "pembahasan": "Urutan skor menimbang penolakan pemaksaan secara bijak dengan tetap menghargai hak; pilihan teratas paling sesuai dengan kondisi kasus ini.",
+  "skor": {
+   "A": 3,
+   "B": 4,
+   "C": 5,
+   "D": 1,
+   "E": 2
+  }
+ }
+]

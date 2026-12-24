@@ -4,7 +4,7 @@
 const links = [
   ["/", "Homepage"], ["/cv/", "CV"], ["/projects/", "Projects"],
   ["/photography/", "Photography"], ["/anime-list/", "Anime Watching List"],
-  ["/manga-list/", "Manga Reading List"], ["/pembahasan-anime/", "Anime Journal"]
+  ["/manga-list/", "Manga Reading List"], ["/pembahasan-anime/", "Anime Journal"], ["/lab/", "Lab"]
 ];
 
 // Kontak: tampil di sidebar Homepage dan footer semua halaman.
@@ -29,6 +29,7 @@ const gamesNote = "an Endmin and a Dokutah at the same time";
 
 let path = location.pathname.replace(/index\.html$/, "");
 if (!path.endsWith("/")) path += "/";
+if (path === "/to-skd/") path = "/lab/"; // halaman prototipe ikut menyorot tab Lab
 
 const header = document.getElementById("site-header");
 header.innerHTML = '<nav aria-label="Menu utama">' + links.map(([u, t]) =>
