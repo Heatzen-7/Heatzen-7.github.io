@@ -1,6 +1,16 @@
 {
  "anime": [
   {
+   "id": 63754,
+   "title": "Shiotaiou no Satou-san ga Ore ni dake Amai",
+   "image": "https://cdn.myanimelist.net/images/anime/1160/160129.jpg",
+   "url": "https://myanimelist.net/anime/63754",
+   "status": "dropped",
+   "score": 0,
+   "progress": 0,
+   "total": 12
+  },
+  {
    "id": 51711,
    "title": "Hyouken no Majutsushi ga Sekai wo Suberu",
    "image": "https://cdn.myanimelist.net/images/anime/1049/131580.webp",
@@ -43,7 +53,7 @@
   {
    "id": 16353,
    "title": "Love Lab",
-   "image": "https://cdn.myanimelist.net/images/anime/1900/147887.jpg",
+   "image": "https://cdn.myanimelist.net/images/anime/1900/147887.webp",
    "url": "https://myanimelist.net/anime/16353",
    "status": "completed",
    "score": 0,
@@ -63,7 +73,7 @@
   {
    "id": 28677,
    "title": "Yamada-kun to 7-nin no Majo",
-   "image": "https://cdn.myanimelist.net/images/anime/2/73700.webp",
+   "image": "https://cdn.myanimelist.net/images/anime/2/73700.jpg",
    "url": "https://myanimelist.net/anime/28677",
    "status": "completed",
    "score": 0,
@@ -73,7 +83,7 @@
   {
    "id": 6512,
    "title": "Nyan Koi!",
-   "image": "https://cdn.myanimelist.net/images/anime/10/18299.jpg",
+   "image": "https://cdn.myanimelist.net/images/anime/10/18299.webp",
    "url": "https://myanimelist.net/anime/6512",
    "status": "completed",
    "score": 0,
@@ -109,23 +119,13 @@
    "score": 0,
    "progress": 24,
    "total": 24
-  },
-  {
-   "id": 34561,
-   "title": "Re:Creators",
-   "image": "https://cdn.myanimelist.net/images/anime/11/85469.jpg",
-   "url": "https://myanimelist.net/anime/34561",
-   "status": "completed",
-   "score": 0,
-   "progress": 22,
-   "total": 22
   }
  ],
  "manga": [
   {
    "id": 149973,
    "title": "Seitokai ni mo Ana wa Aru!",
-   "image": "https://cdn.myanimelist.net/images/manga/1/268631.jpg",
+   "image": "https://cdn.myanimelist.net/images/manga/1/268631.webp",
    "url": "https://myanimelist.net/manga/149973",
    "status": "reading",
    "score": 0,
@@ -165,7 +165,7 @@
   {
    "id": 171310,
    "title": "Haitatsusaki no Oneesan ga Kowasugiru",
-   "image": "https://cdn.myanimelist.net/images/manga/1/304504.jpg",
+   "image": "https://cdn.myanimelist.net/images/manga/1/304504.webp",
    "url": "https://myanimelist.net/manga/171310",
    "status": "reading",
    "score": 0,
@@ -195,7 +195,7 @@
   {
    "id": 184643,
    "title": "Janome-san wa Hohoemitai!",
-   "image": "https://cdn.myanimelist.net/images/manga/2/343682.jpg",
+   "image": "https://cdn.myanimelist.net/images/manga/2/343682.webp",
    "url": "https://myanimelist.net/manga/184643",
    "status": "reading",
    "score": 0,
@@ -235,7 +235,7 @@
   {
    "id": 35003,
    "title": "Yamada-kun to 7-nin no Majo",
-   "image": "https://cdn.myanimelist.net/images/manga/1/191685.webp",
+   "image": "https://cdn.myanimelist.net/images/manga/1/191685.jpg",
    "url": "https://myanimelist.net/manga/35003",
    "status": "reading",
    "score": 0,
