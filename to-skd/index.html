@@ -40,16 +40,15 @@ const simpan=()=>tulis('skd-aktif',st);
 
 function beranda(){
   clearInterval(tick);
-  const riwayat=baca('skd-riwayat',{}), aktif=baca('skd-aktif',null);
-  const baru=paket.findIndex((_,i)=>!riwayat[i]);
+  try{localStorage.removeItem('skd-riwayat')}catch{}
+  const aktif=baca('skd-aktif',null);
   app.replaceChildren(el('h1',{textContent:'Simulasi TO SKD CPNS'}),
     el('p',{className:'lead',textContent:'110 soal, 100 menit. Ambang batas kebutuhan umum: TWK 65, TIU 80, TKP 166.'}),
     el('div',{className:'tape'}));
   if(aktif&&paket[aktif.p]) app.append(el('p',{},tombol(`Lanjutkan paket ${aktif.p+1}`,()=>{st=aktif;ujian()},'utama')));
-  else if(baru>=0) app.append(el('p',{},tombol(`Mulai paket ${baru+1}`,()=>mulai(baru),'utama')));
-  paket.forEach((_,i)=>{const r=riwayat[i];
-    app.append(el('div',{className:'baris'},el('span',{textContent:`Paket ${i+1}: ${r?`skor terakhir ${r.total}/550`:'belum dikerjakan'}`}),
-      el('span',{},...(r?[tombol('Lihat pembahasan',()=>{st=r.st;hasil()}),' ']:[]),tombol(r?'Ulangi':'Kerjakan',()=>mulai(i)))))});
+  else app.append(el('p',{},tombol('Mulai paket 1',()=>mulai(0),'utama')));
+  paket.forEach((_,i)=>app.append(el('div',{className:'baris'},
+    el('span',{textContent:`Paket ${i+1}: belum dikerjakan`}),tombol('Kerjakan',()=>mulai(i)))));
 }
 function mulai(p){
   const a=baca('skd-aktif',null);
@@ -83,8 +82,6 @@ function ujian(){
 function skor(){const t={TWK:0,TIU:0,TKP:0};paket[st.p].forEach((q,n)=>t[q.subtes]+=nilai(q,st.j[n]));return t}
 function selesai(){
   clearInterval(tick);
-  const t=skor(), r=baca('skd-riwayat',{});
-  r[st.p]={total:t.TWK+t.TIU+t.TKP,st};tulis('skd-riwayat',r);
   try{localStorage.removeItem('skd-aktif')}catch{}
   hasil();
 }
