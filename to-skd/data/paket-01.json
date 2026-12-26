@@ -1332,16 +1332,16 @@
   "subtes": "TIU",
   "materi": "Silogisme",
   "level": "HOTS",
-  "soal": "Hanya berkas lengkap yang diverifikasi. Semua berkas yang diverifikasi mendapat nomor. Berkas K tidak mendapat nomor. Simpulan yang pasti …",
+  "soal": "Jika berkas lengkap dan biaya lunas, izin terbit hari itu. Berkas Rina lengkap, tetapi izinnya tidak terbit hari itu. Simpulan yang pasti …",
   "opsi": {
-   "A": "Berkas bernomor pasti lengkap dan sebaliknya",
-   "B": "Berkas K tidak lengkap",
-   "C": "Berkas K tidak diverifikasi",
-   "D": "Semua berkas lengkap bernomor",
-   "E": "Berkas K lengkap"
+   "A": "Biaya Rina sudah lunas",
+   "B": "Berkas Rina belum lengkap",
+   "C": "Rina tidak membayar apa pun",
+   "D": "Biaya Rina belum lunas",
+   "E": "Izin Rina ditolak selamanya"
   },
-  "pembahasan": "Tanpa nomor berarti tidak diverifikasi; kelengkapan tak dapat dipastikan.",
-  "kunci": "C",
+  "pembahasan": "Berkas lengkap, jadi syarat biaya yang tidak terpenuhi.",
+  "kunci": "D",
   "paket": 1
  },
  {
@@ -1365,16 +1365,16 @@
   "id": "TIU-0020",
   "subtes": "TIU",
   "materi": "Berhitung",
-  "level": "MOTS",
-  "soal": "1⅔ × 0,45 + 35% × 40 − 2³ : 16 = …",
+  "level": "HOTS",
+  "soal": "Nilai yang paling dekat dengan 49,8% × 601 + 24,9 × 8,02 …",
   "opsi": {
-   "A": "13,75",
-   "B": "14,75",
-   "C": "12,25",
-   "D": "15,25",
-   "E": "14,25"
+   "A": "450",
+   "B": "600",
+   "C": "400",
+   "D": "550",
+   "E": "500"
   },
-  "pembahasan": "0,75 + 14 − 0,5 = 14,25.",
+  "pembahasan": "300 + 200.",
   "kunci": "E",
   "paket": 1
  },
@@ -1468,108 +1468,150 @@
   "subtes": "TIU",
   "materi": "Figural Serial",
   "level": "HOTS",
-  "soal": "Gambar berikutnya adalah …",
+  "soal": "Gambar berikutnya dalam urutan ini adalah …",
   "opsi": {
-   "A": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"60\" height=\"60\" stroke=\"black\" stroke-width=\"2\" fill=\"none\"><g transform=\"rotate(45 30 24)\"><path d=\"M30 40V8M22 16L30 8L38 16\"/></g><circle cx=\"30\" cy=\"52\" r=\"3\" fill=\"black\"/></svg>",
-   "B": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"60\" height=\"60\" stroke=\"black\" stroke-width=\"2\" fill=\"none\"><g transform=\"rotate(0 30 24)\"><path d=\"M30 40V8M22 16L30 8L38 16\"/></g><circle cx=\"30\" cy=\"52\" r=\"3\" fill=\"black\"/></svg>",
-   "C": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"60\" height=\"60\" stroke=\"black\" stroke-width=\"2\" fill=\"none\"><g transform=\"rotate(90 30 24)\"><path d=\"M30 40V8M22 16L30 8L38 16\"/></g><circle cx=\"30\" cy=\"52\" r=\"3\" fill=\"black\"/></svg>",
-   "D": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"60\" height=\"60\" stroke=\"black\" stroke-width=\"2\" fill=\"none\"><g transform=\"rotate(90 30 24)\"><path d=\"M30 40V8M22 16L30 8L38 16\"/></g><circle cx=\"25\" cy=\"52\" r=\"3\" fill=\"black\"/><circle cx=\"35\" cy=\"52\" r=\"3\" fill=\"black\"/></svg>",
-   "E": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"60\" height=\"60\" stroke=\"black\" stroke-width=\"2\" fill=\"none\"><g transform=\"rotate(135 30 24)\"><path d=\"M30 40V8M22 16L30 8L38 16\"/></g><circle cx=\"30\" cy=\"52\" r=\"3\" fill=\"black\"/></svg>"
+   "A": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"72\" height=\"72\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"><circle cx=\"30\" cy=\"30\" r=\"24\" fill=\"none\"/><line x1=\"30\" y1=\"30\" x2=\"30.0\" y2=\"18.0\" stroke-width=\"4\"/><line x1=\"30\" y1=\"30\" x2=\"30.0\" y2=\"9.0\" stroke-width=\"2\"/></svg>",
+   "B": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"72\" height=\"72\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"><circle cx=\"30\" cy=\"30\" r=\"24\" fill=\"none\"/><line x1=\"30\" y1=\"30\" x2=\"38.5\" y2=\"38.5\" stroke-width=\"4\"/><line x1=\"30\" y1=\"30\" x2=\"9.0\" y2=\"30.0\" stroke-width=\"2\"/></svg>",
+   "C": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"72\" height=\"72\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"><circle cx=\"30\" cy=\"30\" r=\"24\" fill=\"none\"/><line x1=\"30\" y1=\"30\" x2=\"42.0\" y2=\"30.0\" stroke-width=\"4\"/><line x1=\"30\" y1=\"30\" x2=\"15.2\" y2=\"44.8\" stroke-width=\"2\"/></svg>",
+   "D": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"72\" height=\"72\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"><circle cx=\"30\" cy=\"30\" r=\"24\" fill=\"none\"/><line x1=\"30\" y1=\"30\" x2=\"30.0\" y2=\"42.0\" stroke-width=\"4\"/><line x1=\"30\" y1=\"30\" x2=\"30.0\" y2=\"51.0\" stroke-width=\"2\"/></svg>",
+   "E": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"72\" height=\"72\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"><circle cx=\"30\" cy=\"30\" r=\"24\" fill=\"none\"/><line x1=\"30\" y1=\"30\" x2=\"30.0\" y2=\"18.0\" stroke-width=\"4\"/><line x1=\"30\" y1=\"30\" x2=\"30.0\" y2=\"51.0\" stroke-width=\"2\"/></svg>"
   },
-  "pembahasan": "Putaran +45°, +90°, +135°, +180°; titik bergantian 1 dan 2.",
-  "kunci": "C",
-  "gambar": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 60\" width=\"330\" height=\"60\" stroke=\"black\" stroke-width=\"2\" fill=\"none\"><g transform=\"translate(0)\"><rect x=\"1\" y=\"1\" width=\"58\" height=\"58\" stroke=\"gray\"/><g transform=\"rotate(0 30 24)\"><path d=\"M30 40V8M22 16L30 8L38 16\"/></g><circle cx=\"30\" cy=\"52\" r=\"3\" fill=\"black\"/></g><g transform=\"translate(66)\"><rect x=\"1\" y=\"1\" width=\"58\" height=\"58\" stroke=\"gray\"/><g transform=\"rotate(45 30 24)\"><path d=\"M30 40V8M22 16L30 8L38 16\"/></g><circle cx=\"25\" cy=\"52\" r=\"3\" fill=\"black\"/><circle cx=\"35\" cy=\"52\" r=\"3\" fill=\"black\"/></g><g transform=\"translate(132)\"><rect x=\"1\" y=\"1\" width=\"58\" height=\"58\" stroke=\"gray\"/><g transform=\"rotate(135 30 24)\"><path d=\"M30 40V8M22 16L30 8L38 16\"/></g><circle cx=\"30\" cy=\"52\" r=\"3\" fill=\"black\"/></g><g transform=\"translate(198)\"><rect x=\"1\" y=\"1\" width=\"58\" height=\"58\" stroke=\"gray\"/><g transform=\"rotate(270 30 24)\"><path d=\"M30 40V8M22 16L30 8L38 16\"/></g><circle cx=\"25\" cy=\"52\" r=\"3\" fill=\"black\"/><circle cx=\"35\" cy=\"52\" r=\"3\" fill=\"black\"/></g><g transform=\"translate(264)\"><rect x=\"1\" y=\"1\" width=\"58\" height=\"58\" stroke=\"gray\"/><text x=\"30\" y=\"40\" font-size=\"28\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">?</text></g></svg>",
-  "paket": 1
+  "pembahasan": "Jarum pendek berputar 90°, jarum panjang 45° tiap langkah.",
+  "kunci": "E",
+  "paket": 1,
+  "tata": "serial",
+  "gambar_urut": [
+   "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"72\" height=\"72\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"><circle cx=\"30\" cy=\"30\" r=\"24\" fill=\"none\"/><line x1=\"30\" y1=\"30\" x2=\"30.0\" y2=\"18.0\" stroke-width=\"4\"/><line x1=\"30\" y1=\"30\" x2=\"30.0\" y2=\"9.0\" stroke-width=\"2\"/></svg>",
+   "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"72\" height=\"72\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"><circle cx=\"30\" cy=\"30\" r=\"24\" fill=\"none\"/><line x1=\"30\" y1=\"30\" x2=\"42.0\" y2=\"30.0\" stroke-width=\"4\"/><line x1=\"30\" y1=\"30\" x2=\"44.8\" y2=\"15.2\" stroke-width=\"2\"/></svg>",
+   "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"72\" height=\"72\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"><circle cx=\"30\" cy=\"30\" r=\"24\" fill=\"none\"/><line x1=\"30\" y1=\"30\" x2=\"30.0\" y2=\"42.0\" stroke-width=\"4\"/><line x1=\"30\" y1=\"30\" x2=\"51.0\" y2=\"30.0\" stroke-width=\"2\"/></svg>",
+   "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"72\" height=\"72\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"><circle cx=\"30\" cy=\"30\" r=\"24\" fill=\"none\"/><line x1=\"30\" y1=\"30\" x2=\"18.0\" y2=\"30.0\" stroke-width=\"4\"/><line x1=\"30\" y1=\"30\" x2=\"44.8\" y2=\"44.8\" stroke-width=\"2\"/></svg>"
+  ]
  },
  {
   "id": "TIU-0027",
   "subtes": "TIU",
   "materi": "Figural Serial",
   "level": "HOTS",
-  "soal": "Gambar berikutnya adalah …",
+  "soal": "Gambar berikutnya dalam urutan ini adalah …",
   "opsi": {
-   "A": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"60\" height=\"60\" stroke=\"black\" stroke-width=\"2\" fill=\"none\"><polygon points=\"30.0,8.0 47.2,16.3 51.4,34.9 39.5,49.8 20.5,49.8 8.6,34.9 12.8,16.3\" fill=\"none\"/></svg>",
-   "B": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"60\" height=\"60\" stroke=\"black\" stroke-width=\"2\" fill=\"none\"><polygon points=\"30.0,8.0 49.1,19.0 49.1,41.0 30.0,52.0 10.9,41.0 10.9,19.0\" fill=\"none\"/></svg>",
-   "C": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"60\" height=\"60\" stroke=\"black\" stroke-width=\"2\" fill=\"none\"><polygon points=\"30.0,8.0 47.2,16.3 51.4,34.9 39.5,49.8 20.5,49.8 8.6,34.9 12.8,16.3\" fill=\"black\"/></svg>",
-   "D": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"60\" height=\"60\" stroke=\"black\" stroke-width=\"2\" fill=\"none\"><polygon points=\"30.0,8.0 45.6,14.4 52.0,30.0 45.6,45.6 30.0,52.0 14.4,45.6 8.0,30.0 14.4,14.4\" fill=\"none\"/></svg>",
-   "E": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"60\" height=\"60\" stroke=\"black\" stroke-width=\"2\" fill=\"none\"><polygon points=\"30.0,8.0 50.9,23.2 42.9,47.8 17.1,47.8 9.1,23.2\" fill=\"black\"/></svg>"
+   "A": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"72\" height=\"72\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"><circle cx=\"30\" cy=\"30\" r=\"24\" fill=\"none\"/><path d=\"M30 30L30.0 6.0A24 24 0 0 1 47.0 13.0Z\" fill=\"black\"/><path d=\"M30 30L47.0 13.0A24 24 0 0 1 54.0 30.0Z\" fill=\"black\"/><path d=\"M30 30L54.0 30.0A24 24 0 0 1 47.0 47.0Z\" fill=\"black\"/><path d=\"M30 30L47.0 47.0A24 24 0 0 1 30.0 54.0Z\" fill=\"black\"/><path d=\"M30 30L30.0 54.0A24 24 0 0 1 13.0 47.0Z\" fill=\"black\"/><line x1=\"30\" y1=\"30\" x2=\"30.0\" y2=\"6.0\" stroke-width=\"1\"/><line x1=\"30\" y1=\"30\" x2=\"47.0\" y2=\"13.0\" stroke-width=\"1\"/><line x1=\"30\" y1=\"30\" x2=\"54.0\" y2=\"30.0\" stroke-width=\"1\"/><line x1=\"30\" y1=\"30\" x2=\"47.0\" y2=\"47.0\" stroke-width=\"1\"/><line x1=\"30\" y1=\"30\" x2=\"30.0\" y2=\"54.0\" stroke-width=\"1\"/><line x1=\"30\" y1=\"30\" x2=\"13.0\" y2=\"47.0\" stroke-width=\"1\"/><line x1=\"30\" y1=\"30\" x2=\"6.0\" y2=\"30.0\" stroke-width=\"1\"/><line x1=\"30\" y1=\"30\" x2=\"13.0\" y2=\"13.0\" stroke-width=\"1\"/></svg>",
+   "B": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"72\" height=\"72\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"><circle cx=\"30\" cy=\"30\" r=\"24\" fill=\"none\"/><path d=\"M30 30L54.0 30.0A24 24 0 0 1 47.0 47.0Z\" fill=\"black\"/><path d=\"M30 30L47.0 47.0A24 24 0 0 1 30.0 54.0Z\" fill=\"black\"/><path d=\"M30 30L30.0 54.0A24 24 0 0 1 13.0 47.0Z\" fill=\"black\"/><path d=\"M30 30L13.0 47.0A24 24 0 0 1 6.0 30.0Z\" fill=\"black\"/><path d=\"M30 30L6.0 30.0A24 24 0 0 1 13.0 13.0Z\" fill=\"black\"/><line x1=\"30\" y1=\"30\" x2=\"30.0\" y2=\"6.0\" stroke-width=\"1\"/><line x1=\"30\" y1=\"30\" x2=\"47.0\" y2=\"13.0\" stroke-width=\"1\"/><line x1=\"30\" y1=\"30\" x2=\"54.0\" y2=\"30.0\" stroke-width=\"1\"/><line x1=\"30\" y1=\"30\" x2=\"47.0\" y2=\"47.0\" stroke-width=\"1\"/><line x1=\"30\" y1=\"30\" x2=\"30.0\" y2=\"54.0\" stroke-width=\"1\"/><line x1=\"30\" y1=\"30\" x2=\"13.0\" y2=\"47.0\" stroke-width=\"1\"/><line x1=\"30\" y1=\"30\" x2=\"6.0\" y2=\"30.0\" stroke-width=\"1\"/><line x1=\"30\" y1=\"30\" x2=\"13.0\" y2=\"13.0\" stroke-width=\"1\"/></svg>",
+   "C": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"72\" height=\"72\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"><circle cx=\"30\" cy=\"30\" r=\"24\" fill=\"none\"/><path d=\"M30 30L47.0 13.0A24 24 0 0 1 54.0 30.0Z\" fill=\"black\"/><path d=\"M30 30L54.0 30.0A24 24 0 0 1 47.0 47.0Z\" fill=\"black\"/><path d=\"M30 30L47.0 47.0A24 24 0 0 1 30.0 54.0Z\" fill=\"black\"/><path d=\"M30 30L30.0 54.0A24 24 0 0 1 13.0 47.0Z\" fill=\"black\"/><path d=\"M30 30L13.0 47.0A24 24 0 0 1 6.0 30.0Z\" fill=\"black\"/><line x1=\"30\" y1=\"30\" x2=\"30.0\" y2=\"6.0\" stroke-width=\"1\"/><line x1=\"30\" y1=\"30\" x2=\"47.0\" y2=\"13.0\" stroke-width=\"1\"/><line x1=\"30\" y1=\"30\" x2=\"54.0\" y2=\"30.0\" stroke-width=\"1\"/><line x1=\"30\" y1=\"30\" x2=\"47.0\" y2=\"47.0\" stroke-width=\"1\"/><line x1=\"30\" y1=\"30\" x2=\"30.0\" y2=\"54.0\" stroke-width=\"1\"/><line x1=\"30\" y1=\"30\" x2=\"13.0\" y2=\"47.0\" stroke-width=\"1\"/><line x1=\"30\" y1=\"30\" x2=\"6.0\" y2=\"30.0\" stroke-width=\"1\"/><line x1=\"30\" y1=\"30\" x2=\"13.0\" y2=\"13.0\" stroke-width=\"1\"/></svg>",
+   "D": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"72\" height=\"72\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"><circle cx=\"30\" cy=\"30\" r=\"24\" fill=\"none\"/><path d=\"M30 30L30.0 6.0A24 24 0 0 1 47.0 13.0Z\" fill=\"black\"/><path d=\"M30 30L47.0 13.0A24 24 0 0 1 54.0 30.0Z\" fill=\"black\"/><path d=\"M30 30L54.0 30.0A24 24 0 0 1 47.0 47.0Z\" fill=\"black\"/><path d=\"M30 30L47.0 47.0A24 24 0 0 1 30.0 54.0Z\" fill=\"black\"/><path d=\"M30 30L13.0 13.0A24 24 0 0 1 30.0 6.0Z\" fill=\"black\"/><line x1=\"30\" y1=\"30\" x2=\"30.0\" y2=\"6.0\" stroke-width=\"1\"/><line x1=\"30\" y1=\"30\" x2=\"47.0\" y2=\"13.0\" stroke-width=\"1\"/><line x1=\"30\" y1=\"30\" x2=\"54.0\" y2=\"30.0\" stroke-width=\"1\"/><line x1=\"30\" y1=\"30\" x2=\"47.0\" y2=\"47.0\" stroke-width=\"1\"/><line x1=\"30\" y1=\"30\" x2=\"30.0\" y2=\"54.0\" stroke-width=\"1\"/><line x1=\"30\" y1=\"30\" x2=\"13.0\" y2=\"47.0\" stroke-width=\"1\"/><line x1=\"30\" y1=\"30\" x2=\"6.0\" y2=\"30.0\" stroke-width=\"1\"/><line x1=\"30\" y1=\"30\" x2=\"13.0\" y2=\"13.0\" stroke-width=\"1\"/></svg>",
+   "E": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"72\" height=\"72\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"><circle cx=\"30\" cy=\"30\" r=\"24\" fill=\"none\"/><path d=\"M30 30L30.0 6.0A24 24 0 0 1 47.0 13.0Z\" fill=\"black\"/><path d=\"M30 30L47.0 13.0A24 24 0 0 1 54.0 30.0Z\" fill=\"black\"/><path d=\"M30 30L54.0 30.0A24 24 0 0 1 47.0 47.0Z\" fill=\"black\"/><path d=\"M30 30L47.0 47.0A24 24 0 0 1 30.0 54.0Z\" fill=\"black\"/><line x1=\"30\" y1=\"30\" x2=\"30.0\" y2=\"6.0\" stroke-width=\"1\"/><line x1=\"30\" y1=\"30\" x2=\"47.0\" y2=\"13.0\" stroke-width=\"1\"/><line x1=\"30\" y1=\"30\" x2=\"54.0\" y2=\"30.0\" stroke-width=\"1\"/><line x1=\"30\" y1=\"30\" x2=\"47.0\" y2=\"47.0\" stroke-width=\"1\"/><line x1=\"30\" y1=\"30\" x2=\"30.0\" y2=\"54.0\" stroke-width=\"1\"/><line x1=\"30\" y1=\"30\" x2=\"13.0\" y2=\"47.0\" stroke-width=\"1\"/><line x1=\"30\" y1=\"30\" x2=\"6.0\" y2=\"30.0\" stroke-width=\"1\"/><line x1=\"30\" y1=\"30\" x2=\"13.0\" y2=\"13.0\" stroke-width=\"1\"/></svg>"
   },
-  "pembahasan": "Sisi bertambah satu; isi bergantian.",
+  "pembahasan": "Awal arsiran maju 2 juring dan jumlah juring bertambah 1.",
   "kunci": "A",
-  "gambar": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 60\" width=\"330\" height=\"60\" stroke=\"black\" stroke-width=\"2\" fill=\"none\"><g transform=\"translate(0)\"><rect x=\"1\" y=\"1\" width=\"58\" height=\"58\" stroke=\"gray\"/><polygon points=\"30.0,8.0 49.1,41.0 10.9,41.0\" fill=\"none\"/></g><g transform=\"translate(66)\"><rect x=\"1\" y=\"1\" width=\"58\" height=\"58\" stroke=\"gray\"/><polygon points=\"30.0,8.0 52.0,30.0 30.0,52.0 8.0,30.0\" fill=\"black\"/></g><g transform=\"translate(132)\"><rect x=\"1\" y=\"1\" width=\"58\" height=\"58\" stroke=\"gray\"/><polygon points=\"30.0,8.0 50.9,23.2 42.9,47.8 17.1,47.8 9.1,23.2\" fill=\"none\"/></g><g transform=\"translate(198)\"><rect x=\"1\" y=\"1\" width=\"58\" height=\"58\" stroke=\"gray\"/><polygon points=\"30.0,8.0 49.1,19.0 49.1,41.0 30.0,52.0 10.9,41.0 10.9,19.0\" fill=\"black\"/></g><g transform=\"translate(264)\"><rect x=\"1\" y=\"1\" width=\"58\" height=\"58\" stroke=\"gray\"/><text x=\"30\" y=\"40\" font-size=\"28\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">?</text></g></svg>",
-  "paket": 1
+  "paket": 1,
+  "tata": "serial",
+  "gambar_urut": [
+   "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"72\" height=\"72\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"><circle cx=\"30\" cy=\"30\" r=\"24\" fill=\"none\"/><path d=\"M30 30L30.0 6.0A24 24 0 0 1 47.0 13.0Z\" fill=\"black\"/><line x1=\"30\" y1=\"30\" x2=\"30.0\" y2=\"6.0\" stroke-width=\"1\"/><line x1=\"30\" y1=\"30\" x2=\"47.0\" y2=\"13.0\" stroke-width=\"1\"/><line x1=\"30\" y1=\"30\" x2=\"54.0\" y2=\"30.0\" stroke-width=\"1\"/><line x1=\"30\" y1=\"30\" x2=\"47.0\" y2=\"47.0\" stroke-width=\"1\"/><line x1=\"30\" y1=\"30\" x2=\"30.0\" y2=\"54.0\" stroke-width=\"1\"/><line x1=\"30\" y1=\"30\" x2=\"13.0\" y2=\"47.0\" stroke-width=\"1\"/><line x1=\"30\" y1=\"30\" x2=\"6.0\" y2=\"30.0\" stroke-width=\"1\"/><line x1=\"30\" y1=\"30\" x2=\"13.0\" y2=\"13.0\" stroke-width=\"1\"/></svg>",
+   "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"72\" height=\"72\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"><circle cx=\"30\" cy=\"30\" r=\"24\" fill=\"none\"/><path d=\"M30 30L54.0 30.0A24 24 0 0 1 47.0 47.0Z\" fill=\"black\"/><path d=\"M30 30L47.0 47.0A24 24 0 0 1 30.0 54.0Z\" fill=\"black\"/><line x1=\"30\" y1=\"30\" x2=\"30.0\" y2=\"6.0\" stroke-width=\"1\"/><line x1=\"30\" y1=\"30\" x2=\"47.0\" y2=\"13.0\" stroke-width=\"1\"/><line x1=\"30\" y1=\"30\" x2=\"54.0\" y2=\"30.0\" stroke-width=\"1\"/><line x1=\"30\" y1=\"30\" x2=\"47.0\" y2=\"47.0\" stroke-width=\"1\"/><line x1=\"30\" y1=\"30\" x2=\"30.0\" y2=\"54.0\" stroke-width=\"1\"/><line x1=\"30\" y1=\"30\" x2=\"13.0\" y2=\"47.0\" stroke-width=\"1\"/><line x1=\"30\" y1=\"30\" x2=\"6.0\" y2=\"30.0\" stroke-width=\"1\"/><line x1=\"30\" y1=\"30\" x2=\"13.0\" y2=\"13.0\" stroke-width=\"1\"/></svg>",
+   "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"72\" height=\"72\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"><circle cx=\"30\" cy=\"30\" r=\"24\" fill=\"none\"/><path d=\"M30 30L30.0 54.0A24 24 0 0 1 13.0 47.0Z\" fill=\"black\"/><path d=\"M30 30L13.0 47.0A24 24 0 0 1 6.0 30.0Z\" fill=\"black\"/><path d=\"M30 30L6.0 30.0A24 24 0 0 1 13.0 13.0Z\" fill=\"black\"/><line x1=\"30\" y1=\"30\" x2=\"30.0\" y2=\"6.0\" stroke-width=\"1\"/><line x1=\"30\" y1=\"30\" x2=\"47.0\" y2=\"13.0\" stroke-width=\"1\"/><line x1=\"30\" y1=\"30\" x2=\"54.0\" y2=\"30.0\" stroke-width=\"1\"/><line x1=\"30\" y1=\"30\" x2=\"47.0\" y2=\"47.0\" stroke-width=\"1\"/><line x1=\"30\" y1=\"30\" x2=\"30.0\" y2=\"54.0\" stroke-width=\"1\"/><line x1=\"30\" y1=\"30\" x2=\"13.0\" y2=\"47.0\" stroke-width=\"1\"/><line x1=\"30\" y1=\"30\" x2=\"6.0\" y2=\"30.0\" stroke-width=\"1\"/><line x1=\"30\" y1=\"30\" x2=\"13.0\" y2=\"13.0\" stroke-width=\"1\"/></svg>",
+   "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"72\" height=\"72\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"><circle cx=\"30\" cy=\"30\" r=\"24\" fill=\"none\"/><path d=\"M30 30L30.0 6.0A24 24 0 0 1 47.0 13.0Z\" fill=\"black\"/><path d=\"M30 30L47.0 13.0A24 24 0 0 1 54.0 30.0Z\" fill=\"black\"/><path d=\"M30 30L6.0 30.0A24 24 0 0 1 13.0 13.0Z\" fill=\"black\"/><path d=\"M30 30L13.0 13.0A24 24 0 0 1 30.0 6.0Z\" fill=\"black\"/><line x1=\"30\" y1=\"30\" x2=\"30.0\" y2=\"6.0\" stroke-width=\"1\"/><line x1=\"30\" y1=\"30\" x2=\"47.0\" y2=\"13.0\" stroke-width=\"1\"/><line x1=\"30\" y1=\"30\" x2=\"54.0\" y2=\"30.0\" stroke-width=\"1\"/><line x1=\"30\" y1=\"30\" x2=\"47.0\" y2=\"47.0\" stroke-width=\"1\"/><line x1=\"30\" y1=\"30\" x2=\"30.0\" y2=\"54.0\" stroke-width=\"1\"/><line x1=\"30\" y1=\"30\" x2=\"13.0\" y2=\"47.0\" stroke-width=\"1\"/><line x1=\"30\" y1=\"30\" x2=\"6.0\" y2=\"30.0\" stroke-width=\"1\"/><line x1=\"30\" y1=\"30\" x2=\"13.0\" y2=\"13.0\" stroke-width=\"1\"/></svg>"
+  ]
  },
  {
   "id": "TIU-0028",
   "subtes": "TIU",
   "materi": "Figural Analogi",
   "level": "HOTS",
-  "soal": "Gambar 1 : gambar 2 = gambar 3 : … (perhatikan pertukaran dan isi)",
+  "soal": "Gambar pertama berbanding gambar kedua, seperti gambar ketiga berbanding …",
   "opsi": {
-   "A": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"60\" height=\"60\" stroke=\"black\" stroke-width=\"2\" fill=\"none\"><circle cx=\"30\" cy=\"30\" r=\"24\" fill=\"none\"/><polygon points=\"30.0,20.0 39.5,26.9 35.9,38.1 24.1,38.1 20.5,26.9\" fill=\"black\"/></svg>",
-   "B": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"60\" height=\"60\" stroke=\"black\" stroke-width=\"2\" fill=\"none\"><polygon points=\"30.0,6.0 52.8,22.6 44.1,49.4 15.9,49.4 7.2,22.6\" fill=\"none\"/><circle cx=\"30\" cy=\"30\" r=\"10\" fill=\"none\"/></svg>",
-   "C": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"60\" height=\"60\" stroke=\"black\" stroke-width=\"2\" fill=\"none\"><polygon points=\"30.0,6.0 52.8,22.6 44.1,49.4 15.9,49.4 7.2,22.6\" fill=\"none\"/><circle cx=\"30\" cy=\"30\" r=\"10\" fill=\"black\"/></svg>",
-   "D": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"60\" height=\"60\" stroke=\"black\" stroke-width=\"2\" fill=\"none\"><polygon points=\"30.0,6.0 54.0,30.0 30.0,54.0 6.0,30.0\" fill=\"none\"/><circle cx=\"30\" cy=\"30\" r=\"10\" fill=\"black\"/></svg>",
-   "E": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"60\" height=\"60\" stroke=\"black\" stroke-width=\"2\" fill=\"none\"><polygon points=\"30.0,6.0 52.8,22.6 44.1,49.4 15.9,49.4 7.2,22.6\" fill=\"none\"/><polygon points=\"30.0,20.0 39.5,26.9 35.9,38.1 24.1,38.1 20.5,26.9\" fill=\"black\"/></svg>"
+   "A": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"72\" height=\"72\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"><polygon points=\"30.0,3.0 55.7,21.7 45.9,51.8 14.1,51.8 4.3,21.7\" fill=\"none\"/><circle cx=\"30.0\" cy=\"21.0\" r=\"3\" fill=\"black\"/><circle cx=\"37.8\" cy=\"34.5\" r=\"3\" fill=\"black\"/><circle cx=\"22.2\" cy=\"34.5\" r=\"3\" fill=\"black\"/></svg>",
+   "B": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"72\" height=\"72\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"><polygon points=\"30.0,3.0 55.7,21.7 45.9,51.8 14.1,51.8 4.3,21.7\" fill=\"none\"/><circle cx=\"30.0\" cy=\"21.0\" r=\"3\" fill=\"black\"/><circle cx=\"39.0\" cy=\"30.0\" r=\"3\" fill=\"black\"/><circle cx=\"30.0\" cy=\"39.0\" r=\"3\" fill=\"black\"/><circle cx=\"21.0\" cy=\"30.0\" r=\"3\" fill=\"black\"/></svg>",
+   "C": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"72\" height=\"72\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"><polygon points=\"30.0,3.0 55.7,21.7 45.9,51.8 14.1,51.8 4.3,21.7\" fill=\"none\"/><circle cx=\"30.0\" cy=\"21.0\" r=\"3\" fill=\"black\"/><circle cx=\"38.6\" cy=\"27.2\" r=\"3\" fill=\"black\"/><circle cx=\"35.3\" cy=\"37.3\" r=\"3\" fill=\"black\"/><circle cx=\"24.7\" cy=\"37.3\" r=\"3\" fill=\"black\"/><circle cx=\"21.4\" cy=\"27.2\" r=\"3\" fill=\"black\"/></svg>",
+   "D": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"72\" height=\"72\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"><polygon points=\"30.0,3.0 55.7,21.7 45.9,51.8 14.1,51.8 4.3,21.7\" fill=\"none\"/><circle cx=\"30.0\" cy=\"21.0\" r=\"3\" fill=\"black\"/><circle cx=\"37.8\" cy=\"25.5\" r=\"3\" fill=\"black\"/><circle cx=\"37.8\" cy=\"34.5\" r=\"3\" fill=\"black\"/><circle cx=\"30.0\" cy=\"39.0\" r=\"3\" fill=\"black\"/><circle cx=\"22.2\" cy=\"34.5\" r=\"3\" fill=\"black\"/><circle cx=\"22.2\" cy=\"25.5\" r=\"3\" fill=\"black\"/></svg>",
+   "E": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"72\" height=\"72\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"><polygon points=\"30.0,3.0 53.4,43.5 6.6,43.5\" fill=\"none\"/><circle cx=\"30.0\" cy=\"21.0\" r=\"3\" fill=\"black\"/><circle cx=\"38.6\" cy=\"27.2\" r=\"3\" fill=\"black\"/><circle cx=\"35.3\" cy=\"37.3\" r=\"3\" fill=\"black\"/><circle cx=\"24.7\" cy=\"37.3\" r=\"3\" fill=\"black\"/><circle cx=\"21.4\" cy=\"27.2\" r=\"3\" fill=\"black\"/></svg>"
   },
-  "pembahasan": "Bentuk luar dan dalam bertukar; bagian dalam menjadi hitam.",
+  "pembahasan": "Jumlah titik di dalam sama dengan jumlah sisi bangun.",
   "kunci": "C",
-  "gambar": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 264 60\" width=\"264\" height=\"60\" stroke=\"black\" stroke-width=\"2\" fill=\"none\"><g transform=\"translate(0)\"><rect x=\"1\" y=\"1\" width=\"58\" height=\"58\" stroke=\"gray\"/><polygon points=\"30.0,6.0 54.0,30.0 30.0,54.0 6.0,30.0\" fill=\"none\"/><polygon points=\"30.0,20.0 38.7,35.0 21.3,35.0\" fill=\"none\"/></g><g transform=\"translate(66)\"><rect x=\"1\" y=\"1\" width=\"58\" height=\"58\" stroke=\"gray\"/><polygon points=\"30.0,6.0 50.8,42.0 9.2,42.0\" fill=\"none\"/><polygon points=\"30.0,20.0 40.0,30.0 30.0,40.0 20.0,30.0\" fill=\"black\"/></g><g transform=\"translate(132)\"><rect x=\"1\" y=\"1\" width=\"58\" height=\"58\" stroke=\"gray\"/><circle cx=\"30\" cy=\"30\" r=\"24\" fill=\"none\"/><polygon points=\"30.0,20.0 39.5,26.9 35.9,38.1 24.1,38.1 20.5,26.9\" fill=\"none\"/></g><g transform=\"translate(198)\"><rect x=\"1\" y=\"1\" width=\"58\" height=\"58\" stroke=\"gray\"/><text x=\"30\" y=\"40\" font-size=\"28\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">?</text></g></svg>",
-  "paket": 1
+  "paket": 1,
+  "tata": "analogi",
+  "gambar_urut": [
+   "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"72\" height=\"72\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"><polygon points=\"30.0,3.0 53.4,43.5 6.6,43.5\" fill=\"none\"/></svg>",
+   "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"72\" height=\"72\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"><polygon points=\"30.0,3.0 53.4,43.5 6.6,43.5\" fill=\"none\"/><circle cx=\"30.0\" cy=\"21.0\" r=\"3\" fill=\"black\"/><circle cx=\"37.8\" cy=\"34.5\" r=\"3\" fill=\"black\"/><circle cx=\"22.2\" cy=\"34.5\" r=\"3\" fill=\"black\"/></svg>",
+   "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"72\" height=\"72\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"><polygon points=\"30.0,3.0 55.7,21.7 45.9,51.8 14.1,51.8 4.3,21.7\" fill=\"none\"/></svg>"
+  ]
  },
  {
   "id": "TIU-0029",
   "subtes": "TIU",
   "materi": "Figural Analogi",
   "level": "HOTS",
-  "soal": "Gambar 1 : gambar 2 = gambar 3 : …",
+  "soal": "Gambar pertama berbanding gambar kedua, seperti gambar ketiga berbanding …",
   "opsi": {
-   "A": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"60\" height=\"60\" stroke=\"black\" stroke-width=\"2\" fill=\"none\"><g transform=\"rotate(315 30 24)\"><path d=\"M30 40V8M22 16L30 8L38 16\"/></g><circle cx=\"20\" cy=\"52\" r=\"3\" fill=\"black\"/><circle cx=\"30\" cy=\"52\" r=\"3\" fill=\"black\"/><circle cx=\"40\" cy=\"52\" r=\"3\" fill=\"black\"/></svg>",
-   "B": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"60\" height=\"60\" stroke=\"black\" stroke-width=\"2\" fill=\"none\"><g transform=\"rotate(315 30 24)\"><path d=\"M30 40V8M22 16L30 8L38 16\"/></g><circle cx=\"30\" cy=\"52\" r=\"3\" fill=\"black\"/></svg>",
-   "C": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"60\" height=\"60\" stroke=\"black\" stroke-width=\"2\" fill=\"none\"><g transform=\"rotate(315 30 24)\"><path d=\"M30 40V8M22 16L30 8L38 16\"/></g><circle cx=\"25\" cy=\"52\" r=\"3\" fill=\"black\"/><circle cx=\"35\" cy=\"52\" r=\"3\" fill=\"black\"/></svg>",
-   "D": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"60\" height=\"60\" stroke=\"black\" stroke-width=\"2\" fill=\"none\"><g transform=\"rotate(135 30 24)\"><path d=\"M30 40V8M22 16L30 8L38 16\"/></g><circle cx=\"20\" cy=\"52\" r=\"3\" fill=\"black\"/><circle cx=\"30\" cy=\"52\" r=\"3\" fill=\"black\"/><circle cx=\"40\" cy=\"52\" r=\"3\" fill=\"black\"/></svg>",
-   "E": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"60\" height=\"60\" stroke=\"black\" stroke-width=\"2\" fill=\"none\"><g transform=\"rotate(45 30 24)\"><path d=\"M30 40V8M22 16L30 8L38 16\"/></g><circle cx=\"20\" cy=\"52\" r=\"3\" fill=\"black\"/><circle cx=\"30\" cy=\"52\" r=\"3\" fill=\"black\"/><circle cx=\"40\" cy=\"52\" r=\"3\" fill=\"black\"/></svg>"
+   "A": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"72\" height=\"72\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"><line x1=\"10\" y1=\"10\" x2=\"10\" y2=\"30\" stroke-width=\"3\"/><line x1=\"50\" y1=\"10\" x2=\"30\" y2=\"30\" stroke-width=\"3\"/><line x1=\"10\" y1=\"30\" x2=\"30\" y2=\"30\" stroke-width=\"3\"/><circle cx=\"10\" cy=\"10\" r=\"1.5\" fill=\"black\"/><circle cx=\"30\" cy=\"10\" r=\"1.5\" fill=\"black\"/><circle cx=\"50\" cy=\"10\" r=\"1.5\" fill=\"black\"/><circle cx=\"10\" cy=\"30\" r=\"1.5\" fill=\"black\"/><circle cx=\"30\" cy=\"30\" r=\"1.5\" fill=\"black\"/><circle cx=\"50\" cy=\"30\" r=\"1.5\" fill=\"black\"/><circle cx=\"10\" cy=\"50\" r=\"1.5\" fill=\"black\"/><circle cx=\"30\" cy=\"50\" r=\"1.5\" fill=\"black\"/><circle cx=\"50\" cy=\"50\" r=\"1.5\" fill=\"black\"/></svg>",
+   "B": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"72\" height=\"72\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"><line x1=\"30\" y1=\"30\" x2=\"50\" y2=\"30\" stroke-width=\"3\"/><line x1=\"30\" y1=\"30\" x2=\"10\" y2=\"50\" stroke-width=\"3\"/><line x1=\"50\" y1=\"30\" x2=\"50\" y2=\"50\" stroke-width=\"3\"/><circle cx=\"10\" cy=\"10\" r=\"1.5\" fill=\"black\"/><circle cx=\"30\" cy=\"10\" r=\"1.5\" fill=\"black\"/><circle cx=\"50\" cy=\"10\" r=\"1.5\" fill=\"black\"/><circle cx=\"10\" cy=\"30\" r=\"1.5\" fill=\"black\"/><circle cx=\"30\" cy=\"30\" r=\"1.5\" fill=\"black\"/><circle cx=\"50\" cy=\"30\" r=\"1.5\" fill=\"black\"/><circle cx=\"10\" cy=\"50\" r=\"1.5\" fill=\"black\"/><circle cx=\"30\" cy=\"50\" r=\"1.5\" fill=\"black\"/><circle cx=\"50\" cy=\"50\" r=\"1.5\" fill=\"black\"/></svg>",
+   "C": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"72\" height=\"72\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"><line x1=\"10\" y1=\"10\" x2=\"10\" y2=\"30\" stroke-width=\"3\"/><line x1=\"50\" y1=\"10\" x2=\"30\" y2=\"30\" stroke-width=\"3\"/><line x1=\"10\" y1=\"30\" x2=\"30\" y2=\"30\" stroke-width=\"3\"/><line x1=\"50\" y1=\"30\" x2=\"50\" y2=\"50\" stroke-width=\"3\"/><line x1=\"30\" y1=\"50\" x2=\"50\" y2=\"50\" stroke-width=\"3\"/><circle cx=\"10\" cy=\"10\" r=\"1.5\" fill=\"black\"/><circle cx=\"30\" cy=\"10\" r=\"1.5\" fill=\"black\"/><circle cx=\"50\" cy=\"10\" r=\"1.5\" fill=\"black\"/><circle cx=\"10\" cy=\"30\" r=\"1.5\" fill=\"black\"/><circle cx=\"30\" cy=\"30\" r=\"1.5\" fill=\"black\"/><circle cx=\"50\" cy=\"30\" r=\"1.5\" fill=\"black\"/><circle cx=\"10\" cy=\"50\" r=\"1.5\" fill=\"black\"/><circle cx=\"30\" cy=\"50\" r=\"1.5\" fill=\"black\"/><circle cx=\"50\" cy=\"50\" r=\"1.5\" fill=\"black\"/></svg>",
+   "D": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"72\" height=\"72\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"><line x1=\"10\" y1=\"10\" x2=\"10\" y2=\"30\" stroke-width=\"3\"/><line x1=\"50\" y1=\"10\" x2=\"30\" y2=\"30\" stroke-width=\"3\"/><line x1=\"10\" y1=\"30\" x2=\"30\" y2=\"30\" stroke-width=\"3\"/><line x1=\"30\" y1=\"30\" x2=\"50\" y2=\"30\" stroke-width=\"3\"/><line x1=\"30\" y1=\"30\" x2=\"10\" y2=\"50\" stroke-width=\"3\"/><line x1=\"50\" y1=\"30\" x2=\"50\" y2=\"50\" stroke-width=\"3\"/><circle cx=\"10\" cy=\"10\" r=\"1.5\" fill=\"black\"/><circle cx=\"30\" cy=\"10\" r=\"1.5\" fill=\"black\"/><circle cx=\"50\" cy=\"10\" r=\"1.5\" fill=\"black\"/><circle cx=\"10\" cy=\"30\" r=\"1.5\" fill=\"black\"/><circle cx=\"30\" cy=\"30\" r=\"1.5\" fill=\"black\"/><circle cx=\"50\" cy=\"30\" r=\"1.5\" fill=\"black\"/><circle cx=\"10\" cy=\"50\" r=\"1.5\" fill=\"black\"/><circle cx=\"30\" cy=\"50\" r=\"1.5\" fill=\"black\"/><circle cx=\"50\" cy=\"50\" r=\"1.5\" fill=\"black\"/></svg>",
+   "E": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"72\" height=\"72\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"><line x1=\"10\" y1=\"10\" x2=\"10\" y2=\"30\" stroke-width=\"3\"/><line x1=\"10\" y1=\"10\" x2=\"30\" y2=\"30\" stroke-width=\"3\"/><line x1=\"50\" y1=\"10\" x2=\"30\" y2=\"30\" stroke-width=\"3\"/><line x1=\"50\" y1=\"10\" x2=\"50\" y2=\"30\" stroke-width=\"3\"/><line x1=\"10\" y1=\"30\" x2=\"30\" y2=\"30\" stroke-width=\"3\"/><line x1=\"30\" y1=\"30\" x2=\"50\" y2=\"30\" stroke-width=\"3\"/><circle cx=\"10\" cy=\"10\" r=\"1.5\" fill=\"black\"/><circle cx=\"30\" cy=\"10\" r=\"1.5\" fill=\"black\"/><circle cx=\"50\" cy=\"10\" r=\"1.5\" fill=\"black\"/><circle cx=\"10\" cy=\"30\" r=\"1.5\" fill=\"black\"/><circle cx=\"30\" cy=\"30\" r=\"1.5\" fill=\"black\"/><circle cx=\"50\" cy=\"30\" r=\"1.5\" fill=\"black\"/><circle cx=\"10\" cy=\"50\" r=\"1.5\" fill=\"black\"/><circle cx=\"30\" cy=\"50\" r=\"1.5\" fill=\"black\"/><circle cx=\"50\" cy=\"50\" r=\"1.5\" fill=\"black\"/></svg>"
   },
-  "pembahasan": "Panah putar 90° searah jarum jam; titik tambah satu.",
-  "kunci": "A",
-  "gambar": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 264 60\" width=\"264\" height=\"60\" stroke=\"black\" stroke-width=\"2\" fill=\"none\"><g transform=\"translate(0)\"><rect x=\"1\" y=\"1\" width=\"58\" height=\"58\" stroke=\"gray\"/><g transform=\"rotate(0 30 24)\"><path d=\"M30 40V8M22 16L30 8L38 16\"/></g><circle cx=\"30\" cy=\"52\" r=\"3\" fill=\"black\"/></g><g transform=\"translate(66)\"><rect x=\"1\" y=\"1\" width=\"58\" height=\"58\" stroke=\"gray\"/><g transform=\"rotate(90 30 24)\"><path d=\"M30 40V8M22 16L30 8L38 16\"/></g><circle cx=\"25\" cy=\"52\" r=\"3\" fill=\"black\"/><circle cx=\"35\" cy=\"52\" r=\"3\" fill=\"black\"/></g><g transform=\"translate(132)\"><rect x=\"1\" y=\"1\" width=\"58\" height=\"58\" stroke=\"gray\"/><g transform=\"rotate(225 30 24)\"><path d=\"M30 40V8M22 16L30 8L38 16\"/></g><circle cx=\"25\" cy=\"52\" r=\"3\" fill=\"black\"/><circle cx=\"35\" cy=\"52\" r=\"3\" fill=\"black\"/></g><g transform=\"translate(198)\"><rect x=\"1\" y=\"1\" width=\"58\" height=\"58\" stroke=\"gray\"/><text x=\"30\" y=\"40\" font-size=\"28\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">?</text></g></svg>",
-  "paket": 1
+  "pembahasan": "Gambar ditumpuk dengan hasil putarannya 180°.",
+  "kunci": "D",
+  "paket": 1,
+  "tata": "analogi",
+  "gambar_urut": [
+   "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"72\" height=\"72\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"><line x1=\"10\" y1=\"10\" x2=\"30\" y2=\"10\" stroke-width=\"3\"/><line x1=\"30\" y1=\"10\" x2=\"30\" y2=\"30\" stroke-width=\"3\"/><circle cx=\"10\" cy=\"10\" r=\"1.5\" fill=\"black\"/><circle cx=\"30\" cy=\"10\" r=\"1.5\" fill=\"black\"/><circle cx=\"50\" cy=\"10\" r=\"1.5\" fill=\"black\"/><circle cx=\"10\" cy=\"30\" r=\"1.5\" fill=\"black\"/><circle cx=\"30\" cy=\"30\" r=\"1.5\" fill=\"black\"/><circle cx=\"50\" cy=\"30\" r=\"1.5\" fill=\"black\"/><circle cx=\"10\" cy=\"50\" r=\"1.5\" fill=\"black\"/><circle cx=\"30\" cy=\"50\" r=\"1.5\" fill=\"black\"/><circle cx=\"50\" cy=\"50\" r=\"1.5\" fill=\"black\"/></svg>",
+   "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"72\" height=\"72\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"><line x1=\"10\" y1=\"10\" x2=\"30\" y2=\"10\" stroke-width=\"3\"/><line x1=\"30\" y1=\"10\" x2=\"30\" y2=\"30\" stroke-width=\"3\"/><line x1=\"30\" y1=\"30\" x2=\"30\" y2=\"50\" stroke-width=\"3\"/><line x1=\"30\" y1=\"50\" x2=\"50\" y2=\"50\" stroke-width=\"3\"/><circle cx=\"10\" cy=\"10\" r=\"1.5\" fill=\"black\"/><circle cx=\"30\" cy=\"10\" r=\"1.5\" fill=\"black\"/><circle cx=\"50\" cy=\"10\" r=\"1.5\" fill=\"black\"/><circle cx=\"10\" cy=\"30\" r=\"1.5\" fill=\"black\"/><circle cx=\"30\" cy=\"30\" r=\"1.5\" fill=\"black\"/><circle cx=\"50\" cy=\"30\" r=\"1.5\" fill=\"black\"/><circle cx=\"10\" cy=\"50\" r=\"1.5\" fill=\"black\"/><circle cx=\"30\" cy=\"50\" r=\"1.5\" fill=\"black\"/><circle cx=\"50\" cy=\"50\" r=\"1.5\" fill=\"black\"/></svg>",
+   "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"72\" height=\"72\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"><line x1=\"10\" y1=\"10\" x2=\"10\" y2=\"30\" stroke-width=\"3\"/><line x1=\"50\" y1=\"10\" x2=\"30\" y2=\"30\" stroke-width=\"3\"/><line x1=\"10\" y1=\"30\" x2=\"30\" y2=\"30\" stroke-width=\"3\"/><circle cx=\"10\" cy=\"10\" r=\"1.5\" fill=\"black\"/><circle cx=\"30\" cy=\"10\" r=\"1.5\" fill=\"black\"/><circle cx=\"50\" cy=\"10\" r=\"1.5\" fill=\"black\"/><circle cx=\"10\" cy=\"30\" r=\"1.5\" fill=\"black\"/><circle cx=\"30\" cy=\"30\" r=\"1.5\" fill=\"black\"/><circle cx=\"50\" cy=\"30\" r=\"1.5\" fill=\"black\"/><circle cx=\"10\" cy=\"50\" r=\"1.5\" fill=\"black\"/><circle cx=\"30\" cy=\"50\" r=\"1.5\" fill=\"black\"/><circle cx=\"50\" cy=\"50\" r=\"1.5\" fill=\"black\"/></svg>"
+  ]
  },
  {
   "id": "TIU-0030",
   "subtes": "TIU",
   "materi": "Figural Matriks",
   "level": "HOTS",
-  "soal": "Matriks 3×3 dibaca baris demi baris. Sel ke-9 adalah …",
+  "soal": "Perhatikan pola tiap baris atau kolom. Gambar yang tepat untuk kotak ke-9 adalah …",
   "opsi": {
-   "A": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"60\" height=\"60\" stroke=\"black\" stroke-width=\"2\" fill=\"none\"><polygon points=\"12.0,22.0 20.0,30.0 12.0,38.0 4.0,30.0\" fill=\"none\"/><polygon points=\"30.0,22.0 38.0,30.0 30.0,38.0 22.0,30.0\" fill=\"none\"/><polygon points=\"48.0,22.0 56.0,30.0 48.0,38.0 40.0,30.0\" fill=\"none\"/></svg>",
-   "B": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"60\" height=\"60\" stroke=\"black\" stroke-width=\"2\" fill=\"none\"><circle cx=\"30.0\" cy=\"30\" r=\"8\" fill=\"none\"/></svg>",
-   "C": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"60\" height=\"60\" stroke=\"black\" stroke-width=\"2\" fill=\"none\"><polygon points=\"30.0,22.0 38.0,30.0 30.0,38.0 22.0,30.0\" fill=\"none\"/></svg>",
-   "D": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"60\" height=\"60\" stroke=\"black\" stroke-width=\"2\" fill=\"none\"><polygon points=\"21.0,22.0 29.0,30.0 21.0,38.0 13.0,30.0\" fill=\"none\"/><polygon points=\"39.0,22.0 47.0,30.0 39.0,38.0 31.0,30.0\" fill=\"none\"/></svg>",
-   "E": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"60\" height=\"60\" stroke=\"black\" stroke-width=\"2\" fill=\"none\"><polygon points=\"30.0,22.0 36.9,34.0 23.1,34.0\" fill=\"none\"/></svg>"
+   "A": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"72\" height=\"72\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"><polygon points=\"30.0,8.0 52.0,30.0 30.0,52.0 8.0,30.0\" fill=\"black\"/></svg>",
+   "B": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"72\" height=\"72\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"><polygon points=\"30.0,8.0 52.0,30.0 30.0,52.0 8.0,30.0\" fill=\"gray\"/></svg>",
+   "C": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"72\" height=\"72\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"><circle cx=\"30\" cy=\"30\" r=\"22\" fill=\"none\"/></svg>",
+   "D": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"72\" height=\"72\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"><polygon points=\"30.0,8.0 49.1,41.0 10.9,41.0\" fill=\"none\"/></svg>",
+   "E": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"72\" height=\"72\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"><polygon points=\"30.0,8.0 52.0,30.0 30.0,52.0 8.0,30.0\" fill=\"none\"/></svg>"
   },
-  "pembahasan": "Tiap baris memuat tiga bentuk dan jumlah 1, 2, 3 sekali saja.",
-  "kunci": "C",
-  "gambar": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 594 60\" width=\"594\" height=\"60\" stroke=\"black\" stroke-width=\"2\" fill=\"none\"><g transform=\"translate(0)\"><rect x=\"1\" y=\"1\" width=\"58\" height=\"58\" stroke=\"gray\"/><polygon points=\"30.0,22.0 36.9,34.0 23.1,34.0\" fill=\"none\"/></g><g transform=\"translate(66)\"><rect x=\"1\" y=\"1\" width=\"58\" height=\"58\" stroke=\"gray\"/><polygon points=\"21.0,22.0 29.0,30.0 21.0,38.0 13.0,30.0\" fill=\"none\"/><polygon points=\"39.0,22.0 47.0,30.0 39.0,38.0 31.0,30.0\" fill=\"none\"/></g><g transform=\"translate(132)\"><rect x=\"1\" y=\"1\" width=\"58\" height=\"58\" stroke=\"gray\"/><circle cx=\"12.0\" cy=\"30\" r=\"8\" fill=\"none\"/><circle cx=\"30.0\" cy=\"30\" r=\"8\" fill=\"none\"/><circle cx=\"48.0\" cy=\"30\" r=\"8\" fill=\"none\"/></g><g transform=\"translate(198)\"><rect x=\"1\" y=\"1\" width=\"58\" height=\"58\" stroke=\"gray\"/><polygon points=\"12.0,22.0 20.0,30.0 12.0,38.0 4.0,30.0\" fill=\"none\"/><polygon points=\"30.0,22.0 38.0,30.0 30.0,38.0 22.0,30.0\" fill=\"none\"/><polygon points=\"48.0,22.0 56.0,30.0 48.0,38.0 40.0,30.0\" fill=\"none\"/></g><g transform=\"translate(264)\"><rect x=\"1\" y=\"1\" width=\"58\" height=\"58\" stroke=\"gray\"/><circle cx=\"30.0\" cy=\"30\" r=\"8\" fill=\"none\"/></g><g transform=\"translate(330)\"><rect x=\"1\" y=\"1\" width=\"58\" height=\"58\" stroke=\"gray\"/><polygon points=\"21.0,22.0 27.9,34.0 14.1,34.0\" fill=\"none\"/><polygon points=\"39.0,22.0 45.9,34.0 32.1,34.0\" fill=\"none\"/></g><g transform=\"translate(396)\"><rect x=\"1\" y=\"1\" width=\"58\" height=\"58\" stroke=\"gray\"/><circle cx=\"21.0\" cy=\"30\" r=\"8\" fill=\"none\"/><circle cx=\"39.0\" cy=\"30\" r=\"8\" fill=\"none\"/></g><g transform=\"translate(462)\"><rect x=\"1\" y=\"1\" width=\"58\" height=\"58\" stroke=\"gray\"/><polygon points=\"12.0,22.0 18.9,34.0 5.1,34.0\" fill=\"none\"/><polygon points=\"30.0,22.0 36.9,34.0 23.1,34.0\" fill=\"none\"/><polygon points=\"48.0,22.0 54.9,34.0 41.1,34.0\" fill=\"none\"/></g><g transform=\"translate(528)\"><rect x=\"1\" y=\"1\" width=\"58\" height=\"58\" stroke=\"gray\"/><text x=\"30\" y=\"40\" font-size=\"28\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">?</text></g></svg>",
-  "paket": 1
+  "pembahasan": "Tiap baris dan kolom memuat tiga bentuk dan tiga isian, masing-masing sekali.",
+  "kunci": "E",
+  "paket": 1,
+  "tata": "matriks",
+  "gambar_urut": [
+   "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"72\" height=\"72\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"><polygon points=\"30.0,8.0 49.1,41.0 10.9,41.0\" fill=\"none\"/></svg>",
+   "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"72\" height=\"72\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"><polygon points=\"30.0,8.0 52.0,30.0 30.0,52.0 8.0,30.0\" fill=\"gray\"/></svg>",
+   "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"72\" height=\"72\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"><circle cx=\"30\" cy=\"30\" r=\"22\" fill=\"black\"/></svg>",
+   "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"72\" height=\"72\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"><polygon points=\"30.0,8.0 52.0,30.0 30.0,52.0 8.0,30.0\" fill=\"black\"/></svg>",
+   "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"72\" height=\"72\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"><circle cx=\"30\" cy=\"30\" r=\"22\" fill=\"none\"/></svg>",
+   "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"72\" height=\"72\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"><polygon points=\"30.0,8.0 49.1,41.0 10.9,41.0\" fill=\"gray\"/></svg>",
+   "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"72\" height=\"72\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"><circle cx=\"30\" cy=\"30\" r=\"22\" fill=\"gray\"/></svg>",
+   "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"72\" height=\"72\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"><polygon points=\"30.0,8.0 49.1,41.0 10.9,41.0\" fill=\"black\"/></svg>"
+  ]
  },
  {
   "id": "TIU-0031",
   "subtes": "TIU",
   "materi": "Figural Matriks",
   "level": "HOTS",
-  "soal": "Tiga gambar pertama, kedua, ketiga tiap baris berpola. Sel ke-9 adalah …",
+  "soal": "Perhatikan pola tiap baris atau kolom. Gambar yang tepat untuk kotak ke-9 adalah …",
   "opsi": {
-   "A": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"60\" height=\"60\" stroke=\"black\" stroke-width=\"2\" fill=\"none\"><polygon points=\"12.0,22.0 20.0,30.0 12.0,38.0 4.0,30.0\" fill=\"black\"/><polygon points=\"30.0,22.0 38.0,30.0 30.0,38.0 22.0,30.0\" fill=\"black\"/><polygon points=\"48.0,22.0 56.0,30.0 48.0,38.0 40.0,30.0\" fill=\"black\"/></svg>",
-   "B": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"60\" height=\"60\" stroke=\"black\" stroke-width=\"2\" fill=\"none\"><circle cx=\"12.0\" cy=\"30\" r=\"8\" fill=\"none\"/><circle cx=\"30.0\" cy=\"30\" r=\"8\" fill=\"none\"/><circle cx=\"48.0\" cy=\"30\" r=\"8\" fill=\"none\"/></svg>",
-   "C": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"60\" height=\"60\" stroke=\"black\" stroke-width=\"2\" fill=\"none\"><circle cx=\"12.0\" cy=\"30\" r=\"8\" fill=\"black\"/><circle cx=\"30.0\" cy=\"30\" r=\"8\" fill=\"black\"/><circle cx=\"48.0\" cy=\"30\" r=\"8\" fill=\"black\"/></svg>",
-   "D": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"60\" height=\"60\" stroke=\"black\" stroke-width=\"2\" fill=\"none\"><circle cx=\"21.0\" cy=\"30\" r=\"8\" fill=\"black\"/><circle cx=\"39.0\" cy=\"30\" r=\"8\" fill=\"black\"/></svg>",
-   "E": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"60\" height=\"60\" stroke=\"black\" stroke-width=\"2\" fill=\"none\"><circle cx=\"12.0\" cy=\"30\" r=\"8\" fill=\"gray\"/><circle cx=\"30.0\" cy=\"30\" r=\"8\" fill=\"gray\"/><circle cx=\"48.0\" cy=\"30\" r=\"8\" fill=\"gray\"/></svg>"
+   "A": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"72\" height=\"72\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"><line x1=\"10\" y1=\"10\" x2=\"10\" y2=\"30\" stroke-width=\"3\"/><line x1=\"30\" y1=\"10\" x2=\"30\" y2=\"30\" stroke-width=\"3\"/><line x1=\"10\" y1=\"30\" x2=\"10\" y2=\"50\" stroke-width=\"3\"/><line x1=\"30\" y1=\"30\" x2=\"50\" y2=\"30\" stroke-width=\"3\"/><line x1=\"30\" y1=\"30\" x2=\"30\" y2=\"50\" stroke-width=\"3\"/><circle cx=\"10\" cy=\"10\" r=\"1.5\" fill=\"black\"/><circle cx=\"30\" cy=\"10\" r=\"1.5\" fill=\"black\"/><circle cx=\"50\" cy=\"10\" r=\"1.5\" fill=\"black\"/><circle cx=\"10\" cy=\"30\" r=\"1.5\" fill=\"black\"/><circle cx=\"30\" cy=\"30\" r=\"1.5\" fill=\"black\"/><circle cx=\"50\" cy=\"30\" r=\"1.5\" fill=\"black\"/><circle cx=\"10\" cy=\"50\" r=\"1.5\" fill=\"black\"/><circle cx=\"30\" cy=\"50\" r=\"1.5\" fill=\"black\"/><circle cx=\"50\" cy=\"50\" r=\"1.5\" fill=\"black\"/></svg>",
+   "B": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"72\" height=\"72\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"><line x1=\"30\" y1=\"10\" x2=\"30\" y2=\"30\" stroke-width=\"3\"/><line x1=\"10\" y1=\"30\" x2=\"10\" y2=\"50\" stroke-width=\"3\"/><line x1=\"30\" y1=\"30\" x2=\"30\" y2=\"50\" stroke-width=\"3\"/><circle cx=\"10\" cy=\"10\" r=\"1.5\" fill=\"black\"/><circle cx=\"30\" cy=\"10\" r=\"1.5\" fill=\"black\"/><circle cx=\"50\" cy=\"10\" r=\"1.5\" fill=\"black\"/><circle cx=\"10\" cy=\"30\" r=\"1.5\" fill=\"black\"/><circle cx=\"30\" cy=\"30\" r=\"1.5\" fill=\"black\"/><circle cx=\"50\" cy=\"30\" r=\"1.5\" fill=\"black\"/><circle cx=\"10\" cy=\"50\" r=\"1.5\" fill=\"black\"/><circle cx=\"30\" cy=\"50\" r=\"1.5\" fill=\"black\"/><circle cx=\"50\" cy=\"50\" r=\"1.5\" fill=\"black\"/></svg>",
+   "C": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"72\" height=\"72\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"><line x1=\"10\" y1=\"10\" x2=\"10\" y2=\"30\" stroke-width=\"3\"/><line x1=\"30\" y1=\"10\" x2=\"30\" y2=\"30\" stroke-width=\"3\"/><line x1=\"30\" y1=\"30\" x2=\"50\" y2=\"30\" stroke-width=\"3\"/><circle cx=\"10\" cy=\"10\" r=\"1.5\" fill=\"black\"/><circle cx=\"30\" cy=\"10\" r=\"1.5\" fill=\"black\"/><circle cx=\"50\" cy=\"10\" r=\"1.5\" fill=\"black\"/><circle cx=\"10\" cy=\"30\" r=\"1.5\" fill=\"black\"/><circle cx=\"30\" cy=\"30\" r=\"1.5\" fill=\"black\"/><circle cx=\"50\" cy=\"30\" r=\"1.5\" fill=\"black\"/><circle cx=\"10\" cy=\"50\" r=\"1.5\" fill=\"black\"/><circle cx=\"30\" cy=\"50\" r=\"1.5\" fill=\"black\"/><circle cx=\"50\" cy=\"50\" r=\"1.5\" fill=\"black\"/></svg>",
+   "D": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"72\" height=\"72\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"><line x1=\"10\" y1=\"10\" x2=\"10\" y2=\"30\" stroke-width=\"3\"/><line x1=\"10\" y1=\"30\" x2=\"10\" y2=\"50\" stroke-width=\"3\"/><line x1=\"30\" y1=\"30\" x2=\"50\" y2=\"30\" stroke-width=\"3\"/><line x1=\"30\" y1=\"30\" x2=\"30\" y2=\"50\" stroke-width=\"3\"/><circle cx=\"10\" cy=\"10\" r=\"1.5\" fill=\"black\"/><circle cx=\"30\" cy=\"10\" r=\"1.5\" fill=\"black\"/><circle cx=\"50\" cy=\"10\" r=\"1.5\" fill=\"black\"/><circle cx=\"10\" cy=\"30\" r=\"1.5\" fill=\"black\"/><circle cx=\"30\" cy=\"30\" r=\"1.5\" fill=\"black\"/><circle cx=\"50\" cy=\"30\" r=\"1.5\" fill=\"black\"/><circle cx=\"10\" cy=\"50\" r=\"1.5\" fill=\"black\"/><circle cx=\"30\" cy=\"50\" r=\"1.5\" fill=\"black\"/><circle cx=\"50\" cy=\"50\" r=\"1.5\" fill=\"black\"/></svg>",
+   "E": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"72\" height=\"72\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"><line x1=\"30\" y1=\"10\" x2=\"30\" y2=\"30\" stroke-width=\"3\"/><circle cx=\"10\" cy=\"10\" r=\"1.5\" fill=\"black\"/><circle cx=\"30\" cy=\"10\" r=\"1.5\" fill=\"black\"/><circle cx=\"50\" cy=\"10\" r=\"1.5\" fill=\"black\"/><circle cx=\"10\" cy=\"30\" r=\"1.5\" fill=\"black\"/><circle cx=\"30\" cy=\"30\" r=\"1.5\" fill=\"black\"/><circle cx=\"50\" cy=\"30\" r=\"1.5\" fill=\"black\"/><circle cx=\"10\" cy=\"50\" r=\"1.5\" fill=\"black\"/><circle cx=\"30\" cy=\"50\" r=\"1.5\" fill=\"black\"/><circle cx=\"50\" cy=\"50\" r=\"1.5\" fill=\"black\"/></svg>"
   },
-  "pembahasan": "Jumlah 1, 2, 3; bentuk dan warna tetap per baris.",
-  "kunci": "C",
-  "gambar": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 594 60\" width=\"594\" height=\"60\" stroke=\"black\" stroke-width=\"2\" fill=\"none\"><g transform=\"translate(0)\"><rect x=\"1\" y=\"1\" width=\"58\" height=\"58\" stroke=\"gray\"/><polygon points=\"30.0,22.0 36.9,34.0 23.1,34.0\" fill=\"none\"/></g><g transform=\"translate(66)\"><rect x=\"1\" y=\"1\" width=\"58\" height=\"58\" stroke=\"gray\"/><polygon points=\"21.0,22.0 27.9,34.0 14.1,34.0\" fill=\"none\"/><polygon points=\"39.0,22.0 45.9,34.0 32.1,34.0\" fill=\"none\"/></g><g transform=\"translate(132)\"><rect x=\"1\" y=\"1\" width=\"58\" height=\"58\" stroke=\"gray\"/><polygon points=\"12.0,22.0 18.9,34.0 5.1,34.0\" fill=\"none\"/><polygon points=\"30.0,22.0 36.9,34.0 23.1,34.0\" fill=\"none\"/><polygon points=\"48.0,22.0 54.9,34.0 41.1,34.0\" fill=\"none\"/></g><g transform=\"translate(198)\"><rect x=\"1\" y=\"1\" width=\"58\" height=\"58\" stroke=\"gray\"/><polygon points=\"30.0,22.0 38.0,30.0 30.0,38.0 22.0,30.0\" fill=\"gray\"/></g><g transform=\"translate(264)\"><rect x=\"1\" y=\"1\" width=\"58\" height=\"58\" stroke=\"gray\"/><polygon points=\"21.0,22.0 29.0,30.0 21.0,38.0 13.0,30.0\" fill=\"gray\"/><polygon points=\"39.0,22.0 47.0,30.0 39.0,38.0 31.0,30.0\" fill=\"gray\"/></g><g transform=\"translate(330)\"><rect x=\"1\" y=\"1\" width=\"58\" height=\"58\" stroke=\"gray\"/><polygon points=\"12.0,22.0 20.0,30.0 12.0,38.0 4.0,30.0\" fill=\"gray\"/><polygon points=\"30.0,22.0 38.0,30.0 30.0,38.0 22.0,30.0\" fill=\"gray\"/><polygon points=\"48.0,22.0 56.0,30.0 48.0,38.0 40.0,30.0\" fill=\"gray\"/></g><g transform=\"translate(396)\"><rect x=\"1\" y=\"1\" width=\"58\" height=\"58\" stroke=\"gray\"/><circle cx=\"30.0\" cy=\"30\" r=\"8\" fill=\"black\"/></g><g transform=\"translate(462)\"><rect x=\"1\" y=\"1\" width=\"58\" height=\"58\" stroke=\"gray\"/><circle cx=\"21.0\" cy=\"30\" r=\"8\" fill=\"black\"/><circle cx=\"39.0\" cy=\"30\" r=\"8\" fill=\"black\"/></g><g transform=\"translate(528)\"><rect x=\"1\" y=\"1\" width=\"58\" height=\"58\" stroke=\"gray\"/><text x=\"30\" y=\"40\" font-size=\"28\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">?</text></g></svg>",
-  "paket": 1
+  "pembahasan": "Garis kotak pertama dan kedua digabung.",
+  "kunci": "A",
+  "paket": 1,
+  "tata": "matriks",
+  "gambar_urut": [
+   "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"72\" height=\"72\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"><line x1=\"10\" y1=\"10\" x2=\"30\" y2=\"10\" stroke-width=\"3\"/><line x1=\"10\" y1=\"30\" x2=\"30\" y2=\"30\" stroke-width=\"3\"/><circle cx=\"10\" cy=\"10\" r=\"1.5\" fill=\"black\"/><circle cx=\"30\" cy=\"10\" r=\"1.5\" fill=\"black\"/><circle cx=\"50\" cy=\"10\" r=\"1.5\" fill=\"black\"/><circle cx=\"10\" cy=\"30\" r=\"1.5\" fill=\"black\"/><circle cx=\"30\" cy=\"30\" r=\"1.5\" fill=\"black\"/><circle cx=\"50\" cy=\"30\" r=\"1.5\" fill=\"black\"/><circle cx=\"10\" cy=\"50\" r=\"1.5\" fill=\"black\"/><circle cx=\"30\" cy=\"50\" r=\"1.5\" fill=\"black\"/><circle cx=\"50\" cy=\"50\" r=\"1.5\" fill=\"black\"/></svg>",
+   "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"72\" height=\"72\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"><line x1=\"30\" y1=\"10\" x2=\"50\" y2=\"10\" stroke-width=\"3\"/><line x1=\"30\" y1=\"30\" x2=\"30\" y2=\"50\" stroke-width=\"3\"/><circle cx=\"10\" cy=\"10\" r=\"1.5\" fill=\"black\"/><circle cx=\"30\" cy=\"10\" r=\"1.5\" fill=\"black\"/><circle cx=\"50\" cy=\"10\" r=\"1.5\" fill=\"black\"/><circle cx=\"10\" cy=\"30\" r=\"1.5\" fill=\"black\"/><circle cx=\"30\" cy=\"30\" r=\"1.5\" fill=\"black\"/><circle cx=\"50\" cy=\"30\" r=\"1.5\" fill=\"black\"/><circle cx=\"10\" cy=\"50\" r=\"1.5\" fill=\"black\"/><circle cx=\"30\" cy=\"50\" r=\"1.5\" fill=\"black\"/><circle cx=\"50\" cy=\"50\" r=\"1.5\" fill=\"black\"/></svg>",
+   "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"72\" height=\"72\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"><line x1=\"10\" y1=\"10\" x2=\"30\" y2=\"10\" stroke-width=\"3\"/><line x1=\"30\" y1=\"10\" x2=\"50\" y2=\"10\" stroke-width=\"3\"/><line x1=\"10\" y1=\"30\" x2=\"30\" y2=\"30\" stroke-width=\"3\"/><line x1=\"30\" y1=\"30\" x2=\"30\" y2=\"50\" stroke-width=\"3\"/><circle cx=\"10\" cy=\"10\" r=\"1.5\" fill=\"black\"/><circle cx=\"30\" cy=\"10\" r=\"1.5\" fill=\"black\"/><circle cx=\"50\" cy=\"10\" r=\"1.5\" fill=\"black\"/><circle cx=\"10\" cy=\"30\" r=\"1.5\" fill=\"black\"/><circle cx=\"30\" cy=\"30\" r=\"1.5\" fill=\"black\"/><circle cx=\"50\" cy=\"30\" r=\"1.5\" fill=\"black\"/><circle cx=\"10\" cy=\"50\" r=\"1.5\" fill=\"black\"/><circle cx=\"30\" cy=\"50\" r=\"1.5\" fill=\"black\"/><circle cx=\"50\" cy=\"50\" r=\"1.5\" fill=\"black\"/></svg>",
+   "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"72\" height=\"72\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"><line x1=\"10\" y1=\"10\" x2=\"30\" y2=\"30\" stroke-width=\"3\"/><line x1=\"10\" y1=\"50\" x2=\"30\" y2=\"50\" stroke-width=\"3\"/><circle cx=\"10\" cy=\"10\" r=\"1.5\" fill=\"black\"/><circle cx=\"30\" cy=\"10\" r=\"1.5\" fill=\"black\"/><circle cx=\"50\" cy=\"10\" r=\"1.5\" fill=\"black\"/><circle cx=\"10\" cy=\"30\" r=\"1.5\" fill=\"black\"/><circle cx=\"30\" cy=\"30\" r=\"1.5\" fill=\"black\"/><circle cx=\"50\" cy=\"30\" r=\"1.5\" fill=\"black\"/><circle cx=\"10\" cy=\"50\" r=\"1.5\" fill=\"black\"/><circle cx=\"30\" cy=\"50\" r=\"1.5\" fill=\"black\"/><circle cx=\"50\" cy=\"50\" r=\"1.5\" fill=\"black\"/></svg>",
+   "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"72\" height=\"72\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"><line x1=\"50\" y1=\"10\" x2=\"30\" y2=\"30\" stroke-width=\"3\"/><line x1=\"30\" y1=\"50\" x2=\"50\" y2=\"50\" stroke-width=\"3\"/><circle cx=\"10\" cy=\"10\" r=\"1.5\" fill=\"black\"/><circle cx=\"30\" cy=\"10\" r=\"1.5\" fill=\"black\"/><circle cx=\"50\" cy=\"10\" r=\"1.5\" fill=\"black\"/><circle cx=\"10\" cy=\"30\" r=\"1.5\" fill=\"black\"/><circle cx=\"30\" cy=\"30\" r=\"1.5\" fill=\"black\"/><circle cx=\"50\" cy=\"30\" r=\"1.5\" fill=\"black\"/><circle cx=\"10\" cy=\"50\" r=\"1.5\" fill=\"black\"/><circle cx=\"30\" cy=\"50\" r=\"1.5\" fill=\"black\"/><circle cx=\"50\" cy=\"50\" r=\"1.5\" fill=\"black\"/></svg>",
+   "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"72\" height=\"72\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"><line x1=\"10\" y1=\"10\" x2=\"30\" y2=\"30\" stroke-width=\"3\"/><line x1=\"50\" y1=\"10\" x2=\"30\" y2=\"30\" stroke-width=\"3\"/><line x1=\"10\" y1=\"50\" x2=\"30\" y2=\"50\" stroke-width=\"3\"/><line x1=\"30\" y1=\"50\" x2=\"50\" y2=\"50\" stroke-width=\"3\"/><circle cx=\"10\" cy=\"10\" r=\"1.5\" fill=\"black\"/><circle cx=\"30\" cy=\"10\" r=\"1.5\" fill=\"black\"/><circle cx=\"50\" cy=\"10\" r=\"1.5\" fill=\"black\"/><circle cx=\"10\" cy=\"30\" r=\"1.5\" fill=\"black\"/><circle cx=\"30\" cy=\"30\" r=\"1.5\" fill=\"black\"/><circle cx=\"50\" cy=\"30\" r=\"1.5\" fill=\"black\"/><circle cx=\"10\" cy=\"50\" r=\"1.5\" fill=\"black\"/><circle cx=\"30\" cy=\"50\" r=\"1.5\" fill=\"black\"/><circle cx=\"50\" cy=\"50\" r=\"1.5\" fill=\"black\"/></svg>",
+   "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"72\" height=\"72\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"><line x1=\"10\" y1=\"10\" x2=\"10\" y2=\"30\" stroke-width=\"3\"/><line x1=\"30\" y1=\"10\" x2=\"30\" y2=\"30\" stroke-width=\"3\"/><line x1=\"30\" y1=\"30\" x2=\"50\" y2=\"30\" stroke-width=\"3\"/><circle cx=\"10\" cy=\"10\" r=\"1.5\" fill=\"black\"/><circle cx=\"30\" cy=\"10\" r=\"1.5\" fill=\"black\"/><circle cx=\"50\" cy=\"10\" r=\"1.5\" fill=\"black\"/><circle cx=\"10\" cy=\"30\" r=\"1.5\" fill=\"black\"/><circle cx=\"30\" cy=\"30\" r=\"1.5\" fill=\"black\"/><circle cx=\"50\" cy=\"30\" r=\"1.5\" fill=\"black\"/><circle cx=\"10\" cy=\"50\" r=\"1.5\" fill=\"black\"/><circle cx=\"30\" cy=\"50\" r=\"1.5\" fill=\"black\"/><circle cx=\"50\" cy=\"50\" r=\"1.5\" fill=\"black\"/></svg>",
+   "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"72\" height=\"72\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"><line x1=\"30\" y1=\"10\" x2=\"30\" y2=\"30\" stroke-width=\"3\"/><line x1=\"10\" y1=\"30\" x2=\"10\" y2=\"50\" stroke-width=\"3\"/><line x1=\"30\" y1=\"30\" x2=\"30\" y2=\"50\" stroke-width=\"3\"/><circle cx=\"10\" cy=\"10\" r=\"1.5\" fill=\"black\"/><circle cx=\"30\" cy=\"10\" r=\"1.5\" fill=\"black\"/><circle cx=\"50\" cy=\"10\" r=\"1.5\" fill=\"black\"/><circle cx=\"10\" cy=\"30\" r=\"1.5\" fill=\"black\"/><circle cx=\"30\" cy=\"30\" r=\"1.5\" fill=\"black\"/><circle cx=\"50\" cy=\"30\" r=\"1.5\" fill=\"black\"/><circle cx=\"10\" cy=\"50\" r=\"1.5\" fill=\"black\"/><circle cx=\"30\" cy=\"50\" r=\"1.5\" fill=\"black\"/><circle cx=\"50\" cy=\"50\" r=\"1.5\" fill=\"black\"/></svg>"
+  ]
  },
  {
   "id": "TKP-0024",
@@ -2081,16 +2123,16 @@
   "id": "TIU-0032",
   "subtes": "TIU",
   "materi": "Analitis",
-  "level": "MOTS",
-  "soal": "K, L, M, N diperingkat. N tepat satu tingkat di bawah L; M di atas L; K bukan pertama atau terakhir. Peringkat kedua adalah …",
+  "level": "HOTS",
+  "soal": "Jarak: A–B 4, A–C 2, C–B 1, B–D 5, C–D 8, D–E 2, C–E 11. Jarak terpendek A ke E …",
   "opsi": {
-   "A": "tidak dapat ditentukan",
-   "B": "M",
-   "C": "K",
-   "D": "N",
-   "E": "L"
+   "A": "13",
+   "B": "12",
+   "C": "10",
+   "D": "9",
+   "E": "11"
   },
-  "pembahasan": "Urutan tunggal: M-K-L-N.",
+  "pembahasan": "A–C–B–D–E = 2+1+5+2.",
   "kunci": "C",
   "paket": 1
  },
@@ -2116,15 +2158,15 @@
   "subtes": "TIU",
   "materi": "Silogisme",
   "level": "HOTS",
-  "soal": "Jika laporan terlambat, tunjangan ditunda. Laporan terlambat atau data tidak lengkap. Ternyata tunjangan tidak ditunda. Maka …",
+  "soal": "Jika sistem diperbarui, data dipindahkan dan pegawai dilatih. Ternyata pegawai tidak dilatih. Simpulan yang pasti …",
   "opsi": {
-   "A": "data lengkap",
-   "B": "data tidak lengkap",
-   "C": "tunjangan akan ditunda besok",
-   "D": "laporan terlambat",
-   "E": "laporan terlambat dan data lengkap"
+   "A": "Sistem diperbarui sebagian",
+   "B": "Sistem tidak diperbarui",
+   "C": "Pegawai sudah mahir",
+   "D": "Data dipindahkan tanpa pelatihan",
+   "E": "Data tidak dipindahkan"
   },
-  "pembahasan": "Laporan tidak terlambat, sehingga data tidak lengkap.",
+  "pembahasan": "Satu akibat gagal cukup menggugurkan anteseden.",
   "kunci": "B",
   "paket": 1
  },

@@ -1,0 +1,2192 @@
+[
+ {
+  "id": "TWK-0121",
+  "paket": 5,
+  "subtes": "TWK",
+  "materi": "Nasionalisme",
+  "level": "HOTS",
+  "soal": "Tim nasional kalah telak, lalu akun pemainnya dibanjiri hinaan. Sikap suporter yang berwawasan kebangsaan …",
+  "opsi": {
+   "A": "Menuntut pemain keturunan campuran dikeluarkan dari tim nasional selamanya",
+   "B": "Berhenti peduli karena kebanggaan hanya pantas saat menang",
+   "C": "Menyebarkan data pribadi pemain agar mereka jera",
+   "D": "Membalas dengan menghina suporter negara lawan agar impas",
+   "E": "Mengkritik permainan secara adil sambil tetap mendukung pembinaan"
+  },
+  "pembahasan": "Cinta bangsa tidak bergantung pada kemenangan.",
+  "kunci": "E"
+ },
+ {
+  "id": "TWK-0122",
+  "paket": 5,
+  "subtes": "TWK",
+  "materi": "Nasionalisme",
+  "level": "HOTS",
+  "soal": "Warga lama menolak pendatang dari pulau lain ikut mengelola pasar desa. Pendekatan yang paling memperkuat kebangsaan …",
+  "opsi": {
+   "A": "Memisahkan pasar pendatang dan pasar warga lama secara permanen agar tidak bergesekan",
+   "B": "Membiarkan sampai salah satu pihak mengalah sendiri",
+   "C": "Meminta pendatang kembali ke daerah asalnya",
+   "D": "Memberi hak kelola hanya kepada warga yang lahir di desa",
+   "E": "Menyusun aturan pengelolaan yang setara dengan melibatkan kedua pihak"
+  },
+  "pembahasan": "Sesama WNI setara, dengan tetap menghormati kepentingan lokal.",
+  "kunci": "E"
+ },
+ {
+  "id": "TWK-0123",
+  "paket": 5,
+  "subtes": "TWK",
+  "materi": "Nasionalisme",
+  "level": "HOTS",
+  "soal": "Pengelola gedung layanan umum memasang semua petunjuk hanya dalam bahasa asing agar terlihat modern. Perbaikan yang tepat …",
+  "opsi": {
+   "A": "Mengutamakan bahasa Indonesia, dengan bahasa asing sebagai pendamping bila perlu",
+   "B": "Menghapus seluruh bahasa asing di mana pun tanpa melihat kebutuhan pengunjung",
+   "C": "Menambah gambar tanpa mengubah tulisan sama sekali",
+   "D": "Mengganti dengan bahasa daerah saja",
+   "E": "Membiarkan karena pemilihan bahasa bebas sepenuhnya"
+  },
+  "pembahasan": "Bahasa Indonesia wajib diutamakan pada petunjuk layanan umum.",
+  "kunci": "A"
+ },
+ {
+  "id": "TWK-0124",
+  "paket": 5,
+  "subtes": "TWK",
+  "materi": "Nasionalisme",
+  "level": "HOTS",
+  "soal": "Proyek besar dikerjakan penuh tenaga asing tanpa peran tenaga lokal. Klausul yang paling melindungi kepentingan nasional jangka panjang …",
+  "opsi": {
+   "A": "Kewajiban alih pengetahuan dan pelibatan tenaga lokal yang terukur",
+   "B": "Larangan total bagi tenaga asing sejak hari pertama walau keahlian belum ada",
+   "C": "Pencantuman bendera Indonesia pada seragam seluruh pekerja proyek",
+   "D": "Upacara peresmian yang dihadiri pejabat tinggi",
+   "E": "Diskon biaya sebagai pengganti pelatihan"
+  },
+  "pembahasan": "Kemandirian tumbuh dari kemampuan yang dipindahkan.",
+  "kunci": "A"
+ },
+ {
+  "id": "TWK-0125",
+  "paket": 5,
+  "subtes": "TWK",
+  "materi": "Nasionalisme",
+  "level": "HOTS",
+  "soal": "Perubahan rumusan sila pertama pada 18 Agustus 1945 paling tepat dipahami sebagai …",
+  "opsi": {
+   "A": "syarat yang diajukan pemerintah Belanda agar mengakui kemerdekaan",
+   "B": "kemenangan satu golongan atas seluruh golongan lainnya",
+   "C": "penghapusan nilai ketuhanan dari dasar negara",
+   "D": "kesediaan pendiri bangsa mengutamakan persatuan seluruh rakyat",
+   "E": "keputusan sementara yang berlaku hanya di Jawa"
+  },
+  "pembahasan": "Kompromi demi keutuhan.",
+  "kunci": "D"
+ },
+ {
+  "id": "TWK-0126",
+  "paket": 5,
+  "subtes": "TWK",
+  "materi": "Nasionalisme",
+  "level": "HOTS",
+  "soal": "Saat revolusi, sebagian pihak menilai berunding berarti tidak mau berjuang. Penilaian yang lebih tepat …",
+  "opsi": {
+   "A": "Hanya salah satu cara yang sah dipakai bangsa merdeka",
+   "B": "Diplomasi baru dimulai setelah pengakuan kedaulatan",
+   "C": "Perlawanan bersenjata tidak pernah berpengaruh pada sikap dunia internasional",
+   "D": "Perundingan selalu berarti menyerahkan kemerdekaan kepada lawan",
+   "E": "Keduanya bisa saling menopang"
+  },
+  "pembahasan": "Keduanya bagian satu strategi.",
+  "kunci": "E"
+ },
+ {
+  "id": "TWK-0127",
+  "paket": 5,
+  "subtes": "TWK",
+  "materi": "Integritas",
+  "level": "HOTS",
+  "soal": "Sebagai penyusun aturan tunjangan, Anda menemukan rumus yang benar akan memangkas tunjangan Anda sendiri. Sikap berintegritas …",
+  "opsi": {
+   "A": "Menambah pengecualian yang kebetulan hanya berlaku bagi jabatan Anda sendiri",
+   "B": "Menunda penyusunan sampai Anda dipindahkan",
+   "C": "Mengajukan rumus yang benar dan mengungkap bahwa Anda ikut terdampak",
+   "D": "Menyerahkan tanpa memberi tahu ada rumus lain",
+   "E": "Memakai rumus lama karena sudah terbiasa"
+  },
+  "pembahasan": "Kepentingan pribadi tidak membelokkan rumusan.",
+  "kunci": "C"
+ },
+ {
+  "id": "TWK-0128",
+  "paket": 5,
+  "subtes": "TWK",
+  "materi": "Integritas",
+  "level": "HOTS",
+  "soal": "Proyek yang dibanggakan pimpinan ternyata akan gagal memenuhi sasaran. Tindakan paling berintegritas …",
+  "opsi": {
+   "A": "Menunggu sampai pimpinan menanyakannya sendiri",
+   "B": "Menyatakan semuanya sesuai rencana agar tim tetap bersemangat",
+   "C": "Menyampaikan faktanya lebih awal disertai pilihan perbaikan",
+   "D": "Menampilkan hanya indikator yang masih hijau pada setiap rapat kemajuan",
+   "E": "Membiarkan unit lain yang melaporkannya"
+  },
+  "pembahasan": "Kejujuran memberi waktu untuk memperbaiki.",
+  "kunci": "C"
+ },
+ {
+  "id": "TWK-0129",
+  "paket": 5,
+  "subtes": "TWK",
+  "materi": "Integritas",
+  "level": "HOTS",
+  "soal": "Pejabat menandatangani setumpuk dokumen tanpa membaca karena percaya stafnya. Ketika ada yang keliru, penilaian tepat …",
+  "opsi": {
+   "A": "Tanda tangan hanya formalitas tanpa akibat",
+   "B": "Kesalahan gugur karena dokumennya banyak",
+   "C": "Ia tetap memikul tanggung jawab atas apa yang disahkannya",
+   "D": "Ia bebas bila tidak berniat buruk sama sekali",
+   "E": "Seluruh tanggung jawab berpindah kepada staf yang menyusun dokumen tersebut"
+  },
+  "pembahasan": "Pengesahan adalah pernyataan tanggung jawab.",
+  "kunci": "C"
+ },
+ {
+  "id": "TWK-0130",
+  "paket": 5,
+  "subtes": "TWK",
+  "materi": "Integritas",
+  "level": "HOTS",
+  "soal": "Masa jabatan selesai, tetapi perangkat dan akses dinas belum diminta kembali. Yang semestinya dilakukan …",
+  "opsi": {
+   "A": "Meminjamkannya kepada keluarga agar tetap terawat",
+   "B": "Mengembalikannya atas inisiatif sendiri disertai bukti serah terima",
+   "C": "Menghapus seluruh data lalu memilikinya",
+   "D": "Menyimpan perangkat sebagai kenang-kenangan",
+   "E": "Memakainya sampai ada surat penagihan resmi dari bagian umum"
+  },
+  "pembahasan": "Hak atas fasilitas berakhir bersama tugas.",
+  "kunci": "B"
+ },
+ {
+  "id": "TWK-0131",
+  "paket": 5,
+  "subtes": "TWK",
+  "materi": "Integritas",
+  "level": "HOTS",
+  "soal": "Atasan meminta staf mengerjakan tugas kuliah anaknya pada jam kerja. Inti masalahnya …",
+  "opsi": {
+   "A": "Hasilnya belum tentu mendapat nilai tinggi",
+   "B": "Tugas kuliah seharusnya dikerjakan setelah jam makan siang",
+   "C": "Staf tersebut mungkin tidak menguasai materi kuliah anaknya dengan cukup baik",
+   "D": "Anak atasan tidak meminta langsung kepada staf",
+   "E": "Ia tetap bertanggung jawab"
+  },
+  "pembahasan": "Penyalahgunaan wewenang.",
+  "kunci": "E"
+ },
+ {
+  "id": "TWK-0132",
+  "paket": 5,
+  "subtes": "TWK",
+  "materi": "Integritas",
+  "level": "HOTS",
+  "soal": "Pejabat pengawas meminta perusahaan yang diawasinya menyumbang acara amal kantor. Masalah utamanya …",
+  "opsi": {
+   "A": "Permintaan dari pemegang wewenang menekan pihak diawasi dan mengganggu objektivitas",
+   "B": "Acara amal kantor seharusnya hanya dibiayai dari iuran pegawai yang berpangkat tinggi",
+   "C": "Kegiatan amal tidak boleh diadakan oleh instansi mana pun",
+   "D": "Sumbangan semacam itu baru sah bila diumumkan saat acara",
+   "E": "Perusahaan itu mungkin hanya mampu menyumbang sedikit"
+  },
+  "pembahasan": "Tujuan baik tidak menghapus tekanan jabatan.",
+  "kunci": "A"
+ },
+ {
+  "id": "TWK-0133",
+  "paket": 5,
+  "subtes": "TWK",
+  "materi": "Bela Negara",
+  "level": "HOTS",
+  "soal": "Anda ditawari bayaran dari pihak asing untuk menyebar konten yang memecah warga menjelang keputusan penting negara. Sikap bela negara …",
+  "opsi": {
+   "A": "Menerima lalu menyumbangkan bayarannya",
+   "B": "Menolak tanpa perlu memberi tahu siapa pun",
+   "C": "Menolak, menyimpan bukti tawarannya, dan melaporkan kepada pihak berwenang",
+   "D": "Meneruskan tawaran kepada teman yang lebih membutuhkan uang",
+   "E": "Menerima tetapi hanya menyebarkan konten yang menurut Anda masih sopan"
+  },
+  "pembahasan": "Kedaulatan juga dijaga di ruang informasi.",
+  "kunci": "C"
+ },
+ {
+  "id": "TWK-0134",
+  "paket": 5,
+  "subtes": "TWK",
+  "materi": "Bela Negara",
+  "level": "HOTS",
+  "soal": "Warga dan pejuang membakar Bandung Selatan pada 1946. Nilai strategis pengorbanan itu …",
+  "opsi": {
+   "A": "memaksa Jepang segera menandatangani penyerahan tanpa syarat kepada Republik",
+   "B": "mencegah kota dimanfaatkan sebagai basis oleh pihak lawan",
+   "C": "menandai dimulainya pemerintahan serikat",
+   "D": "menunjukkan bahwa harta rakyat tidak berharga bagi pejuang",
+   "E": "memindahkan ibu kota negara ke Sumatra"
+  },
+  "pembahasan": "Rela berkorban demi strategi pertahanan.",
+  "kunci": "B"
+ },
+ {
+  "id": "TWK-0135",
+  "paket": 5,
+  "subtes": "TWK",
+  "materi": "Bela Negara",
+  "level": "HOTS",
+  "soal": "Pegawai rajin ikut apel bela negara, tetapi abai pada kesehatan dan mudah panik saat simulasi darurat. Aspek yang paling perlu diperkuat …",
+  "opsi": {
+   "A": "Kemampuan awal berupa kesiapan jasmani dan mental",
+   "B": "Jumlah kehadiran pada kegiatan seremonial",
+   "C": "Pengetahuan tentang pangkat militer",
+   "D": "Hafalan teks yang dibacakan pada setiap upacara bendera di kantor",
+   "E": "Keseragaman pakaian saat apel"
+  },
+  "pembahasan": "Bela negara menuntut kesiapan nyata.",
+  "kunci": "A"
+ },
+ {
+  "id": "TWK-0136",
+  "paket": 5,
+  "subtes": "TWK",
+  "materi": "Bela Negara",
+  "level": "HOTS",
+  "soal": "Manakah contoh yang paling mencerminkan ciri kewilayahan dalam sistem pertahanan semesta?",
+  "opsi": {
+   "A": "Pertahanan hanya menjadi urusan prajurit yang sedang bertugas aktif",
+   "B": "Warga sipil dibebaskan dari peran apa pun",
+   "C": "Seluruh kekuatan dipusatkan di ibu kota agar mudah dikendalikan",
+   "D": "Kekuatan pertahanan disiapkan tersebar sesuai kondisi geografis tiap daerah",
+   "E": "Anggaran pertahanan disamakan dengan negara tetangga"
+  },
+  "pembahasan": "Gelar pertahanan menyebar sesuai kondisi wilayah.",
+  "kunci": "D"
+ },
+ {
+  "id": "TWK-0137",
+  "paket": 5,
+  "subtes": "TWK",
+  "materi": "Bela Negara",
+  "level": "HOTS",
+  "soal": "Menurut Pasal 30 ayat (3) UUD 1945, TNI sebagai alat negara bertugas …",
+  "opsi": {
+   "A": "menguji peraturan di bawah undang-undang",
+   "B": "menyidik seluruh tindak pidana umum di masyarakat",
+   "C": "menetapkan kebijakan fiskal tahunan",
+   "D": "mempertahankan, melindungi, dan memelihara keutuhan serta kedaulatan negara",
+   "E": "mengelola keuangan negara dan mengawasi penggunaannya oleh kementerian"
+  },
+  "pembahasan": "Rumusan Pasal 30 ayat (3).",
+  "kunci": "D"
+ },
+ {
+  "id": "TWK-0138",
+  "paket": 5,
+  "subtes": "TWK",
+  "materi": "Bela Negara",
+  "level": "HOTS",
+  "soal": "Saat pasokan terganggu, pedagang menimbun bahan pokok untuk menaikkan harga. Dari sudut bela negara, warga sebaiknya …",
+  "opsi": {
+   "A": "menganggapnya urusan pasar yang tak terkait ketahanan",
+   "B": "melaporkan penimbunan dan membangun solidaritas pasokan di lingkungan",
+   "C": "ikut menimbun lebih cepat agar keluarga sendiri aman selama krisis berlangsung",
+   "D": "menyebarkan kabar bahwa pasokan sudah habis total",
+   "E": "merusak gudang pedagang tersebut"
+  },
+  "pembahasan": "Ketahanan ekonomi bagian dari pertahanan nonmiliter.",
+  "kunci": "B"
+ },
+ {
+  "id": "TWK-0139",
+  "paket": 5,
+  "subtes": "TWK",
+  "materi": "Empat Konsensus",
+  "level": "HOTS",
+  "soal": "Lowongan instansi mensyaratkan suku tertentu tanpa kaitan dengan tugas. Jaminan konstitusi yang paling langsung dilanggar …",
+  "opsi": {
+   "A": "wewenang daerah membentuk peraturan",
+   "B": "kemandirian bank sentral dalam menjalankan kewenangannya",
+   "C": "hak presiden mengajukan rancangan undang-undang",
+   "D": "hak DPR menyatakan pendapat",
+   "E": "melapor dan menggalang solidaritas"
+  },
+  "pembahasan": "Pasal 27 ayat (2), diperkuat larangan diskriminasi.",
+  "kunci": "E"
+ },
+ {
+  "id": "TWK-0140",
+  "paket": 5,
+  "subtes": "TWK",
+  "materi": "Empat Konsensus",
+  "level": "HOTS",
+  "soal": "Kepala daerah mengirim pesan kepada hakim agar perkara rekannya diringankan. Prinsip yang dilanggar …",
+  "opsi": {
+   "A": "setiap warga wajib ikut pembelaan negara",
+   "B": "presiden memegang kekuasaan pemerintahan",
+   "C": "otonomi daerah dijalankan seluas-luasnya sesuai dengan undang-undang",
+   "D": "kekuasaan kehakiman merdeka untuk menegakkan hukum dan keadilan",
+   "E": "anggaran negara ditetapkan setiap tahun"
+  },
+  "pembahasan": "Pasal 24 ayat (1).",
+  "kunci": "D"
+ },
+ {
+  "id": "TWK-0141",
+  "paket": 5,
+  "subtes": "TWK",
+  "materi": "Empat Konsensus",
+  "level": "HOTS",
+  "soal": "Rencana pembangunan mengabaikan komunitas adat yang masih hidup beserta hak tradisionalnya. Menurut Pasal 18B ayat (2), negara …",
+  "opsi": {
+   "A": "hanya mengakui adat yang tertulis sebelum 1945",
+   "B": "menghapus hak adat begitu ada proyek pemerintah",
+   "C": "mengakui dan menghormati mereka sepanjang masih hidup dan selaras dengan NKRI",
+   "D": "menyerahkan kedaulatan penuh kepada setiap komunitas untuk membentuk negara sendiri",
+   "E": "menjadikan hukum adat di atas konstitusi"
+  },
+  "pembahasan": "Pengakuan bersyarat.",
+  "kunci": "C"
+ },
+ {
+  "id": "TWK-0142",
+  "paket": 5,
+  "subtes": "TWK",
+  "materi": "Empat Konsensus",
+  "level": "HOTS",
+  "soal": "Wakil warga dalam musyawarah desa memperjuangkan usul yang hanya menguntungkan usahanya. Yang tercederai dari sila keempat …",
+  "opsi": {
+   "A": "hikmat kebijaksanaan dalam perwakilan demi kepentingan yang diwakili",
+   "B": "hak pimpinan rapat menetapkan sendiri",
+   "C": "larangan warga memiliki usaha",
+   "D": "kewajiban wakil berbicara paling lama",
+   "E": "ketentuan bahwa setiap musyawarah harus berakhir dengan pemungutan suara"
+  },
+  "pembahasan": "Perwakilan adalah amanah.",
+  "kunci": "A"
+ },
+ {
+  "id": "TWK-0143",
+  "paket": 5,
+  "subtes": "TWK",
+  "materi": "Empat Konsensus",
+  "level": "HOTS",
+  "soal": "Program ekonomi menaikkan pendapatan daerah dengan mempekerjakan warga secara tidak manusiawi. Evaluasi berdasarkan Pancasila sebagai satu kesatuan …",
+  "opsi": {
+   "A": "Tidak dapat dibenarkan, sebab mengejar kesejahteraan tak boleh meniadakan kemanusiaan",
+   "B": "Tidak terkait Pancasila karena urusan ekonomi",
+   "C": "Dapat dibenarkan selama pendapatan daerah naik melampaui target tahunan",
+   "D": "Dapat dibenarkan karena sila kelima berdiri sendiri",
+   "E": "Hanya dinilai dengan sila ketiga"
+  },
+  "pembahasan": "Sila-sila saling menjiwai.",
+  "kunci": "A"
+ },
+ {
+  "id": "TWK-0144",
+  "paket": 5,
+  "subtes": "TWK",
+  "materi": "Empat Konsensus",
+  "level": "HOTS",
+  "soal": "Seseorang menyebut laut di antara pulau sebagai pemisah bangsa. Koreksi yang sejalan dengan Pasal 25A …",
+  "opsi": {
+   "A": "Batas wilayah ditentukan masing-masing provinsi",
+   "B": "Wilayah negara hanya meliputi daratan yang dihuni penduduk secara tetap",
+   "C": "Laut antarpulau seluruhnya adalah laut bebas internasional",
+   "D": "Setiap pulau memiliki kedaulatan sendiri atas lautnya",
+   "E": "NKRI adalah negara kepulauan bercirikan Nusantara sebagai satu kesatuan wilayah"
+  },
+  "pembahasan": "Wawasan Nusantara.",
+  "kunci": "E"
+ },
+ {
+  "id": "TWK-0145",
+  "paket": 5,
+  "subtes": "TWK",
+  "materi": "Bahasa Indonesia",
+  "level": "HOTS",
+  "soal": "Kalimat yang paling tepat …",
+  "opsi": {
+   "A": "Walaupun hujan, layanan tetap dibuka.",
+   "B": "Walaupun hujan, tetapi layanan tetap dibuka.",
+   "C": "Walaupun hujan, akan tetapi layanan tetap dibuka.",
+   "D": "Meskipun hujan deras, namun demikian layanan tetap dibuka seperti biasa.",
+   "E": "Hujan walaupun, layanan tetapi dibuka."
+  },
+  "pembahasan": "Satu konjungsi sudah cukup.",
+  "kunci": "A"
+ },
+ {
+  "id": "TWK-0146",
+  "paket": 5,
+  "subtes": "TWK",
+  "materi": "Bahasa Indonesia",
+  "level": "HOTS",
+  "soal": "Perbaikan untuk “Tujuan daripada kegiatan ini adalah membahas tentang arsip.” …",
+  "opsi": {
+   "A": "Tujuan kegiatan ini adalah untuk membahas mengenai tentang arsip.",
+   "B": "Tujuan daripada kegiatan ini membahas arsip.",
+   "C": "Daripada tujuan kegiatan ini membahas arsip.",
+   "D": "Tujuan kegiatan ini adalah membahas arsip.",
+   "E": "Kegiatan ini tujuan adalah tentang arsip."
+  },
+  "pembahasan": "“Daripada” hanya untuk perbandingan.",
+  "kunci": "D"
+ },
+ {
+  "id": "TWK-0147",
+  "paket": 5,
+  "subtes": "TWK",
+  "materi": "Bahasa Indonesia",
+  "level": "HOTS",
+  "soal": "“Anak pejabat baru itu hadir.” Jika yang baru adalah pejabatnya, penulisan paling jelas …",
+  "opsi": {
+   "A": "Anak dari pejabat yang baru dilantik itu hadir.",
+   "B": "Anak pejabat itu baru hadir.",
+   "C": "Anak pejabat, baru, hadir pada acara itu.",
+   "D": "Baru anak pejabat itu yang hadir.",
+   "E": "Anak baru pejabat itu hadir."
+  },
+  "pembahasan": "Keterangan “baru dilantik” melekat pada pejabat.",
+  "kunci": "A"
+ },
+ {
+  "id": "TWK-0148",
+  "paket": 5,
+  "subtes": "TWK",
+  "materi": "Bahasa Indonesia",
+  "level": "HOTS",
+  "soal": "Teks membahas uji coba loket terpadu: antrean turun, tetapi petugas perlu pelatihan tambahan. Judul paling tepat …",
+  "opsi": {
+   "A": "Loket Terpadu Pangkas Antrean, Petugas Perlu Dilatih",
+   "B": "Loket Terpadu Terbukti Sempurna",
+   "C": "Antrean Panjang Tidak Pernah Berkurang",
+   "D": "Petugas Tidak Mampu Melayani Masyarakat dengan Baik di Loket Terpadu",
+   "E": "Sejarah Pelayanan Publik"
+  },
+  "pembahasan": "Mencakup hasil dan catatannya tanpa melebihkan.",
+  "kunci": "A"
+ },
+ {
+  "id": "TWK-0149",
+  "paket": 5,
+  "subtes": "TWK",
+  "materi": "Bahasa Indonesia",
+  "level": "HOTS",
+  "soal": "Laporan A menyebut kepuasan naik (responden pengguna daring), laporan B menyebut turun (responden pengunjung loket). Simpulan paling cermat …",
+  "opsi": {
+   "A": "Salah satu laporan pasti dipalsukan.",
+   "B": "Kepuasan tidak dapat diukur dengan cara apa pun.",
+   "C": "Keduanya mungkin benar untuk kelompok responden yang berbeda.",
+   "D": "Laporan daring selalu lebih akurat.",
+   "E": "Rata-rata keduanya menunjukkan kepuasan seluruh warga tidak berubah sama sekali."
+  },
+  "pembahasan": "Populasi responden berbeda.",
+  "kunci": "C"
+ },
+ {
+  "id": "TWK-0150",
+  "paket": 5,
+  "subtes": "TWK",
+  "materi": "Bahasa Indonesia",
+  "level": "HOTS",
+  "soal": "Kalimat yang tepat memakai istilah padanan …",
+  "opsi": {
+   "A": "Silakan unggah berkas, lalu unduh tanda terimanya.",
+   "B": "Silakan mengunggahkan berkas lalu diunduhkan.",
+   "C": "Silakan upload berkas, lalu download tanda terimanya.",
+   "D": "Silakan unggah-unggah berkas luring lewat internet.",
+   "E": "Silakan unduh berkas Anda ke server kami, lalu unggah tanda terimanya."
+  },
+  "pembahasan": "Unggah berarti mengirim, unduh berarti mengambil.",
+  "kunci": "A"
+ },
+ {
+  "id": "TIU-0141",
+  "paket": 5,
+  "subtes": "TIU",
+  "materi": "Silogisme",
+  "level": "HOTS",
+  "soal": "Semua pegawai wajib apel kecuali petugas piket. Petugas piket wajib melapor. Andi tidak apel dan tidak melanggar aturan. Maka …",
+  "opsi": {
+   "A": "Andi petugas piket dan wajib melapor",
+   "B": "Andi boleh tidak apel karena sudah melapor kemarin",
+   "C": "Tidak ada simpulan",
+   "D": "Andi petugas piket dan tidak perlu melapor",
+   "E": "Andi bukan petugas piket"
+  },
+  "pembahasan": "Pengecualian hanya piket.",
+  "kunci": "A"
+ },
+ {
+  "id": "TIU-0142",
+  "paket": 5,
+  "subtes": "TIU",
+  "materi": "Silogisme",
+  "level": "HOTS",
+  "soal": "Setiap petugas berjaga di tepat satu loket. Ada 4 petugas dan 6 loket. Pasti benar …",
+  "opsi": {
+   "A": "Setiap loket berpetugas",
+   "B": "Tepat dua loket tanpa petugas",
+   "C": "Tidak ada loket berpetugas dua",
+   "D": "Sedikitnya dua loket tanpa petugas",
+   "E": "Satu loket berpetugas tiga"
+  },
+  "pembahasan": "Paling banyak 4 loket terisi.",
+  "kunci": "D"
+ },
+ {
+  "id": "TIU-0143",
+  "paket": 5,
+  "subtes": "TIU",
+  "materi": "Silogisme",
+  "level": "HOTS",
+  "soal": "Pernyataan “Tidak ada peserta yang hadir” ternyata salah. Yang pasti benar …",
+  "opsi": {
+   "A": "Ada peserta yang tidak hadir",
+   "B": "Sebagian besar peserta hadir",
+   "C": "Hanya satu peserta hadir",
+   "D": "Ada peserta yang hadir",
+   "E": "Semua peserta hadir"
+  },
+  "pembahasan": "Ingkaran “tidak ada” adalah “ada”.",
+  "kunci": "D"
+ },
+ {
+  "id": "TIU-0144",
+  "paket": 5,
+  "subtes": "TIU",
+  "materi": "Silogisme",
+  "level": "HOTS",
+  "soal": "Sanksi diberikan hanya karena terlambat atau tidak berseragam. Rani mendapat sanksi dan hari itu berseragam. Maka …",
+  "opsi": {
+   "A": "Rani terlambat",
+   "B": "Rani terlambat dan tidak berseragam",
+   "C": "Rani tidak terlambat",
+   "D": "Sanksinya keliru",
+   "E": "Tidak dapat disimpulkan"
+  },
+  "pembahasan": "Satu sebab gugur, tersisa satu.",
+  "kunci": "A"
+ },
+ {
+  "id": "TIU-0145",
+  "paket": 5,
+  "subtes": "TIU",
+  "materi": "Penalaran Induktif",
+  "level": "HOTS",
+  "soal": "Jam latihan 0, 2, 4, 6, 8, 10 menghasilkan kesalahan 20, 14, 9, 6, 6, 6. Simpulan paling sesuai …",
+  "opsi": {
+   "A": "Tambahan latihan di atas 6 jam tidak lagi mengurangi kesalahan pada data ini",
+   "B": "Setiap tambahan 2 jam mengurangi 6 kesalahan",
+   "C": "Latihan 2 jam sama baiknya dengan 10 jam",
+   "D": "Latihan menambah kesalahan",
+   "E": "Kesalahan akan nol pada 20 jam"
+  },
+  "pembahasan": "Kurva mendatar.",
+  "kunci": "A"
+ },
+ {
+  "id": "TIU-0146",
+  "paket": 5,
+  "subtes": "TIU",
+  "materi": "Penalaran Induktif",
+  "level": "HOTS",
+  "soal": "Sepuluh unit dengan nilai terburuk bulan lalu dilatih, lalu nilainya naik. Sebelum menyimpulkan pelatihan efektif, hal yang perlu dipertimbangkan …",
+  "opsi": {
+   "A": "jumlah unit harus selalu ganjil",
+   "B": "nilai ekstrem cenderung bergerak mendekati rata-rata dengan sendirinya",
+   "C": "unit terbaik pasti ikut naik",
+   "D": "nilai bulan lalu tidak boleh dipakai",
+   "E": "pelatihan tidak pernah berpengaruh"
+  },
+  "pembahasan": "Regresi ke rata-rata; perlu pembanding.",
+  "kunci": "B"
+ },
+ {
+  "id": "TIU-0147",
+  "paket": 5,
+  "subtes": "TIU",
+  "materi": "Penalaran Induktif",
+  "level": "HOTS",
+  "soal": "Klaim: lampu baru menaikkan produktivitas unit A. Temuan yang paling melemahkan klaim …",
+  "opsi": {
+   "A": "pemasangan lampu selesai dalam sehari",
+   "B": "lampu baru lebih hemat listrik",
+   "C": "pegawai unit A menyukai warna lampunya",
+   "D": "unit B tanpa lampu baru naik sama besar pada periode yang sama",
+   "E": "unit A memiliki ruang lebih kecil"
+  },
+  "pembahasan": "Kenaikan serupa tanpa penyebab yang diklaim.",
+  "kunci": "D"
+ },
+ {
+  "id": "TIU-0148",
+  "paket": 5,
+  "subtes": "TIU",
+  "materi": "Analitis",
+  "level": "HOTS",
+  "soal": "Kunjungan ke P, Q, R, S pada pukul 08, 09, 10, 11 (satu per jam). Q pukul 09; R sesudah P; P tidak pukul 08. Lokasi pukul 08 …",
+  "opsi": {
+   "A": "tidak dapat ditentukan",
+   "B": "Q",
+   "C": "R",
+   "D": "P",
+   "E": "S"
+  },
+  "pembahasan": "P pukul 10 dan R pukul 11.",
+  "kunci": "E"
+ },
+ {
+  "id": "TIU-0149",
+  "paket": 5,
+  "subtes": "TIU",
+  "materi": "Analitis",
+  "level": "HOTS",
+  "soal": "Skor vendor = 50% mutu + 30% harga + 20% waktu; nilai komponen di bawah 60 menggugurkan. V1 (90, 80, 55), V2 (80, 70, 80), V3 (70, 95, 70), V4 (85, 60, 75). Pemenang …",
+  "opsi": {
+   "A": "V2 dan V3 seri",
+   "B": "V2",
+   "C": "V3",
+   "D": "V1",
+   "E": "V4"
+  },
+  "pembahasan": "V1 gugur; V3 = 77,5.",
+  "kunci": "C"
+ },
+ {
+  "id": "TIU-0150",
+  "paket": 5,
+  "subtes": "TIU",
+  "materi": "Analitis",
+  "level": "HOTS",
+  "soal": "Wawancara maksimal 2 orang per hari. Kesediaan: K Selasa/Rabu; L Senin/Kamis; M Senin/Selasa; N Kamis/Jumat; O Rabu/Jumat. Jumlah hari minimum …",
+  "opsi": {
+   "A": "2",
+   "B": "5",
+   "C": "3",
+   "D": "1",
+   "E": "4"
+  },
+  "pembahasan": "Lima orang perlu sedikitnya tiga hari, dan tiga hari mencukupi.",
+  "kunci": "C"
+ },
+ {
+  "id": "TIU-0151",
+  "paket": 5,
+  "subtes": "TIU",
+  "materi": "Analitis",
+  "level": "HOTS",
+  "soal": "Lima berkas 1–5 diproses berurutan. Berkas 1 harus sebelum berkas 2, dan berkas 3 harus berdampingan dengan berkas 4. Banyak urutan …",
+  "opsi": {
+   "A": "48",
+   "B": "36",
+   "C": "12",
+   "D": "18",
+   "E": "24"
+  },
+  "pembahasan": "Gabung 3–4: 4!×2 = 48, separuhnya memenuhi 1 sebelum 2.",
+  "kunci": "E"
+ },
+ {
+  "id": "TIU-0152",
+  "paket": 5,
+  "subtes": "TIU",
+  "materi": "Analitis",
+  "level": "HOTS",
+  "soal": "Meja baris depan 1-2-3, belakang 4-5-6 (4 di belakang 1). A di meja 2; B tepat di belakang A; C bersebelahan dengan A di baris depan; D tepat di belakang C; E di baris belakang pada meja tersisa; C tidak di meja 1. Meja E …",
+  "opsi": {
+   "A": "4",
+   "B": "3",
+   "C": "5",
+   "D": "1",
+   "E": "6"
+  },
+  "pembahasan": "C di 3, D di 6, sehingga E di 4.",
+  "kunci": "A"
+ },
+ {
+  "id": "TIU-0153",
+  "paket": 5,
+  "subtes": "TIU",
+  "materi": "Berhitung",
+  "level": "MOTS",
+  "soal": "45 adalah berapa persen dari 250?",
+  "opsi": {
+   "A": "15%",
+   "B": "20%",
+   "C": "18%",
+   "D": "12%",
+   "E": "22,5%"
+  },
+  "pembahasan": "45 : 250.",
+  "kunci": "C"
+ },
+ {
+  "id": "TIU-0154",
+  "paket": 5,
+  "subtes": "TIU",
+  "materi": "Berhitung",
+  "level": "MOTS",
+  "soal": "4⁵ : 2⁷ = …",
+  "opsi": {
+   "A": "2",
+   "B": "32",
+   "C": "4",
+   "D": "16",
+   "E": "8"
+  },
+  "pembahasan": "2¹⁰ : 2⁷.",
+  "kunci": "E"
+ },
+ {
+  "id": "TIU-0155",
+  "paket": 5,
+  "subtes": "TIU",
+  "materi": "Berhitung",
+  "level": "MOTS",
+  "soal": "Bilangan terbesar yang membagi habis 84 dan 126 …",
+  "opsi": {
+   "A": "42",
+   "B": "21",
+   "C": "63",
+   "D": "252",
+   "E": "14"
+  },
+  "pembahasan": "2 × 3 × 7.",
+  "kunci": "A"
+ },
+ {
+  "id": "TIU-0156",
+  "paket": 5,
+  "subtes": "TIU",
+  "materi": "Berhitung",
+  "level": "HOTS",
+  "soal": "Sisa 1.000 dibagi 37 adalah …",
+  "opsi": {
+   "A": "0",
+   "B": "10",
+   "C": "1",
+   "D": "36",
+   "E": "27"
+  },
+  "pembahasan": "37 × 27 = 999.",
+  "kunci": "C"
+ },
+ {
+  "id": "TIU-0157",
+  "paket": 5,
+  "subtes": "TIU",
+  "materi": "Deret Angka",
+  "level": "HOTS",
+  "soal": "2, 3, 5, 14, 69, …",
+  "opsi": {
+   "A": "966",
+   "B": "965",
+   "C": "1.035",
+   "D": "897",
+   "E": "345"
+  },
+  "pembahasan": "14 × 69 − 1.",
+  "kunci": "B"
+ },
+ {
+  "id": "TIU-0158",
+  "paket": 5,
+  "subtes": "TIU",
+  "materi": "Deret Angka",
+  "level": "HOTS",
+  "soal": "10, 11, 9, 13, 5, …",
+  "opsi": {
+   "A": "1",
+   "B": "21",
+   "C": "−3",
+   "D": "17",
+   "E": "29"
+  },
+  "pembahasan": "+1, −2, +4, −8, +16.",
+  "kunci": "B"
+ },
+ {
+  "id": "TIU-0159",
+  "paket": 5,
+  "subtes": "TIU",
+  "materi": "Deret Angka",
+  "level": "HOTS",
+  "soal": "0, 7, 26, 63, 124, …",
+  "opsi": {
+   "A": "217",
+   "B": "185",
+   "C": "216",
+   "D": "215",
+   "E": "245"
+  },
+  "pembahasan": "n³ − 1.",
+  "kunci": "D"
+ },
+ {
+  "id": "TIU-0160",
+  "paket": 5,
+  "subtes": "TIU",
+  "materi": "Deret Angka",
+  "level": "HOTS",
+  "soal": "3, 9, 8, 64, 63, …",
+  "opsi": {
+   "A": "3969",
+   "B": "504",
+   "C": "126",
+   "D": "4096",
+   "E": "3968"
+  },
+  "pembahasan": "Bergantian dikuadratkan dan dikurangi 1.",
+  "kunci": "A"
+ },
+ {
+  "id": "TIU-0161",
+  "paket": 5,
+  "subtes": "TIU",
+  "materi": "Perbandingan Kuantitatif",
+  "level": "HOTS",
+  "soal": "Dua dadu: x = peluang jumlah genap; y = peluang hasil kali genap.",
+  "opsi": {
+   "A": "x = y",
+   "B": "x = 2y",
+   "C": "x > y",
+   "D": "x < y",
+   "E": "tidak dapat ditentukan"
+  },
+  "pembahasan": "1/2 dan 3/4.",
+  "kunci": "D"
+ },
+ {
+  "id": "TIU-0162",
+  "paket": 5,
+  "subtes": "TIU",
+  "materi": "Perbandingan Kuantitatif",
+  "level": "HOTS",
+  "soal": "x = |−7| − |3 − 9|; y = (−1)¹⁰⁰.",
+  "opsi": {
+   "A": "x < y",
+   "B": "x = 2y",
+   "C": "x > y",
+   "D": "x = y",
+   "E": "tidak dapat ditentukan"
+  },
+  "pembahasan": "Keduanya 1.",
+  "kunci": "D"
+ },
+ {
+  "id": "TIU-0163",
+  "paket": 5,
+  "subtes": "TIU",
+  "materi": "Perbandingan Kuantitatif",
+  "level": "HOTS",
+  "soal": "n bilangan asli; x = n(n + 1); y = n² + n + 1.",
+  "opsi": {
+   "A": "x = 2y",
+   "B": "x > y",
+   "C": "hubungan tidak dapat ditentukan",
+   "D": "x < y",
+   "E": "x = y"
+  },
+  "pembahasan": "y = x + 1.",
+  "kunci": "D"
+ },
+ {
+  "id": "TIU-0164",
+  "paket": 5,
+  "subtes": "TIU",
+  "materi": "Perbandingan Kuantitatif",
+  "level": "HOTS",
+  "soal": "x = jumlah sudut dalam segi enam; y = dua kali jumlah sudut luar segitiga.",
+  "opsi": {
+   "A": "x = 2y",
+   "B": "x < y",
+   "C": "hubungan tidak dapat ditentukan",
+   "D": "x > y",
+   "E": "x = y"
+  },
+  "pembahasan": "720° = 2 × 360°.",
+  "kunci": "E"
+ },
+ {
+  "id": "TIU-0165",
+  "paket": 5,
+  "subtes": "TIU",
+  "materi": "Soal Cerita",
+  "level": "HOTS",
+  "soal": "Ongkos Rp7.000 untuk 2 km pertama, lalu Rp4.500 per km. Perjalanan 9 km berbiaya …",
+  "opsi": {
+   "A": "Rp38.500",
+   "B": "Rp47.500",
+   "C": "Rp34.000",
+   "D": "Rp40.500",
+   "E": "Rp31.500"
+  },
+  "pembahasan": "7.000 + 7 × 4.500.",
+  "kunci": "A"
+ },
+ {
+  "id": "TIU-0166",
+  "paket": 5,
+  "subtes": "TIU",
+  "materi": "Soal Cerita",
+  "level": "HOTS",
+  "soal": "Dalam kotak tercampur map 5 warna, masing-masing banyak. Pengambilan minimum agar pasti ada 3 map sewarna …",
+  "opsi": {
+   "A": "10",
+   "B": "11",
+   "C": "15",
+   "D": "6",
+   "E": "13"
+  },
+  "pembahasan": "5 × 2 + 1.",
+  "kunci": "B"
+ },
+ {
+  "id": "TIU-0167",
+  "paket": 5,
+  "subtes": "TIU",
+  "materi": "Soal Cerita",
+  "level": "HOTS",
+  "soal": "Jalan 120 m ditanami pohon di kedua sisi tiap 8 m, termasuk kedua ujung. Banyak pohon …",
+  "opsi": {
+   "A": "16",
+   "B": "32",
+   "C": "34",
+   "D": "30",
+   "E": "28"
+  },
+  "pembahasan": "2 × (15 + 1).",
+  "kunci": "B"
+ },
+ {
+  "id": "TIU-0168",
+  "paket": 5,
+  "subtes": "TIU",
+  "materi": "Soal Cerita",
+  "level": "HOTS",
+  "soal": "Lift dari lantai 1 ke 5 perlu 48 detik tanpa berhenti. Dari lantai 1 ke 9 perlu …",
+  "opsi": {
+   "A": "96 detik",
+   "B": "108 detik",
+   "C": "86 detik",
+   "D": "80 detik",
+   "E": "90 detik"
+  },
+  "pembahasan": "12 detik per lantai × 8.",
+  "kunci": "A"
+ },
+ {
+  "id": "TIU-0169",
+  "paket": 5,
+  "subtes": "TIU",
+  "materi": "Soal Cerita",
+  "level": "HOTS",
+  "soal": "Uang dibelanjakan setengahnya lalu Rp10.000 lagi; hal yang sama diulang dan tersisa Rp15.000. Uang semula …",
+  "opsi": {
+   "A": "Rp70.000",
+   "B": "Rp120.000",
+   "C": "Rp100.000",
+   "D": "Rp90.000",
+   "E": "Rp140.000"
+  },
+  "pembahasan": "Balik: (15+10)×2 = 50, (50+10)×2 = 120.",
+  "kunci": "B"
+ },
+ {
+  "id": "TIU-0170",
+  "paket": 5,
+  "subtes": "TIU",
+  "materi": "Figural Serial",
+  "level": "HOTS",
+  "soal": "Gambar berikutnya dalam urutan ini adalah …",
+  "opsi": {
+   "A": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"72\" height=\"72\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"><rect x=\"10\" y=\"2\" width=\"40\" height=\"56\"/><line x1=\"10\" y1=\"30\" x2=\"50\" y2=\"30\" stroke-width=\"2\"/><circle cx=\"20\" cy=\"8\" r=\"2.5\" fill=\"black\"/><circle cx=\"40\" cy=\"8\" r=\"2.5\" fill=\"black\"/><circle cx=\"20\" cy=\"15\" r=\"2.5\" fill=\"black\"/><circle cx=\"20\" cy=\"38\" r=\"2.5\" fill=\"black\"/></svg>",
+   "B": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"72\" height=\"72\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"><rect x=\"10\" y=\"2\" width=\"40\" height=\"56\"/><line x1=\"10\" y1=\"30\" x2=\"50\" y2=\"30\" stroke-width=\"2\"/><circle cx=\"20\" cy=\"8\" r=\"2.5\" fill=\"black\"/><circle cx=\"40\" cy=\"8\" r=\"2.5\" fill=\"black\"/><circle cx=\"20\" cy=\"38\" r=\"2.5\" fill=\"black\"/><circle cx=\"40\" cy=\"38\" r=\"2.5\" fill=\"black\"/></svg>",
+   "C": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"72\" height=\"72\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"><rect x=\"10\" y=\"2\" width=\"40\" height=\"56\"/><line x1=\"10\" y1=\"30\" x2=\"50\" y2=\"30\" stroke-width=\"2\"/><circle cx=\"20\" cy=\"8\" r=\"2.5\" fill=\"black\"/><circle cx=\"40\" cy=\"8\" r=\"2.5\" fill=\"black\"/><circle cx=\"20\" cy=\"15\" r=\"2.5\" fill=\"black\"/><circle cx=\"20\" cy=\"38\" r=\"2.5\" fill=\"black\"/><circle cx=\"40\" cy=\"38\" r=\"2.5\" fill=\"black\"/><circle cx=\"20\" cy=\"45\" r=\"2.5\" fill=\"black\"/></svg>",
+   "D": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"72\" height=\"72\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"><rect x=\"10\" y=\"2\" width=\"40\" height=\"56\"/><line x1=\"10\" y1=\"30\" x2=\"50\" y2=\"30\" stroke-width=\"2\"/><circle cx=\"20\" cy=\"8\" r=\"2.5\" fill=\"black\"/><circle cx=\"40\" cy=\"8\" r=\"2.5\" fill=\"black\"/><circle cx=\"20\" cy=\"15\" r=\"2.5\" fill=\"black\"/><circle cx=\"20\" cy=\"38\" r=\"2.5\" fill=\"black\"/><circle cx=\"40\" cy=\"38\" r=\"2.5\" fill=\"black\"/></svg>",
+   "E": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"72\" height=\"72\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"><rect x=\"10\" y=\"2\" width=\"40\" height=\"56\"/><line x1=\"10\" y1=\"30\" x2=\"50\" y2=\"30\" stroke-width=\"2\"/><circle cx=\"20\" cy=\"8\" r=\"2.5\" fill=\"black\"/><circle cx=\"40\" cy=\"8\" r=\"2.5\" fill=\"black\"/><circle cx=\"20\" cy=\"15\" r=\"2.5\" fill=\"black\"/><circle cx=\"40\" cy=\"15\" r=\"2.5\" fill=\"black\"/><circle cx=\"20\" cy=\"38\" r=\"2.5\" fill=\"black\"/><circle cx=\"40\" cy=\"38\" r=\"2.5\" fill=\"black\"/></svg>"
+  },
+  "pembahasan": "Titik atas bertambah 2 (kembali ke 1 setelah 6); titik bawah berkurang 1.",
+  "gambar_urut": [
+   "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"72\" height=\"72\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"><rect x=\"10\" y=\"2\" width=\"40\" height=\"56\"/><line x1=\"10\" y1=\"30\" x2=\"50\" y2=\"30\" stroke-width=\"2\"/><circle cx=\"20\" cy=\"8\" r=\"2.5\" fill=\"black\"/><circle cx=\"20\" cy=\"38\" r=\"2.5\" fill=\"black\"/><circle cx=\"40\" cy=\"38\" r=\"2.5\" fill=\"black\"/><circle cx=\"20\" cy=\"45\" r=\"2.5\" fill=\"black\"/><circle cx=\"40\" cy=\"45\" r=\"2.5\" fill=\"black\"/><circle cx=\"20\" cy=\"52\" r=\"2.5\" fill=\"black\"/><circle cx=\"40\" cy=\"52\" r=\"2.5\" fill=\"black\"/></svg>",
+   "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"72\" height=\"72\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"><rect x=\"10\" y=\"2\" width=\"40\" height=\"56\"/><line x1=\"10\" y1=\"30\" x2=\"50\" y2=\"30\" stroke-width=\"2\"/><circle cx=\"20\" cy=\"8\" r=\"2.5\" fill=\"black\"/><circle cx=\"40\" cy=\"8\" r=\"2.5\" fill=\"black\"/><circle cx=\"20\" cy=\"15\" r=\"2.5\" fill=\"black\"/><circle cx=\"20\" cy=\"38\" r=\"2.5\" fill=\"black\"/><circle cx=\"40\" cy=\"38\" r=\"2.5\" fill=\"black\"/><circle cx=\"20\" cy=\"45\" r=\"2.5\" fill=\"black\"/><circle cx=\"40\" cy=\"45\" r=\"2.5\" fill=\"black\"/><circle cx=\"20\" cy=\"52\" r=\"2.5\" fill=\"black\"/></svg>",
+   "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"72\" height=\"72\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"><rect x=\"10\" y=\"2\" width=\"40\" height=\"56\"/><line x1=\"10\" y1=\"30\" x2=\"50\" y2=\"30\" stroke-width=\"2\"/><circle cx=\"20\" cy=\"8\" r=\"2.5\" fill=\"black\"/><circle cx=\"40\" cy=\"8\" r=\"2.5\" fill=\"black\"/><circle cx=\"20\" cy=\"15\" r=\"2.5\" fill=\"black\"/><circle cx=\"40\" cy=\"15\" r=\"2.5\" fill=\"black\"/><circle cx=\"20\" cy=\"22\" r=\"2.5\" fill=\"black\"/><circle cx=\"20\" cy=\"38\" r=\"2.5\" fill=\"black\"/><circle cx=\"40\" cy=\"38\" r=\"2.5\" fill=\"black\"/><circle cx=\"20\" cy=\"45\" r=\"2.5\" fill=\"black\"/><circle cx=\"40\" cy=\"45\" r=\"2.5\" fill=\"black\"/></svg>",
+   "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"72\" height=\"72\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"><rect x=\"10\" y=\"2\" width=\"40\" height=\"56\"/><line x1=\"10\" y1=\"30\" x2=\"50\" y2=\"30\" stroke-width=\"2\"/><circle cx=\"20\" cy=\"8\" r=\"2.5\" fill=\"black\"/><circle cx=\"20\" cy=\"38\" r=\"2.5\" fill=\"black\"/><circle cx=\"40\" cy=\"38\" r=\"2.5\" fill=\"black\"/><circle cx=\"20\" cy=\"45\" r=\"2.5\" fill=\"black\"/></svg>"
+  ],
+  "kunci": "D",
+  "tata": "serial"
+ },
+ {
+  "id": "TIU-0171",
+  "paket": 5,
+  "subtes": "TIU",
+  "materi": "Figural Serial",
+  "level": "HOTS",
+  "soal": "Gambar berikutnya dalam urutan ini adalah …",
+  "opsi": {
+   "A": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"72\" height=\"72\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"><circle cx=\"30\" cy=\"30\" r=\"6\" stroke-width=\"6\"/><circle cx=\"30\" cy=\"30\" r=\"13\" stroke-width=\"1.5\"/><circle cx=\"30\" cy=\"30\" r=\"20\" stroke-width=\"1.5\"/><circle cx=\"30\" cy=\"30\" r=\"27\" stroke-width=\"1.5\"/></svg>",
+   "B": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"72\" height=\"72\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"><circle cx=\"30\" cy=\"30\" r=\"6\" stroke-width=\"1.5\"/><circle cx=\"30\" cy=\"30\" r=\"13\" stroke-width=\"1.5\"/><circle cx=\"30\" cy=\"30\" r=\"20\" stroke-width=\"6\"/><circle cx=\"30\" cy=\"30\" r=\"27\" stroke-width=\"1.5\"/></svg>",
+   "C": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"72\" height=\"72\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"><circle cx=\"30\" cy=\"30\" r=\"6\"/><circle cx=\"30\" cy=\"30\" r=\"13\"/><circle cx=\"30\" cy=\"30\" r=\"20\"/><circle cx=\"30\" cy=\"30\" r=\"27\"/></svg>",
+   "D": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"72\" height=\"72\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"><circle cx=\"30\" cy=\"30\" r=\"6\" stroke-width=\"1.5\"/><circle cx=\"30\" cy=\"30\" r=\"13\" stroke-width=\"6\"/><circle cx=\"30\" cy=\"30\" r=\"20\" stroke-width=\"1.5\"/><circle cx=\"30\" cy=\"30\" r=\"27\" stroke-width=\"1.5\"/></svg>",
+   "E": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"72\" height=\"72\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"><circle cx=\"30\" cy=\"30\" r=\"6\" stroke-width=\"1.5\"/><circle cx=\"30\" cy=\"30\" r=\"13\" stroke-width=\"1.5\"/><circle cx=\"30\" cy=\"30\" r=\"20\" stroke-width=\"1.5\"/><circle cx=\"30\" cy=\"30\" r=\"27\" stroke-width=\"6\"/></svg>"
+  },
+  "pembahasan": "Cincin tebal bergerak keluar lalu kembali ke dalam.",
+  "gambar_urut": [
+   "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"72\" height=\"72\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"><circle cx=\"30\" cy=\"30\" r=\"6\" stroke-width=\"6\"/><circle cx=\"30\" cy=\"30\" r=\"13\" stroke-width=\"1.5\"/><circle cx=\"30\" cy=\"30\" r=\"20\" stroke-width=\"1.5\"/><circle cx=\"30\" cy=\"30\" r=\"27\" stroke-width=\"1.5\"/></svg>",
+   "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"72\" height=\"72\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"><circle cx=\"30\" cy=\"30\" r=\"6\" stroke-width=\"1.5\"/><circle cx=\"30\" cy=\"30\" r=\"13\" stroke-width=\"6\"/><circle cx=\"30\" cy=\"30\" r=\"20\" stroke-width=\"1.5\"/><circle cx=\"30\" cy=\"30\" r=\"27\" stroke-width=\"1.5\"/></svg>",
+   "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"72\" height=\"72\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"><circle cx=\"30\" cy=\"30\" r=\"6\" stroke-width=\"1.5\"/><circle cx=\"30\" cy=\"30\" r=\"13\" stroke-width=\"1.5\"/><circle cx=\"30\" cy=\"30\" r=\"20\" stroke-width=\"6\"/><circle cx=\"30\" cy=\"30\" r=\"27\" stroke-width=\"1.5\"/></svg>",
+   "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"72\" height=\"72\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"><circle cx=\"30\" cy=\"30\" r=\"6\" stroke-width=\"1.5\"/><circle cx=\"30\" cy=\"30\" r=\"13\" stroke-width=\"1.5\"/><circle cx=\"30\" cy=\"30\" r=\"20\" stroke-width=\"1.5\"/><circle cx=\"30\" cy=\"30\" r=\"27\" stroke-width=\"6\"/></svg>",
+   "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"72\" height=\"72\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"><circle cx=\"30\" cy=\"30\" r=\"6\" stroke-width=\"1.5\"/><circle cx=\"30\" cy=\"30\" r=\"13\" stroke-width=\"1.5\"/><circle cx=\"30\" cy=\"30\" r=\"20\" stroke-width=\"6\"/><circle cx=\"30\" cy=\"30\" r=\"27\" stroke-width=\"1.5\"/></svg>",
+   "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"72\" height=\"72\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"><circle cx=\"30\" cy=\"30\" r=\"6\" stroke-width=\"1.5\"/><circle cx=\"30\" cy=\"30\" r=\"13\" stroke-width=\"6\"/><circle cx=\"30\" cy=\"30\" r=\"20\" stroke-width=\"1.5\"/><circle cx=\"30\" cy=\"30\" r=\"27\" stroke-width=\"1.5\"/></svg>"
+  ],
+  "kunci": "A",
+  "tata": "serial"
+ },
+ {
+  "id": "TIU-0172",
+  "paket": 5,
+  "subtes": "TIU",
+  "materi": "Figural Analogi",
+  "level": "HOTS",
+  "soal": "Gambar pertama berbanding gambar kedua, seperti gambar ketiga berbanding …",
+  "opsi": {
+   "A": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"72\" height=\"72\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"><polygon points=\"9.0,24.0 14.2,33.0 3.8,33.0\" fill=\"black\"/><polygon points=\"23.0,24.0 29.0,30.0 23.0,36.0 17.0,30.0\" fill=\"none\"/><circle cx=\"37\" cy=\"30\" r=\"6\" fill=\"black\"/><polygon points=\"51.0,24.0 56.7,28.1 54.5,34.9 47.5,34.9 45.3,28.1\" fill=\"none\"/></svg>",
+   "B": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"72\" height=\"72\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"><circle cx=\"9\" cy=\"30\" r=\"6\" fill=\"black\"/><polygon points=\"23.0,24.0 28.7,28.1 26.5,34.9 19.5,34.9 17.3,28.1\" fill=\"none\"/><polygon points=\"37.0,24.0 42.2,33.0 31.8,33.0\" fill=\"black\"/><polygon points=\"51.0,24.0 57.0,30.0 51.0,36.0 45.0,30.0\" fill=\"none\"/></svg>",
+   "C": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"72\" height=\"72\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"><polygon points=\"9.0,24.0 15.0,30.0 9.0,36.0 3.0,30.0\" fill=\"none\"/><circle cx=\"23\" cy=\"30\" r=\"6\" fill=\"black\"/><polygon points=\"37.0,24.0 42.7,28.1 40.5,34.9 33.5,34.9 31.3,28.1\" fill=\"none\"/><polygon points=\"51.0,24.0 56.2,33.0 45.8,33.0\" fill=\"black\"/></svg>",
+   "D": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"72\" height=\"72\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"><polygon points=\"9.0,24.0 15.0,30.0 9.0,36.0 3.0,30.0\" fill=\"none\"/><polygon points=\"23.0,24.0 28.2,33.0 17.8,33.0\" fill=\"black\"/><polygon points=\"37.0,24.0 42.7,28.1 40.5,34.9 33.5,34.9 31.3,28.1\" fill=\"none\"/><circle cx=\"51\" cy=\"30\" r=\"6\" fill=\"black\"/></svg>",
+   "E": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"72\" height=\"72\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"><polygon points=\"9.0,24.0 14.7,28.1 12.5,34.9 5.5,34.9 3.3,28.1\" fill=\"none\"/><polygon points=\"23.0,24.0 28.2,33.0 17.8,33.0\" fill=\"black\"/><polygon points=\"37.0,24.0 43.0,30.0 37.0,36.0 31.0,30.0\" fill=\"none\"/><circle cx=\"51\" cy=\"30\" r=\"6\" fill=\"black\"/></svg>"
+  },
+  "pembahasan": "Bangun paling kiri pindah ke paling kanan.",
+  "gambar_urut": [
+   "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"72\" height=\"72\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"><polygon points=\"9.0,24.0 14.2,33.0 3.8,33.0\" fill=\"none\"/><polygon points=\"23.0,24.0 29.0,30.0 23.0,36.0 17.0,30.0\" fill=\"black\"/><circle cx=\"37\" cy=\"30\" r=\"6\" fill=\"none\"/><polygon points=\"51.0,24.0 56.7,28.1 54.5,34.9 47.5,34.9 45.3,28.1\" fill=\"black\"/></svg>",
+   "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"72\" height=\"72\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"><polygon points=\"9.0,24.0 15.0,30.0 9.0,36.0 3.0,30.0\" fill=\"black\"/><circle cx=\"23\" cy=\"30\" r=\"6\" fill=\"none\"/><polygon points=\"37.0,24.0 42.7,28.1 40.5,34.9 33.5,34.9 31.3,28.1\" fill=\"black\"/><polygon points=\"51.0,24.0 56.2,33.0 45.8,33.0\" fill=\"none\"/></svg>",
+   "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"72\" height=\"72\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"><circle cx=\"9\" cy=\"30\" r=\"6\" fill=\"black\"/><polygon points=\"23.0,24.0 28.7,28.1 26.5,34.9 19.5,34.9 17.3,28.1\" fill=\"none\"/><polygon points=\"37.0,24.0 42.2,33.0 31.8,33.0\" fill=\"black\"/><polygon points=\"51.0,24.0 57.0,30.0 51.0,36.0 45.0,30.0\" fill=\"none\"/></svg>"
+  ],
+  "kunci": "E",
+  "tata": "analogi"
+ },
+ {
+  "id": "TIU-0173",
+  "paket": 5,
+  "subtes": "TIU",
+  "materi": "Figural Analogi",
+  "level": "HOTS",
+  "soal": "Gambar pertama berbanding gambar kedua, seperti gambar ketiga berbanding …",
+  "opsi": {
+   "A": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"72\" height=\"72\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"><rect x=\"6\" y=\"6\" width=\"48\" height=\"48\"/><line x1=\"30\" y1=\"6\" x2=\"30\" y2=\"54\" stroke-width=\"0.5\"/><circle cx=\"38\" cy=\"42\" r=\"4\" fill=\"black\"/><circle cx=\"46\" cy=\"18\" r=\"4\" fill=\"black\"/></svg>",
+   "B": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"72\" height=\"72\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"><rect x=\"6\" y=\"6\" width=\"48\" height=\"48\"/><line x1=\"30\" y1=\"6\" x2=\"30\" y2=\"54\" stroke-width=\"0.5\"/><circle cx=\"14\" cy=\"18\" r=\"4\" fill=\"black\"/><circle cx=\"22\" cy=\"42\" r=\"4\" fill=\"black\"/><circle cx=\"38\" cy=\"18\" r=\"4\" fill=\"black\"/><circle cx=\"46\" cy=\"18\" r=\"4\" fill=\"black\"/></svg>",
+   "C": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"72\" height=\"72\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"><rect x=\"6\" y=\"6\" width=\"48\" height=\"48\"/><line x1=\"30\" y1=\"6\" x2=\"30\" y2=\"54\" stroke-width=\"0.5\"/><circle cx=\"14\" cy=\"18\" r=\"4\" fill=\"black\"/><circle cx=\"22\" cy=\"42\" r=\"4\" fill=\"black\"/><circle cx=\"38\" cy=\"18\" r=\"4\" fill=\"black\"/><circle cx=\"46\" cy=\"42\" r=\"4\" fill=\"black\"/></svg>",
+   "D": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"72\" height=\"72\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"><rect x=\"6\" y=\"6\" width=\"48\" height=\"48\"/><line x1=\"30\" y1=\"6\" x2=\"30\" y2=\"54\" stroke-width=\"0.5\"/><circle cx=\"14\" cy=\"18\" r=\"4\" fill=\"black\"/><circle cx=\"22\" cy=\"42\" r=\"4\" fill=\"black\"/></svg>",
+   "E": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"72\" height=\"72\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"><rect x=\"6\" y=\"6\" width=\"48\" height=\"48\"/><line x1=\"30\" y1=\"6\" x2=\"30\" y2=\"54\" stroke-width=\"0.5\"/><circle cx=\"14\" cy=\"18\" r=\"4\" fill=\"black\"/><circle cx=\"22\" cy=\"42\" r=\"4\" fill=\"black\"/><circle cx=\"38\" cy=\"42\" r=\"4\" fill=\"black\"/><circle cx=\"46\" cy=\"18\" r=\"4\" fill=\"black\"/></svg>"
+  },
+  "pembahasan": "Kertas yang dilubangi saat terlipat menghasilkan lubang cermin ketika dibuka.",
+  "gambar_urut": [
+   "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"72\" height=\"72\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"><rect x=\"6\" y=\"6\" width=\"24\" height=\"48\"/><rect x=\"30\" y=\"6\" width=\"24\" height=\"48\" stroke-dasharray=\"3\" stroke-width=\"1\"/><circle cx=\"18\" cy=\"16\" r=\"4\" fill=\"black\"/></svg>",
+   "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"72\" height=\"72\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"><rect x=\"6\" y=\"6\" width=\"48\" height=\"48\"/><line x1=\"30\" y1=\"6\" x2=\"30\" y2=\"54\" stroke-width=\"0.5\"/><circle cx=\"18\" cy=\"16\" r=\"4\" fill=\"black\"/><circle cx=\"42\" cy=\"16\" r=\"4\" fill=\"black\"/></svg>",
+   "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"72\" height=\"72\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"><rect x=\"6\" y=\"6\" width=\"24\" height=\"48\"/><rect x=\"30\" y=\"6\" width=\"24\" height=\"48\" stroke-dasharray=\"3\" stroke-width=\"1\"/><circle cx=\"14\" cy=\"18\" r=\"4\" fill=\"black\"/><circle cx=\"22\" cy=\"42\" r=\"4\" fill=\"black\"/></svg>"
+  ],
+  "kunci": "E",
+  "tata": "analogi"
+ },
+ {
+  "id": "TIU-0174",
+  "paket": 5,
+  "subtes": "TIU",
+  "materi": "Figural Matriks",
+  "level": "HOTS",
+  "soal": "Perhatikan pola tiap baris atau kolom. Gambar yang tepat untuk kotak ke-9 adalah …",
+  "opsi": {
+   "A": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"72\" height=\"72\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"><line x1=\"10\" y1=\"10\" x2=\"10\" y2=\"30\" stroke-width=\"3\"/><line x1=\"10\" y1=\"30\" x2=\"30\" y2=\"30\" stroke-width=\"3\"/><line x1=\"30\" y1=\"30\" x2=\"50\" y2=\"30\" stroke-width=\"3\"/><line x1=\"30\" y1=\"50\" x2=\"50\" y2=\"50\" stroke-width=\"3\"/><circle cx=\"10\" cy=\"10\" r=\"1.5\" fill=\"black\"/><circle cx=\"30\" cy=\"10\" r=\"1.5\" fill=\"black\"/><circle cx=\"50\" cy=\"10\" r=\"1.5\" fill=\"black\"/><circle cx=\"10\" cy=\"30\" r=\"1.5\" fill=\"black\"/><circle cx=\"30\" cy=\"30\" r=\"1.5\" fill=\"black\"/><circle cx=\"50\" cy=\"30\" r=\"1.5\" fill=\"black\"/><circle cx=\"10\" cy=\"50\" r=\"1.5\" fill=\"black\"/><circle cx=\"30\" cy=\"50\" r=\"1.5\" fill=\"black\"/><circle cx=\"50\" cy=\"50\" r=\"1.5\" fill=\"black\"/></svg>",
+   "B": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"72\" height=\"72\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"><line x1=\"10\" y1=\"10\" x2=\"10\" y2=\"30\" stroke-width=\"3\"/><line x1=\"30\" y1=\"10\" x2=\"30\" y2=\"30\" stroke-width=\"3\"/><line x1=\"30\" y1=\"30\" x2=\"30\" y2=\"50\" stroke-width=\"3\"/><line x1=\"30\" y1=\"50\" x2=\"50\" y2=\"50\" stroke-width=\"3\"/><circle cx=\"10\" cy=\"10\" r=\"1.5\" fill=\"black\"/><circle cx=\"30\" cy=\"10\" r=\"1.5\" fill=\"black\"/><circle cx=\"50\" cy=\"10\" r=\"1.5\" fill=\"black\"/><circle cx=\"10\" cy=\"30\" r=\"1.5\" fill=\"black\"/><circle cx=\"30\" cy=\"30\" r=\"1.5\" fill=\"black\"/><circle cx=\"50\" cy=\"30\" r=\"1.5\" fill=\"black\"/><circle cx=\"10\" cy=\"50\" r=\"1.5\" fill=\"black\"/><circle cx=\"30\" cy=\"50\" r=\"1.5\" fill=\"black\"/><circle cx=\"50\" cy=\"50\" r=\"1.5\" fill=\"black\"/></svg>",
+   "C": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"72\" height=\"72\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"><line x1=\"10\" y1=\"30\" x2=\"30\" y2=\"30\" stroke-width=\"3\"/><line x1=\"30\" y1=\"30\" x2=\"50\" y2=\"30\" stroke-width=\"3\"/><circle cx=\"10\" cy=\"10\" r=\"1.5\" fill=\"black\"/><circle cx=\"30\" cy=\"10\" r=\"1.5\" fill=\"black\"/><circle cx=\"50\" cy=\"10\" r=\"1.5\" fill=\"black\"/><circle cx=\"10\" cy=\"30\" r=\"1.5\" fill=\"black\"/><circle cx=\"30\" cy=\"30\" r=\"1.5\" fill=\"black\"/><circle cx=\"50\" cy=\"30\" r=\"1.5\" fill=\"black\"/><circle cx=\"10\" cy=\"50\" r=\"1.5\" fill=\"black\"/><circle cx=\"30\" cy=\"50\" r=\"1.5\" fill=\"black\"/><circle cx=\"50\" cy=\"50\" r=\"1.5\" fill=\"black\"/></svg>",
+   "D": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"72\" height=\"72\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"><line x1=\"30\" y1=\"10\" x2=\"30\" y2=\"30\" stroke-width=\"3\"/><line x1=\"10\" y1=\"30\" x2=\"30\" y2=\"30\" stroke-width=\"3\"/><line x1=\"30\" y1=\"30\" x2=\"50\" y2=\"30\" stroke-width=\"3\"/><line x1=\"30\" y1=\"30\" x2=\"30\" y2=\"50\" stroke-width=\"3\"/><circle cx=\"10\" cy=\"10\" r=\"1.5\" fill=\"black\"/><circle cx=\"30\" cy=\"10\" r=\"1.5\" fill=\"black\"/><circle cx=\"50\" cy=\"10\" r=\"1.5\" fill=\"black\"/><circle cx=\"10\" cy=\"30\" r=\"1.5\" fill=\"black\"/><circle cx=\"30\" cy=\"30\" r=\"1.5\" fill=\"black\"/><circle cx=\"50\" cy=\"30\" r=\"1.5\" fill=\"black\"/><circle cx=\"10\" cy=\"50\" r=\"1.5\" fill=\"black\"/><circle cx=\"30\" cy=\"50\" r=\"1.5\" fill=\"black\"/><circle cx=\"50\" cy=\"50\" r=\"1.5\" fill=\"black\"/></svg>",
+   "E": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"72\" height=\"72\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"><line x1=\"10\" y1=\"10\" x2=\"10\" y2=\"30\" stroke-width=\"3\"/><line x1=\"30\" y1=\"10\" x2=\"30\" y2=\"30\" stroke-width=\"3\"/><line x1=\"10\" y1=\"30\" x2=\"30\" y2=\"30\" stroke-width=\"3\"/><line x1=\"30\" y1=\"30\" x2=\"50\" y2=\"30\" stroke-width=\"3\"/><line x1=\"30\" y1=\"30\" x2=\"30\" y2=\"50\" stroke-width=\"3\"/><line x1=\"30\" y1=\"50\" x2=\"50\" y2=\"50\" stroke-width=\"3\"/><circle cx=\"10\" cy=\"10\" r=\"1.5\" fill=\"black\"/><circle cx=\"30\" cy=\"10\" r=\"1.5\" fill=\"black\"/><circle cx=\"50\" cy=\"10\" r=\"1.5\" fill=\"black\"/><circle cx=\"10\" cy=\"30\" r=\"1.5\" fill=\"black\"/><circle cx=\"30\" cy=\"30\" r=\"1.5\" fill=\"black\"/><circle cx=\"50\" cy=\"30\" r=\"1.5\" fill=\"black\"/><circle cx=\"10\" cy=\"50\" r=\"1.5\" fill=\"black\"/><circle cx=\"30\" cy=\"50\" r=\"1.5\" fill=\"black\"/><circle cx=\"50\" cy=\"50\" r=\"1.5\" fill=\"black\"/></svg>"
+  },
+  "pembahasan": "Hanya garis yang ada pada kedua gambar yang dipertahankan.",
+  "gambar_urut": [
+   "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"72\" height=\"72\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"><line x1=\"10\" y1=\"10\" x2=\"30\" y2=\"10\" stroke-width=\"3\"/><line x1=\"10\" y1=\"10\" x2=\"10\" y2=\"30\" stroke-width=\"3\"/><line x1=\"30\" y1=\"10\" x2=\"30\" y2=\"30\" stroke-width=\"3\"/><line x1=\"10\" y1=\"30\" x2=\"30\" y2=\"30\" stroke-width=\"3\"/><circle cx=\"10\" cy=\"10\" r=\"1.5\" fill=\"black\"/><circle cx=\"30\" cy=\"10\" r=\"1.5\" fill=\"black\"/><circle cx=\"50\" cy=\"10\" r=\"1.5\" fill=\"black\"/><circle cx=\"10\" cy=\"30\" r=\"1.5\" fill=\"black\"/><circle cx=\"30\" cy=\"30\" r=\"1.5\" fill=\"black\"/><circle cx=\"50\" cy=\"30\" r=\"1.5\" fill=\"black\"/><circle cx=\"10\" cy=\"50\" r=\"1.5\" fill=\"black\"/><circle cx=\"30\" cy=\"50\" r=\"1.5\" fill=\"black\"/><circle cx=\"50\" cy=\"50\" r=\"1.5\" fill=\"black\"/></svg>",
+   "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"72\" height=\"72\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"><line x1=\"10\" y1=\"10\" x2=\"30\" y2=\"10\" stroke-width=\"3\"/><line x1=\"30\" y1=\"10\" x2=\"30\" y2=\"30\" stroke-width=\"3\"/><line x1=\"30\" y1=\"30\" x2=\"50\" y2=\"30\" stroke-width=\"3\"/><circle cx=\"10\" cy=\"10\" r=\"1.5\" fill=\"black\"/><circle cx=\"30\" cy=\"10\" r=\"1.5\" fill=\"black\"/><circle cx=\"50\" cy=\"10\" r=\"1.5\" fill=\"black\"/><circle cx=\"10\" cy=\"30\" r=\"1.5\" fill=\"black\"/><circle cx=\"30\" cy=\"30\" r=\"1.5\" fill=\"black\"/><circle cx=\"50\" cy=\"30\" r=\"1.5\" fill=\"black\"/><circle cx=\"10\" cy=\"50\" r=\"1.5\" fill=\"black\"/><circle cx=\"30\" cy=\"50\" r=\"1.5\" fill=\"black\"/><circle cx=\"50\" cy=\"50\" r=\"1.5\" fill=\"black\"/></svg>",
+   "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"72\" height=\"72\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"><line x1=\"10\" y1=\"10\" x2=\"30\" y2=\"10\" stroke-width=\"3\"/><line x1=\"30\" y1=\"10\" x2=\"30\" y2=\"30\" stroke-width=\"3\"/><circle cx=\"10\" cy=\"10\" r=\"1.5\" fill=\"black\"/><circle cx=\"30\" cy=\"10\" r=\"1.5\" fill=\"black\"/><circle cx=\"50\" cy=\"10\" r=\"1.5\" fill=\"black\"/><circle cx=\"10\" cy=\"30\" r=\"1.5\" fill=\"black\"/><circle cx=\"30\" cy=\"30\" r=\"1.5\" fill=\"black\"/><circle cx=\"50\" cy=\"30\" r=\"1.5\" fill=\"black\"/><circle cx=\"10\" cy=\"50\" r=\"1.5\" fill=\"black\"/><circle cx=\"30\" cy=\"50\" r=\"1.5\" fill=\"black\"/><circle cx=\"50\" cy=\"50\" r=\"1.5\" fill=\"black\"/></svg>",
+   "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"72\" height=\"72\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"><line x1=\"50\" y1=\"10\" x2=\"30\" y2=\"30\" stroke-width=\"3\"/><line x1=\"30\" y1=\"30\" x2=\"10\" y2=\"50\" stroke-width=\"3\"/><line x1=\"10\" y1=\"50\" x2=\"30\" y2=\"50\" stroke-width=\"3\"/><circle cx=\"10\" cy=\"10\" r=\"1.5\" fill=\"black\"/><circle cx=\"30\" cy=\"10\" r=\"1.5\" fill=\"black\"/><circle cx=\"50\" cy=\"10\" r=\"1.5\" fill=\"black\"/><circle cx=\"10\" cy=\"30\" r=\"1.5\" fill=\"black\"/><circle cx=\"30\" cy=\"30\" r=\"1.5\" fill=\"black\"/><circle cx=\"50\" cy=\"30\" r=\"1.5\" fill=\"black\"/><circle cx=\"10\" cy=\"50\" r=\"1.5\" fill=\"black\"/><circle cx=\"30\" cy=\"50\" r=\"1.5\" fill=\"black\"/><circle cx=\"50\" cy=\"50\" r=\"1.5\" fill=\"black\"/></svg>",
+   "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"72\" height=\"72\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"><line x1=\"10\" y1=\"10\" x2=\"30\" y2=\"30\" stroke-width=\"3\"/><line x1=\"50\" y1=\"10\" x2=\"30\" y2=\"30\" stroke-width=\"3\"/><line x1=\"10\" y1=\"50\" x2=\"30\" y2=\"50\" stroke-width=\"3\"/><circle cx=\"10\" cy=\"10\" r=\"1.5\" fill=\"black\"/><circle cx=\"30\" cy=\"10\" r=\"1.5\" fill=\"black\"/><circle cx=\"50\" cy=\"10\" r=\"1.5\" fill=\"black\"/><circle cx=\"10\" cy=\"30\" r=\"1.5\" fill=\"black\"/><circle cx=\"30\" cy=\"30\" r=\"1.5\" fill=\"black\"/><circle cx=\"50\" cy=\"30\" r=\"1.5\" fill=\"black\"/><circle cx=\"10\" cy=\"50\" r=\"1.5\" fill=\"black\"/><circle cx=\"30\" cy=\"50\" r=\"1.5\" fill=\"black\"/><circle cx=\"50\" cy=\"50\" r=\"1.5\" fill=\"black\"/></svg>",
+   "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"72\" height=\"72\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"><line x1=\"50\" y1=\"10\" x2=\"30\" y2=\"30\" stroke-width=\"3\"/><line x1=\"10\" y1=\"50\" x2=\"30\" y2=\"50\" stroke-width=\"3\"/><circle cx=\"10\" cy=\"10\" r=\"1.5\" fill=\"black\"/><circle cx=\"30\" cy=\"10\" r=\"1.5\" fill=\"black\"/><circle cx=\"50\" cy=\"10\" r=\"1.5\" fill=\"black\"/><circle cx=\"10\" cy=\"30\" r=\"1.5\" fill=\"black\"/><circle cx=\"30\" cy=\"30\" r=\"1.5\" fill=\"black\"/><circle cx=\"50\" cy=\"30\" r=\"1.5\" fill=\"black\"/><circle cx=\"10\" cy=\"50\" r=\"1.5\" fill=\"black\"/><circle cx=\"30\" cy=\"50\" r=\"1.5\" fill=\"black\"/><circle cx=\"50\" cy=\"50\" r=\"1.5\" fill=\"black\"/></svg>",
+   "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"72\" height=\"72\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"><line x1=\"30\" y1=\"10\" x2=\"30\" y2=\"30\" stroke-width=\"3\"/><line x1=\"10\" y1=\"30\" x2=\"30\" y2=\"30\" stroke-width=\"3\"/><line x1=\"30\" y1=\"30\" x2=\"50\" y2=\"30\" stroke-width=\"3\"/><line x1=\"30\" y1=\"30\" x2=\"30\" y2=\"50\" stroke-width=\"3\"/><circle cx=\"10\" cy=\"10\" r=\"1.5\" fill=\"black\"/><circle cx=\"30\" cy=\"10\" r=\"1.5\" fill=\"black\"/><circle cx=\"50\" cy=\"10\" r=\"1.5\" fill=\"black\"/><circle cx=\"10\" cy=\"30\" r=\"1.5\" fill=\"black\"/><circle cx=\"30\" cy=\"30\" r=\"1.5\" fill=\"black\"/><circle cx=\"50\" cy=\"30\" r=\"1.5\" fill=\"black\"/><circle cx=\"10\" cy=\"50\" r=\"1.5\" fill=\"black\"/><circle cx=\"30\" cy=\"50\" r=\"1.5\" fill=\"black\"/><circle cx=\"50\" cy=\"50\" r=\"1.5\" fill=\"black\"/></svg>",
+   "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"72\" height=\"72\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"><line x1=\"10\" y1=\"10\" x2=\"10\" y2=\"30\" stroke-width=\"3\"/><line x1=\"10\" y1=\"30\" x2=\"30\" y2=\"30\" stroke-width=\"3\"/><line x1=\"30\" y1=\"30\" x2=\"50\" y2=\"30\" stroke-width=\"3\"/><line x1=\"30\" y1=\"50\" x2=\"50\" y2=\"50\" stroke-width=\"3\"/><circle cx=\"10\" cy=\"10\" r=\"1.5\" fill=\"black\"/><circle cx=\"30\" cy=\"10\" r=\"1.5\" fill=\"black\"/><circle cx=\"50\" cy=\"10\" r=\"1.5\" fill=\"black\"/><circle cx=\"10\" cy=\"30\" r=\"1.5\" fill=\"black\"/><circle cx=\"30\" cy=\"30\" r=\"1.5\" fill=\"black\"/><circle cx=\"50\" cy=\"30\" r=\"1.5\" fill=\"black\"/><circle cx=\"10\" cy=\"50\" r=\"1.5\" fill=\"black\"/><circle cx=\"30\" cy=\"50\" r=\"1.5\" fill=\"black\"/><circle cx=\"50\" cy=\"50\" r=\"1.5\" fill=\"black\"/></svg>"
+  ],
+  "kunci": "C",
+  "tata": "matriks"
+ },
+ {
+  "id": "TIU-0175",
+  "paket": 5,
+  "subtes": "TIU",
+  "materi": "Figural Matriks",
+  "level": "HOTS",
+  "soal": "Perhatikan pola tiap baris atau kolom. Gambar yang tepat untuk kotak ke-9 adalah …",
+  "opsi": {
+   "A": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"72\" height=\"72\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"><polygon points=\"30.0,3.0 55.7,21.7 45.9,51.8 14.1,51.8 4.3,21.7\" fill=\"none\"/><circle cx=\"30\" cy=\"30\" r=\"10\" fill=\"none\"/></svg>",
+   "B": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"72\" height=\"72\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"><circle cx=\"30\" cy=\"30\" r=\"27\" fill=\"none\"/><polygon points=\"30.0,20.0 38.7,35.0 21.3,35.0\" fill=\"none\"/></svg>",
+   "C": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"72\" height=\"72\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"><polygon points=\"30.0,3.0 53.4,43.5 6.6,43.5\" fill=\"none\"/><polygon points=\"30.0,20.0 40.0,30.0 30.0,40.0 20.0,30.0\" fill=\"none\"/></svg>",
+   "D": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"72\" height=\"72\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"><polygon points=\"30.0,3.0 55.7,21.7 45.9,51.8 14.1,51.8 4.3,21.7\" fill=\"none\"/><polygon points=\"30.0,20.0 40.0,30.0 30.0,40.0 20.0,30.0\" fill=\"none\"/></svg>",
+   "E": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"72\" height=\"72\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"><circle cx=\"30\" cy=\"30\" r=\"27\" fill=\"none\"/><polygon points=\"30.0,20.0 39.5,26.9 35.9,38.1 24.1,38.1 20.5,26.9\" fill=\"none\"/></svg>"
+  },
+  "pembahasan": "Bentuk luar gambar ketiga = bentuk dalam gambar kedua; bentuk dalamnya = bentuk luar gambar pertama.",
+  "gambar_urut": [
+   "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"72\" height=\"72\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"><polygon points=\"30.0,3.0 53.4,43.5 6.6,43.5\" fill=\"none\"/><polygon points=\"30.0,20.0 40.0,30.0 30.0,40.0 20.0,30.0\" fill=\"none\"/></svg>",
+   "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"72\" height=\"72\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"><circle cx=\"30\" cy=\"30\" r=\"27\" fill=\"none\"/><polygon points=\"30.0,20.0 39.5,26.9 35.9,38.1 24.1,38.1 20.5,26.9\" fill=\"none\"/></svg>",
+   "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"72\" height=\"72\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"><polygon points=\"30.0,3.0 55.7,21.7 45.9,51.8 14.1,51.8 4.3,21.7\" fill=\"none\"/><polygon points=\"30.0,20.0 38.7,35.0 21.3,35.0\" fill=\"none\"/></svg>",
+   "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"72\" height=\"72\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"><polygon points=\"30.0,3.0 57.0,30.0 30.0,57.0 3.0,30.0\" fill=\"none\"/><circle cx=\"30\" cy=\"30\" r=\"10\" fill=\"none\"/></svg>",
+   "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"72\" height=\"72\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"><polygon points=\"30.0,3.0 53.4,43.5 6.6,43.5\" fill=\"none\"/><polygon points=\"30.0,20.0 38.7,25.0 38.7,35.0 30.0,40.0 21.3,35.0 21.3,25.0\" fill=\"none\"/></svg>",
+   "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"72\" height=\"72\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"><polygon points=\"30.0,3.0 53.4,16.5 53.4,43.5 30.0,57.0 6.6,43.5 6.6,16.5\" fill=\"none\"/><polygon points=\"30.0,20.0 40.0,30.0 30.0,40.0 20.0,30.0\" fill=\"none\"/></svg>",
+   "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"72\" height=\"72\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"><polygon points=\"30.0,3.0 55.7,21.7 45.9,51.8 14.1,51.8 4.3,21.7\" fill=\"none\"/><polygon points=\"30.0,20.0 38.7,35.0 21.3,35.0\" fill=\"none\"/></svg>",
+   "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"72\" height=\"72\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"><polygon points=\"30.0,3.0 57.0,30.0 30.0,57.0 3.0,30.0\" fill=\"none\"/><circle cx=\"30\" cy=\"30\" r=\"10\" fill=\"none\"/></svg>"
+  ],
+  "kunci": "E",
+  "tata": "matriks"
+ },
+ {
+  "id": "TKP-0181",
+  "paket": 5,
+  "subtes": "TKP",
+  "materi": "Pelayanan Publik",
+  "level": "HOTS",
+  "soal": "Pemohon terlambat sebentar, nomornya sudah terlewat, dan ia meminta langsung dilayani.",
+  "opsi": {
+   "A": "Suruh ia pulang dan datang lagi besok pagi tanpa penjelasan",
+   "B": "Abaikan sampai ia mengambil nomor sendiri",
+   "C": "Jelaskan ketentuan nomor terlewat dan berikan giliran sesuai aturan itu",
+   "D": "Tanyakan kepada pemohon berikutnya apakah mereka bersedia disela terlebih dahulu",
+   "E": "Langsung layani karena ia hanya terlambat sebentar saja"
+  },
+  "pembahasan": "Aturan yang diterapkan dengan penjelasan adil bagi semua; meminta izin pemohon lain membebankan keputusan kepada mereka.",
+  "skor": {
+   "A": 2,
+   "B": 1,
+   "C": 5,
+   "D": 3,
+   "E": 4
+  }
+ },
+ {
+  "id": "TKP-0182",
+  "paket": 5,
+  "subtes": "TKP",
+  "materi": "Pelayanan Publik",
+  "level": "HOTS",
+  "soal": "Banyak pemohon membawa anak yang berlarian dekat kabel dan pintu kaca.",
+  "opsi": {
+   "A": "Ingatkan orang tua sekarang dan usulkan sudut aman yang sederhana",
+   "B": "Biarkan karena keselamatan anak tanggung jawab orang tuanya",
+   "C": "Pasang tulisan bahwa anak dilarang dibawa ke kantor layanan mulai pekan depan",
+   "D": "Tegur anak-anak itu dengan suara keras",
+   "E": "Minta petugas keamanan mengawasi mereka sepanjang hari"
+  },
+  "pembahasan": "Bahaya ditangani saat ini sekaligus akarnya; menugaskan keamanan hanya menambal.",
+  "skor": {
+   "A": 5,
+   "B": 1,
+   "C": 3,
+   "D": 4,
+   "E": 2
+  }
+ },
+ {
+  "id": "TKP-0183",
+  "paket": 5,
+  "subtes": "TKP",
+  "materi": "Pelayanan Publik",
+  "level": "HOTS",
+  "soal": "Penelepon yang mengaku pemohon meminta Anda membacakan rincian berkasnya.",
+  "opsi": {
+   "A": "Tutup telepon tanpa menjelaskan cara memperoleh informasi",
+   "B": "Bacakan semuanya karena ia terdengar sangat meyakinkan",
+   "C": "Minta ia menyebut namanya, lalu bacakan rincian berkas",
+   "D": "Verifikasi identitasnya dengan prosedur resmi sebelum menyebut rincian apa pun",
+   "E": "Sebutkan status umumnya saja agar ia tidak perlu datang ke kantor"
+  },
+  "pembahasan": "Verifikasi melindungi pemilik data sekaligus tetap melayani; status umum pun bisa bocor kepada orang lain.",
+  "skor": {
+   "A": 1,
+   "B": 2,
+   "C": 3,
+   "D": 5,
+   "E": 4
+  }
+ },
+ {
+  "id": "TKP-0184",
+  "paket": 5,
+  "subtes": "TKP",
+  "materi": "Pelayanan Publik",
+  "level": "HOTS",
+  "soal": "Pemohon meminta Anda saja yang memilih di antara dua jenis layanan dengan biaya berbeda.",
+  "opsi": {
+   "A": "Serahkan brosur dan minta ia membaca sendiri sampai paham",
+   "B": "Pilihkan yang termurah agar ia tidak keberatan",
+   "C": "Pilihkan yang paling lengkap karena pasti lebih bermanfaat baginya di kemudian hari",
+   "D": "Tolak membantu karena pilihan bukan urusan petugas",
+   "E": "Jelaskan perbedaan keduanya sesuai kebutuhannya, lalu biarkan ia memutuskan"
+  },
+  "pembahasan": "Informasi yang disesuaikan memberdayakan; brosur saja belum tentu menjawab kebutuhannya.",
+  "skor": {
+   "A": 2,
+   "B": 4,
+   "C": 3,
+   "D": 1,
+   "E": 5
+  }
+ },
+ {
+  "id": "TKP-0185",
+  "paket": 5,
+  "subtes": "TKP",
+  "materi": "Pelayanan Publik",
+  "level": "HOTS",
+  "soal": "Masalah seorang warga sudah diperbaiki, tetapi ia terus kembali mengungkit kejadiannya dengan kesal.",
+  "opsi": {
+   "A": "Biarkan ia bicara sambil Anda melayani pemohon lain",
+   "B": "Katakan bahwa kasusnya sudah ditutup dan tidak bisa dibahas",
+   "C": "Minta petugas lain menggantikan Anda setiap kali ia datang ke loket",
+   "D": "Berikan perlakuan istimewa agar ia berhenti mengeluh",
+   "E": "Dengarkan dan gali yang mengganjal"
+  },
+  "pembahasan": "Menggali sisa keberatan bisa menutup masalah; menyatakan kasus ditutup membuatnya terus kembali.",
+  "skor": {
+   "A": 1,
+   "B": 4,
+   "C": 3,
+   "D": 2,
+   "E": 5
+  }
+ },
+ {
+  "id": "TKP-0186",
+  "paket": 5,
+  "subtes": "TKP",
+  "materi": "Pelayanan Publik",
+  "level": "HOTS",
+  "soal": "Perangkat desa membawa ratusan berkas sekaligus sehingga antrean perorangan terancam terhenti.",
+  "opsi": {
+   "A": "Dahulukan seluruh berkas desa karena jumlah penerimanya paling banyak",
+   "B": "Tolak berkas kolektif dan minta setiap warga datang sendiri ke kantor",
+   "C": "Terima semua lalu kerjakan kapan sempat tanpa tanda terima",
+   "D": "Terima satu per satu sebagai antrean biasa sampai selesai",
+   "E": "Buat jalur kolektif tersendiri"
+  },
+  "pembahasan": "Kedua kelompok terlayani dengan pengaturan kapasitas; menolak kolektif memindahkan beban ke warga.",
+  "skor": {
+   "A": 4,
+   "B": 2,
+   "C": 1,
+   "D": 3,
+   "E": 5
+  }
+ },
+ {
+  "id": "TKP-0187",
+  "paket": 5,
+  "subtes": "TKP",
+  "materi": "Pelayanan Publik",
+  "level": "HOTS",
+  "soal": "Keluarga pemohon yang baru meninggal tidak tahu nasib permohonannya.",
+  "opsi": {
+   "A": "Sampaikan belasungkawa lalu jelaskan langkah dan dokumen bagi ahli waris",
+   "B": "Serahkan daftar peraturan tentang pewarisan untuk dipelajari sendiri di rumah",
+   "C": "Tunggu sampai mereka mengurus surat keterangan waris baru menjelaskan",
+   "D": "Berikan dokumen almarhum langsung kepada siapa pun yang datang",
+   "E": "Minta mereka mengajukan permohonan baru dari awal"
+  },
+  "pembahasan": "Empati disertai jalan yang jelas; menunda penjelasan membuat keluarga bolak-balik.",
+  "skor": {
+   "A": 5,
+   "B": 3,
+   "C": 2,
+   "D": 1,
+   "E": 4
+  }
+ },
+ {
+  "id": "TKP-0188",
+  "paket": 5,
+  "subtes": "TKP",
+  "materi": "Pelayanan Publik",
+  "level": "HOTS",
+  "soal": "Anda melihat rekan meminta warga memberi nilai tertinggi sebelum berkasnya diserahkan.",
+  "opsi": {
+   "A": "Biarkan karena nilai tinggi menguntungkan seluruh unit",
+   "B": "Hentikan, lalu bahas dengan rekan",
+   "C": "Isi sendiri survei tambahan yang jujur untuk mengimbangi angka itu",
+   "D": "Ingatkan rekan agar memintanya sesudah berkas diserahkan saja",
+   "E": "Laporkan diam-diam setelah periode survei berakhir"
+  },
+  "pembahasan": "Kebebasan warga dipulihkan seketika; memindah waktu permintaan masih memengaruhi penilaian.",
+  "skor": {
+   "A": 4,
+   "B": 5,
+   "C": 2,
+   "D": 3,
+   "E": 1
+  }
+ },
+ {
+  "id": "TKP-0189",
+  "paket": 5,
+  "subtes": "TKP",
+  "materi": "Jejaring Kerja",
+  "level": "HOTS",
+  "soal": "Dua mitra berselisih dan salah satunya meminta instansi Anda mendukung pihaknya secara terbuka.",
+  "opsi": {
+   "A": "Nyatakan dukungan secara lisan saja kepada masing-masing pihak",
+   "B": "Hindari keduanya sampai perselisihan itu selesai dengan sendirinya",
+   "C": "Dukung mitra yang sumbangannya terbesar",
+   "D": "Tetap netral dan tawarkan forum untuk membahas hal yang menyangkut program bersama",
+   "E": "Putuskan kerja sama dengan keduanya"
+  },
+  "pembahasan": "Netral tetapi aktif menjaga program; menghindar membuat program ikut macet.",
+  "skor": {
+   "A": 2,
+   "B": 3,
+   "C": 4,
+   "D": 5,
+   "E": 1
+  }
+ },
+ {
+  "id": "TKP-0190",
+  "paket": 5,
+  "subtes": "TKP",
+  "materi": "Jejaring Kerja",
+  "level": "HOTS",
+  "soal": "Relawan mitra mulai jarang hadir karena merasa hanya disuruh-suruh.",
+  "opsi": {
+   "A": "Cari relawan baru yang lebih patuh pada arahan instansi",
+   "B": "Kurangi tugas mereka sampai hampir tidak ada",
+   "C": "Libatkan mereka sejak perencanaan",
+   "D": "Berikan sertifikat di akhir tahun",
+   "E": "Ingatkan bahwa relawan seharusnya tidak menuntut apa pun"
+  },
+  "pembahasan": "Rasa memiliki dan pengakuan menjawab penyebab; sertifikat datang terlambat dan tidak menyentuh keterlibatan.",
+  "skor": {
+   "A": 3,
+   "B": 2,
+   "C": 5,
+   "D": 4,
+   "E": 1
+  }
+ },
+ {
+  "id": "TKP-0191",
+  "paket": 5,
+  "subtes": "TKP",
+  "materi": "Jejaring Kerja",
+  "level": "HOTS",
+  "soal": "Narasumber dari mitra batal sejam sebelum kegiatan.",
+  "opsi": {
+   "A": "Tegur mitra di depan peserta agar kejadian serupa tidak terulang lagi",
+   "B": "Batalkan seluruh kegiatan agar tidak mengecewakan peserta",
+   "C": "Minta mitra mengusulkan pengganti sambil menata ulang urutan acara",
+   "D": "Tunggu saja tanpa memberi tahu peserta",
+   "E": "Isi sendiri materinya walau Anda tidak menguasainya"
+  },
+  "pembahasan": "Kemitraan dipakai mencari solusi dan peserta tetap terlayani; mengisi tanpa penguasaan menyesatkan.",
+  "skor": {
+   "A": 2,
+   "B": 4,
+   "C": 5,
+   "D": 1,
+   "E": 3
+  }
+ },
+ {
+  "id": "TKP-0192",
+  "paket": 5,
+  "subtes": "TKP",
+  "materi": "Jejaring Kerja",
+  "level": "HOTS",
+  "soal": "Mitra hendak menyumbang perangkat yang tidak cocok dengan sistem kantor.",
+  "opsi": {
+   "A": "Terima saja lalu simpan di gudang agar mitra senang",
+   "B": "Terima dan alihkan diam-diam kepada pihak lain yang mungkin memerlukan",
+   "C": "Minta uang tunai sebagai gantinya",
+   "D": "Sampaikan kebutuhan sebenarnya dengan hormat dan tanyakan bentuk dukungan yang pas",
+   "E": "Tolak tanpa penjelasan karena barangnya tidak berguna"
+  },
+  "pembahasan": "Terbuka soal kebutuhan menjaga hubungan sekaligus manfaat.",
+  "skor": {
+   "A": 4,
+   "B": 2,
+   "C": 1,
+   "D": 5,
+   "E": 3
+  }
+ },
+ {
+  "id": "TKP-0193",
+  "paket": 5,
+  "subtes": "TKP",
+  "materi": "Jejaring Kerja",
+  "level": "HOTS",
+  "soal": "Kampus mitra mengejar publikasi, sedangkan instansi membutuhkan rekomendasi cepat.",
+  "opsi": {
+   "A": "Sepakati keluaran dan jadwal yang memenuhi kedua kebutuhan sejak awal",
+   "B": "Jalankan dulu dan bahas perbedaan itu bila timbul masalah",
+   "C": "Minta kampus membatalkan rencana publikasinya",
+   "D": "Cari konsultan lain tanpa memberi tahu pihak kampus",
+   "E": "Ikuti jadwal kampus sepenuhnya karena mereka yang paling ahli meneliti"
+  },
+  "pembahasan": "Kedua kepentingan dirancang bersama; menunda pembahasan menyimpan konflik.",
+  "skor": {
+   "A": 5,
+   "B": 2,
+   "C": 4,
+   "D": 1,
+   "E": 3
+  }
+ },
+ {
+  "id": "TKP-0194",
+  "paket": 5,
+  "subtes": "TKP",
+  "materi": "Jejaring Kerja",
+  "level": "HOTS",
+  "soal": "Rekan enggan berbagi kontak mitra yang dibutuhkan tim karena takut perannya berkurang.",
+  "opsi": {
+   "A": "Cari sendiri kontak itu lewat jalur lain",
+   "B": "Sindir sikapnya dalam rapat tim",
+   "C": "Tunggu sampai ia bersedia tanpa membicarakannya sama sekali",
+   "D": "Akui perannya dan ajak menghubungkan mitra bersama-sama",
+   "E": "Minta atasan memerintahkan ia menyerahkan seluruh kontaknya"
+  },
+  "pembahasan": "Kekhawatirannya dijawab dan jejaring mengalir; perintah menghasilkan kepatuhan yang rapuh.",
+  "skor": {
+   "A": 3,
+   "B": 2,
+   "C": 1,
+   "D": 5,
+   "E": 4
+  }
+ },
+ {
+  "id": "TKP-0195",
+  "paket": 5,
+  "subtes": "TKP",
+  "materi": "Jejaring Kerja",
+  "level": "HOTS",
+  "soal": "Mitra mengumumkan hasil sementara program bersama sebagai hasil akhir.",
+  "opsi": {
+   "A": "Terbitkan bantahan sepihak yang menyalahkan mitra",
+   "B": "Hentikan kerja sama pada hari itu juga",
+   "C": "Biarkan karena pemberitaannya bernada positif",
+   "D": "Susulkan hasil akhir nanti tanpa menjelaskan perbedaannya dengan yang sudah beredar",
+   "E": "Hubungi mitra untuk menyepakati ralat dan alur publikasi bersama"
+  },
+  "pembahasan": "Informasi diluruskan tanpa merusak kemitraan.",
+  "skor": {
+   "A": 4,
+   "B": 1,
+   "C": 3,
+   "D": 2,
+   "E": 5
+  }
+ },
+ {
+  "id": "TKP-0196",
+  "paket": 5,
+  "subtes": "TKP",
+  "materi": "Sosial Budaya",
+  "level": "HOTS",
+  "soal": "Seorang warga enggan difoto dan diperiksa petugas lawan jenis karena keyakinannya.",
+  "opsi": {
+   "A": "Tegaskan bahwa petugas tidak dapat dipilih oleh siapa pun",
+   "B": "Carikan petugas sesama jenis",
+   "C": "Tertawakan keberatannya agar suasana cair",
+   "D": "Minta ia pulang sampai bersedia mengikuti cara kantor",
+   "E": "Lanjutkan proses sambil menenangkannya bahwa hal itu hanya sebentar"
+  },
+  "pembahasan": "Keberatan dihormati tanpa menghilangkan haknya atas layanan.",
+  "skor": {
+   "A": 4,
+   "B": 5,
+   "C": 1,
+   "D": 3,
+   "E": 2
+  }
+ },
+ {
+  "id": "TKP-0197",
+  "paket": 5,
+  "subtes": "TKP",
+  "materi": "Sosial Budaya",
+  "level": "HOTS",
+  "soal": "Panitia mewajibkan semua tampil di panggung, dan seorang rekan tampak tertekan.",
+  "opsi": {
+   "A": "Biarkan karena itu sudah keputusan panitia",
+   "B": "Usulkan peran beragam sehingga ia dapat ikut dengan caranya",
+   "C": "Dorong ia tampil agar terbiasa di depan umum",
+   "D": "Sarankan ia mengambil cuti pada hari acara supaya tidak perlu tampil",
+   "E": "Gantikan namanya diam-diam dengan orang lain"
+  },
+  "pembahasan": "Kebersamaan tidak harus seragam.",
+  "skor": {
+   "A": 1,
+   "B": 5,
+   "C": 4,
+   "D": 2,
+   "E": 3
+  }
+ },
+ {
+  "id": "TKP-0198",
+  "paket": 5,
+  "subtes": "TKP",
+  "materi": "Sosial Budaya",
+  "level": "HOTS",
+  "soal": "Warga lansia terus mengiyakan penjelasan Anda, tetapi tampak tidak mengerti.",
+  "opsi": {
+   "A": "Minta ia mengulang langkahnya",
+   "B": "Anggap ia paham karena sudah berkali-kali mengiyakan",
+   "C": "Berikan lembar penjelasan tertulis yang panjang untuk dibaca di rumah",
+   "D": "Minta ia kembali bersama anaknya",
+   "E": "Tanyakan dengan lantang apakah ia benar-benar mengerti"
+  },
+  "pembahasan": "Kebiasaan sungkan dipahami; bertanya “mengerti?” hanya menghasilkan anggukan lagi.",
+  "skor": {
+   "A": 5,
+   "B": 4,
+   "C": 3,
+   "D": 1,
+   "E": 2
+  }
+ },
+ {
+  "id": "TKP-0199",
+  "paket": 5,
+  "subtes": "TKP",
+  "materi": "Sosial Budaya",
+  "level": "HOTS",
+  "soal": "Iuran kado wajib yang sama besar memberatkan pegawai berpenghasilan kecil.",
+  "opsi": {
+   "A": "Usulkan iuran sukarela tanpa daftar nominal yang diumumkan",
+   "B": "Bayarkan diam-diam bagian mereka setiap kali ada acara",
+   "C": "Umumkan siapa yang belum membayar",
+   "D": "Pertahankan demi kekompakan karena nominalnya dianggap kecil oleh sebagian besar",
+   "E": "Sarankan mereka tidak usah datang bila tidak ikut membayar"
+  },
+  "pembahasan": "Aturan diubah tanpa mempermalukan; membayari hanya sesaat.",
+  "skor": {
+   "A": 5,
+   "B": 4,
+   "C": 1,
+   "D": 2,
+   "E": 3
+  }
+ },
+ {
+  "id": "TKP-0200",
+  "paket": 5,
+  "subtes": "TKP",
+  "materi": "Sosial Budaya",
+  "level": "HOTS",
+  "soal": "Delegasi asing bertanya sangat terus terang soal hal yang dianggap tabu di kantor.",
+  "opsi": {
+   "A": "Jawab semua termasuk hal yang bersifat rahasia agar ia tidak kecewa",
+   "B": "Balas dengan pertanyaan pribadi serupa",
+   "C": "Anggap ia tidak sopan dan akhiri pertemuan",
+   "D": "Alihkan terus tanpa pernah menjelaskan mengapa pertanyaan itu sensitif di sini",
+   "E": "Jawab yang patut dengan santun dan jelaskan kebiasaan setempat"
+  },
+  "pembahasan": "Perbedaan etiket dijembatani tanpa membuka hal yang tak boleh.",
+  "skor": {
+   "A": 2,
+   "B": 1,
+   "C": 4,
+   "D": 3,
+   "E": 5
+  }
+ },
+ {
+  "id": "TKP-0201",
+  "paket": 5,
+  "subtes": "TKP",
+  "materi": "Sosial Budaya",
+  "level": "HOTS",
+  "soal": "Sejumlah pegawai menyuruh petugas kebersihan dengan kasar untuk urusan pribadi.",
+  "opsi": {
+   "A": "Beri petugas itu uang tambahan sebagai penghibur",
+   "B": "Ingatkan rekan dengan santun dan perlakukan petugas itu dengan hormat",
+   "C": "Sarankan petugas itu sabar karena statusnya",
+   "D": "Laporkan kepada penyedia tenaga kebersihan agar petugas dipindahkan tempat",
+   "E": "Ikut menyuruh dengan nada lebih lembut"
+  },
+  "pembahasan": "Martabat dibela dan perilaku ditegur.",
+  "skor": {
+   "A": 2,
+   "B": 5,
+   "C": 4,
+   "D": 3,
+   "E": 1
+  }
+ },
+ {
+  "id": "TKP-0202",
+  "paket": 5,
+  "subtes": "TKP",
+  "materi": "Sosial Budaya",
+  "level": "HOTS",
+  "soal": "Jadwal kegiatan desa jatuh pada hari yang dianggap pantang oleh banyak warga.",
+  "opsi": {
+   "A": "Tetap laksanakan karena kepercayaan itu tidak ilmiah",
+   "B": "Bahas dengan tokoh warga dan cari waktu yang tetap memenuhi target",
+   "C": "Laksanakan sesuai jadwal dan wajibkan warga hadir dengan daftar presensi",
+   "D": "Batalkan kegiatan sampai tahun depan",
+   "E": "Jelaskan panjang lebar bahwa keyakinan mereka keliru"
+  },
+  "pembahasan": "Partisipasi dicapai dengan menghormati konteks tanpa mengorbankan sasaran.",
+  "skor": {
+   "A": 4,
+   "B": 5,
+   "C": 2,
+   "D": 3,
+   "E": 1
+  }
+ },
+ {
+  "id": "TKP-0203",
+  "paket": 5,
+  "subtes": "TKP",
+  "materi": "TIK",
+  "level": "HOTS",
+  "soal": "Warga muda berulang kali meminta Anda mengisi permohonan daringnya.",
+  "opsi": {
+   "A": "Pandu ia mengisi sendiri sambil Anda menunjukkan bagian yang sulit",
+   "B": "Minta ia membayar jasa pengisian kepada warung internet di dekat kantor",
+   "C": "Isikan dan simpan kata sandinya untuk kunjungan berikutnya",
+   "D": "Isikan saja karena jauh lebih cepat",
+   "E": "Tolak membantu karena ia masih muda"
+  },
+  "pembahasan": "Warga menjadi mandiri dan datanya tetap dipegang sendiri.",
+  "skor": {
+   "A": 5,
+   "B": 2,
+   "C": 1,
+   "D": 4,
+   "E": 3
+  }
+ },
+ {
+  "id": "TKP-0204",
+  "paket": 5,
+  "subtes": "TKP",
+  "materi": "TIK",
+  "level": "HOTS",
+  "soal": "Orang tak dikenal masuk rapat internal karena tautannya tersebar di ruang publik.",
+  "opsi": {
+   "A": "Lanjutkan rapat sambil meminta semua berhati-hati",
+   "B": "Matikan kamera Anda sendiri",
+   "C": "Keluarkan dia, kunci ruang rapat, dan bagikan ulang akses lewat kanal tertutup",
+   "D": "Akhiri rapat tanpa memberi penjelasan dan tidak menjadwalkan ulang",
+   "E": "Minta orang itu memperkenalkan diri lalu biarkan mengikuti rapat"
+  },
+  "pembahasan": "Akses ditutup seketika dan pekerjaan berlanjut aman.",
+  "skor": {
+   "A": 4,
+   "B": 2,
+   "C": 5,
+   "D": 1,
+   "E": 3
+  }
+ },
+ {
+  "id": "TKP-0205",
+  "paket": 5,
+  "subtes": "TKP",
+  "materi": "TIK",
+  "level": "HOTS",
+  "soal": "Warga tidak terima namanya gugur dari daftar bantuan karena skor sistem.",
+  "opsi": {
+   "A": "Jelaskan bahwa keputusan komputer tidak mungkin salah",
+   "B": "Buka jalur keberatan",
+   "C": "Sarankan ia mencoba lagi tahun depan",
+   "D": "Tunjukkan skor warga lain sebagai pembanding",
+   "E": "Ubah skornya secara manual agar ia tidak terus mendatangi kantor"
+  },
+  "pembahasan": "Keputusan otomatis harus bisa diperiksa; mengubah manual merusak keadilan.",
+  "skor": {
+   "A": 4,
+   "B": 5,
+   "C": 2,
+   "D": 1,
+   "E": 3
+  }
+ },
+ {
+  "id": "TKP-0206",
+  "paket": 5,
+  "subtes": "TKP",
+  "materi": "TIK",
+  "level": "HOTS",
+  "soal": "Akun media sosial unit terdaftar dengan surel dan ponsel pribadi seorang pegawai.",
+  "opsi": {
+   "A": "Buat akun unit yang baru dan biarkan akun lama tetap aktif tanpa dikelola",
+   "B": "Minta ia menuliskan kata sandinya di buku catatan kantor",
+   "C": "Percayakan saja selama ia masih bertugas di unit",
+   "D": "Pindahkan kepemilikan ke akun dinas dengan akses berlapis dan lebih dari satu pengelola",
+   "E": "Bagikan kata sandinya di grup pegawai"
+  },
+  "pembahasan": "Kendali menjadi milik lembaga dan tetap aman.",
+  "skor": {
+   "A": 3,
+   "B": 4,
+   "C": 2,
+   "D": 5,
+   "E": 1
+  }
+ },
+ {
+  "id": "TKP-0207",
+  "paket": 5,
+  "subtes": "TKP",
+  "materi": "TIK",
+  "level": "HOTS",
+  "soal": "Saat berbagi layar di rapat umum, pemateri memunculkan jendela berisi data gaji.",
+  "opsi": {
+   "A": "Segera beri tahu agar berbagi layar dihentikan, lalu catat paparannya",
+   "B": "Ambil tangkapan layar sebagai bukti",
+   "C": "Diam agar pemateri tidak malu",
+   "D": "Kirim pesan pribadi kepadanya setelah sesi tanya jawab selesai seluruhnya",
+   "E": "Tunggu sampai ia menutupnya sendiri"
+  },
+  "pembahasan": "Detik paparan menentukan; pesan sesudah rapat terlambat.",
+  "skor": {
+   "A": 5,
+   "B": 2,
+   "C": 1,
+   "D": 3,
+   "E": 4
+  }
+ },
+ {
+  "id": "TKP-0208",
+  "paket": 5,
+  "subtes": "TKP",
+  "materi": "TIK",
+  "level": "HOTS",
+  "soal": "Bagian penting dokumen kolaborasi hilang menjelang tenggat.",
+  "opsi": {
+   "A": "Pulihkan dari riwayat versi lalu atur hak sunting",
+   "B": "Larang semua orang memakai dokumen kolaborasi untuk seterusnya",
+   "C": "Cari tahu dulu siapa penghapusnya dan minta pertanggungjawaban di grup",
+   "D": "Kirim dokumen apa adanya",
+   "E": "Tulis ulang seluruh bagian itu dari ingatan"
+  },
+  "pembahasan": "Pemulihan cepat dan pencegahan; mencari pelaku dulu membuang waktu.",
+  "skor": {
+   "A": 5,
+   "B": 1,
+   "C": 4,
+   "D": 2,
+   "E": 3
+  }
+ },
+ {
+  "id": "TKP-0209",
+  "paket": 5,
+  "subtes": "TKP",
+  "materi": "TIK",
+  "level": "HOTS",
+  "soal": "Pengumuman penting hanya dibuat sebagai gambar sehingga pembaca layar tidak bisa membacanya.",
+  "opsi": {
+   "A": "Sertakan versi teks yang setara dan jadikan standar unit",
+   "B": "Sediakan versi teks bila ada yang memintanya",
+   "C": "Perbesar ukuran huruf pada gambar",
+   "D": "Pertahankan karena tampilan gambar lebih menarik",
+   "E": "Sarankan warga tunanetra meminta bantuan orang lain untuk membacakannya"
+  },
+  "pembahasan": "Akses setara disiapkan sejak awal, bukan setelah diminta.",
+  "skor": {
+   "A": 5,
+   "B": 4,
+   "C": 3,
+   "D": 1,
+   "E": 2
+  }
+ },
+ {
+  "id": "TKP-0210",
+  "paket": 5,
+  "subtes": "TKP",
+  "materi": "TIK",
+  "level": "HOTS",
+  "soal": "Ribuan warga menerima notifikasi keliru bahwa permohonannya ditolak.",
+  "opsi": {
+   "A": "Tunggu warga bertanya lalu jelaskan satu per satu",
+   "B": "Kirim notifikasi kedua berisi persetujuan",
+   "C": "Hentikan, ralat, dan lapor",
+   "D": "Pasang ralat di situs saja tanpa mengirim pemberitahuan kepada penerima",
+   "E": "Hapus riwayat pengiriman agar tidak dipersoalkan"
+  },
+  "pembahasan": "Ralat menjangkau orang yang terdampak dan sumbernya ditangani.",
+  "skor": {
+   "A": 4,
+   "B": 1,
+   "C": 5,
+   "D": 3,
+   "E": 2
+  }
+ },
+ {
+  "id": "TKP-0211",
+  "paket": 5,
+  "subtes": "TKP",
+  "materi": "Profesionalisme",
+  "level": "HOTS",
+  "soal": "Rekan yang bersaing dengan Anda untuk promosi meminta diajari keahlian yang dibutuhkan tim.",
+  "opsi": {
+   "A": "Tolak karena setiap orang harus belajar dengan caranya sendiri",
+   "B": "Ajari sebagian saja agar keunggulan Anda tetap terjaga",
+   "C": "Ajari hal yang dibutuhkan tim dengan sungguh-sungguh",
+   "D": "Ajari setelah keputusan promosi diumumkan oleh pimpinan",
+   "E": "Berikan dokumen panduan dan persilakan ia mempelajarinya sendiri"
+  },
+  "pembahasan": "Kepentingan tim di atas persaingan pribadi; memberi dokumen saja belum memastikan ia mampu.",
+  "skor": {
+   "A": 1,
+   "B": 2,
+   "C": 5,
+   "D": 3,
+   "E": 4
+  }
+ },
+ {
+  "id": "TKP-0212",
+  "paket": 5,
+  "subtes": "TKP",
+  "materi": "Profesionalisme",
+  "level": "HOTS",
+  "soal": "Rekan menyerahkan analisis Anda kepada atasan atas namanya.",
+  "opsi": {
+   "A": "Bicarakan langsung dengannya dan minta catatan kontribusi diluruskan",
+   "B": "Laporkan ia kepada seluruh pegawai lewat grup",
+   "C": "Berhenti membagikan pekerjaan kepada siapa pun",
+   "D": "Ambil hasil kerjanya sebagai balasan",
+   "E": "Diamkan demi menjaga hubungan walau hal itu sudah terjadi berulang kali"
+  },
+  "pembahasan": "Diselesaikan tegas dan proporsional sebelum melebar.",
+  "skor": {
+   "A": 5,
+   "B": 4,
+   "C": 1,
+   "D": 2,
+   "E": 3
+  }
+ },
+ {
+  "id": "TKP-0213",
+  "paket": 5,
+  "subtes": "TKP",
+  "materi": "Profesionalisme",
+  "level": "HOTS",
+  "soal": "Tugas besar mendadak datang saat Anda sudah menjanjikan bantuan kecil kepada rekan hari ini.",
+  "opsi": {
+   "A": "Lupakan janji itu karena tugasnya lebih kecil",
+   "B": "Kerjakan keduanya bersamaan dengan asal-asalan",
+   "C": "Tetap kerjakan janji kecil dulu dan tunda tugas mendadak tanpa memberi tahu",
+   "D": "Kabari rekan sekarang dan sepakati waktu atau bantuan pengganti",
+   "E": "Tunggu rekan menagih baru menjelaskan"
+  },
+  "pembahasan": "Komitmen dijaga dengan memberi tahu lebih awal.",
+  "skor": {
+   "A": 4,
+   "B": 2,
+   "C": 3,
+   "D": 5,
+   "E": 1
+  }
+ },
+ {
+  "id": "TKP-0214",
+  "paket": 5,
+  "subtes": "TKP",
+  "materi": "Profesionalisme",
+  "level": "HOTS",
+  "soal": "Anda dan rekan terus berdebat soal metode sehingga pekerjaan tidak bergerak.",
+  "opsi": {
+   "A": "Ikuti metodenya agar perdebatan selesai",
+   "B": "Lanjutkan berdebat sampai salah satu pihak benar-benar merasa yakin dan menyerah",
+   "C": "Keluar dari tim",
+   "D": "Jalankan metode Anda sendiri diam-diam",
+   "E": "Sepakati kriteria lalu uji kecil kedua metode, atau minta pemutus bila tetap buntu"
+  },
+  "pembahasan": "Keputusan bertumpu pada kriteria dan bukti.",
+  "skor": {
+   "A": 4,
+   "B": 2,
+   "C": 1,
+   "D": 3,
+   "E": 5
+  }
+ },
+ {
+  "id": "TKP-0215",
+  "paket": 5,
+  "subtes": "TKP",
+  "materi": "Profesionalisme",
+  "level": "HOTS",
+  "soal": "Anda ketua tim, dan anggota yang jauh lebih senior terus mengabaikan pembagian tugas.",
+  "opsi": {
+   "A": "Ambil alih seluruh tugasnya agar tidak perlu berhadapan dengannya",
+   "B": "Adukan kepada atasan pada kesempatan pertama",
+   "C": "Tegur keras di rapat untuk menunjukkan posisi Anda",
+   "D": "Temui secara pribadi, minta masukannya, dan sepakati perannya",
+   "E": "Biarkan karena senioritas harus diutamakan"
+  },
+  "pembahasan": "Penghormatan dan kejelasan peran; eskalasi dipakai bila cara ini gagal.",
+  "skor": {
+   "A": 3,
+   "B": 4,
+   "C": 2,
+   "D": 5,
+   "E": 1
+  }
+ },
+ {
+  "id": "TKP-0216",
+  "paket": 5,
+  "subtes": "TKP",
+  "materi": "Profesionalisme",
+  "level": "HOTS",
+  "soal": "Surat keluar berkali-kali salah alamat meski sudah diperbaiki satu per satu.",
+  "opsi": {
+   "A": "Terima sebagai risiko wajar pekerjaan",
+   "B": "Telusuri akar masalah pada prosesnya dan ubah titik yang rawan",
+   "C": "Tambah stok amplop",
+   "D": "Tegur petugas yang mengetik alamat setiap kali hal itu terjadi lagi",
+   "E": "Perbaiki setiap surat yang dikembalikan dengan lebih cepat"
+  },
+  "pembahasan": "Proses yang dibenahi mencegah, bukan sekadar mengoreksi.",
+  "skor": {
+   "A": 1,
+   "B": 5,
+   "C": 2,
+   "D": 3,
+   "E": 4
+  }
+ },
+ {
+  "id": "TKP-0217",
+  "paket": 5,
+  "subtes": "TKP",
+  "materi": "Profesionalisme",
+  "level": "HOTS",
+  "soal": "Anda mulai ceroboh karena bertahun-tahun mengerjakan tugas yang sama.",
+  "opsi": {
+   "A": "Minta segera dipindahkan",
+   "B": "Sederhanakan, minta arahan",
+   "C": "Serahkan sebagian tugas kepada peserta magang tanpa arahan",
+   "D": "Kerjakan sekadarnya sebab hasilnya toh tidak pernah diperiksa siapa pun",
+   "E": "Tambah waktu istirahat tanpa izin"
+  },
+  "pembahasan": "Kejenuhan diolah menjadi perbaikan, bukan penurunan mutu.",
+  "skor": {
+   "A": 4,
+   "B": 5,
+   "C": 2,
+   "D": 3,
+   "E": 1
+  }
+ },
+ {
+  "id": "TKP-0218",
+  "paket": 5,
+  "subtes": "TKP",
+  "materi": "Profesionalisme",
+  "level": "HOTS",
+  "soal": "Pipa bocor membanjiri ruang arsip, sementara pejabat yang berwenang belum dapat dihubungi.",
+  "opsi": {
+   "A": "Minta rekan lain yang memutuskan apa pun yang harus dilakukan",
+   "B": "Amankan arsip dan matikan sumber air sesuai prosedur darurat, lalu terus laporkan",
+   "C": "Tunggu sampai pejabat itu menjawab panggilan",
+   "D": "Tanda tangani sendiri kontrak perbaikan besar",
+   "E": "Foto kejadiannya lalu pulang karena urusan gedung bukan tugas Anda"
+  },
+  "pembahasan": "Tindakan pengamanan wajar dilakukan, sedangkan keputusan besar tetap pada pejabat.",
+  "skor": {
+   "A": 1,
+   "B": 5,
+   "C": 4,
+   "D": 3,
+   "E": 2
+  }
+ },
+ {
+  "id": "TKP-0219",
+  "paket": 5,
+  "subtes": "TKP",
+  "materi": "Anti Radikalisme",
+  "level": "HOTS",
+  "soal": "Anda menemukan pamflet yang menyerukan kekerasan di rak baca kantor.",
+  "opsi": {
+   "A": "Biarkan karena perpustakaan harus netral",
+   "B": "Tempel pengumuman yang mencari pelakunya dengan menyebut orang yang Anda curigai",
+   "C": "Amankan sebagai bukti dan serahkan kepada pejabat berwenang",
+   "D": "Buang ke tempat sampah agar tidak terbaca",
+   "E": "Baca dan diskusikan bersama rekan"
+  },
+  "pembahasan": "Peredaran dihentikan dan jejaknya bisa ditelusuri.",
+  "skor": {
+   "A": 1,
+   "B": 2,
+   "C": 5,
+   "D": 4,
+   "E": 3
+  }
+ },
+ {
+  "id": "TKP-0220",
+  "paket": 5,
+  "subtes": "TKP",
+  "materi": "Anti Radikalisme",
+  "level": "HOTS",
+  "soal": "Rekan memutar ceramah yang mengafirkan kelompok lain lewat pelantang di ruang kerja.",
+  "opsi": {
+   "A": "Minta ia pindah agama saja bila tidak bisa toleran",
+   "B": "Putar ceramah tandingan dengan suara lebih keras",
+   "C": "Minta dimatikan dengan santun, jelaskan dampaknya, dan laporkan bila berulang",
+   "D": "Rekam diam-diam lalu unggah ke media sosial",
+   "E": "Pakai penyuara telinga dan tidak memedulikannya sama sekali"
+  },
+  "pembahasan": "Ruang kerja dijaga dan ada tindak lanjut bila berlanjut.",
+  "skor": {
+   "A": 2,
+   "B": 4,
+   "C": 5,
+   "D": 1,
+   "E": 3
+  }
+ },
+ {
+  "id": "TKP-0221",
+  "paket": 5,
+  "subtes": "TKP",
+  "materi": "Anti Radikalisme",
+  "level": "HOTS",
+  "soal": "Seorang panitia mengusulkan bantuan hanya diberikan kepada warga seagama.",
+  "opsi": {
+   "A": "Tolak usul itu dan tegaskan kriteria berdasarkan kebutuhan",
+   "B": "Buat dua daftar penerima yang dibedakan berdasarkan agama dengan jumlah berbeda",
+   "C": "Serahkan pada suara terbanyak panitia",
+   "D": "Mundur dari panitia tanpa berkata apa pun",
+   "E": "Setujui untuk sebagian kecil bantuan saja"
+  },
+  "pembahasan": "Keadilan ditegakkan tanpa diskriminasi.",
+  "skor": {
+   "A": 5,
+   "B": 2,
+   "C": 3,
+   "D": 1,
+   "E": 4
+  }
+ },
+ {
+  "id": "TKP-0222",
+  "paket": 5,
+  "subtes": "TKP",
+  "materi": "Anti Radikalisme",
+  "level": "HOTS",
+  "soal": "Peserta magang memakai kaus bergambar simbol kelompok kekerasan tanpa tampak paham artinya.",
+  "opsi": {
+   "A": "Foto dan kirim ke grup kantor sebagai peringatan bagi peserta lain",
+   "B": "Usir ia dari tempat magang hari itu juga",
+   "C": "Biarkan karena itu hanya mode",
+   "D": "Jelaskan maknanya secara pribadi",
+   "E": "Langsung laporkan sebagai anggota jaringan teror"
+  },
+  "pembahasan": "Edukasi proporsional lebih tepat sebelum ada indikasi keterlibatan.",
+  "skor": {
+   "A": 3,
+   "B": 4,
+   "C": 2,
+   "D": 5,
+   "E": 1
+  }
+ },
+ {
+  "id": "TKP-0223",
+  "paket": 5,
+  "subtes": "TKP",
+  "materi": "Anti Radikalisme",
+  "level": "HOTS",
+  "soal": "Sesudah aksi teror, rekan menyatakan semua pemeluk suatu agama patut dicurigai.",
+  "opsi": {
+   "A": "Bantah generalisasi itu dengan tenang dan bedakan pelaku dari pemeluk agama",
+   "B": "Setuju sementara sampai keadaan tenang",
+   "C": "Laporkan rekan itu sebagai teroris",
+   "D": "Balas dengan menuduh agama yang dipeluk rekan itu juga melahirkan banyak pelaku kekerasan",
+   "E": "Diam karena suasana sedang emosional"
+  },
+  "pembahasan": "Stigma dipatahkan tanpa membuat stigma baru.",
+  "skor": {
+   "A": 5,
+   "B": 3,
+   "C": 1,
+   "D": 2,
+   "E": 4
+  }
+ },
+ {
+  "id": "TKP-0224",
+  "paket": 5,
+  "subtes": "TKP",
+  "materi": "Anti Radikalisme",
+  "level": "HOTS",
+  "soal": "Sebuah organisasi meminta daftar pegawai beserta agamanya untuk “pembinaan”.",
+  "opsi": {
+   "A": "Berikan bila surat permintaannya berkop resmi",
+   "B": "Berikan hanya nama dan agama tanpa alamat",
+   "C": "Jangan berikan dan teruskan permintaan itu kepada pimpinan serta pengelola data",
+   "D": "Abaikan tanpa memberi tahu siapa pun",
+   "E": "Tanyakan dulu kepada pegawai yang seagama dengan pengurus organisasi tersebut"
+  },
+  "pembahasan": "Data sensitif dilindungi dan potensi penyalahgunaan diketahui pimpinan.",
+  "skor": {
+   "A": 2,
+   "B": 4,
+   "C": 5,
+   "D": 1,
+   "E": 3
+  }
+ },
+ {
+  "id": "TKP-0225",
+  "paket": 5,
+  "subtes": "TKP",
+  "materi": "Anti Radikalisme",
+  "level": "HOTS",
+  "soal": "Tempat ibadah keluarga rekan dirusak, lalu ia ingin mengajak orang menyerang kelompok yang dituduh.",
+  "opsi": {
+   "A": "Diam karena kemarahannya memang punya alasan kuat",
+   "B": "Laporkan rencananya kepada atasan tanpa menemuinya sama sekali",
+   "C": "Dampingi ia, cegah aksi balasan, dan bantu menempuh jalur hukum",
+   "D": "Bantu menyebarkan ajakannya agar pelaku menjadi jera",
+   "E": "Sarankan ia menenangkan diri dulu beberapa hari di rumah"
+  },
+  "pembahasan": "Empati diberikan, kekerasan dicegah, dan keadilan diarahkan ke hukum.",
+  "skor": {
+   "A": 2,
+   "B": 3,
+   "C": 5,
+   "D": 1,
+   "E": 4
+  }
+ }
+]

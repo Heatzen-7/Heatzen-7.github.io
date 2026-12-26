@@ -515,16 +515,16 @@
   "subtes": "TIU",
   "materi": "Silogisme",
   "level": "HOTS",
-  "soal": "Semua berkas prioritas bertanda merah. Tidak ada berkas bertanda merah di gudang. Berkas Z ada di gudang. Maka …",
+  "soal": "Semua berkas hijau diproses sebelum berkas kuning mana pun. Berkas K berwarna kuning. Berkas L diproses sesudah K. Simpulan yang pasti …",
   "opsi": {
-   "A": "Z berkas prioritas",
-   "B": "tidak dapat disimpulkan",
-   "C": "Z bukan berkas prioritas",
-   "D": "semua berkas di gudang penting",
-   "E": "Z bertanda merah"
+   "A": "Berkas L tidak berwarna hijau",
+   "B": "Berkas K diproses paling akhir",
+   "C": "Berkas L berwarna kuning",
+   "D": "Berkas L berwarna hijau",
+   "E": "Semua berkas sesudah K berwarna kuning"
   },
-  "pembahasan": "Gudang → tidak merah → bukan prioritas.",
-  "kunci": "C"
+  "pembahasan": "Jika L hijau, ia pasti sebelum K.",
+  "kunci": "A"
  },
  {
   "id": "TIU-0072",
@@ -532,16 +532,16 @@
   "subtes": "TIU",
   "materi": "Silogisme",
   "level": "HOTS",
-  "soal": "Ingkaran “Semua peserta hadir dan membawa kartu” …",
+  "soal": "Tidak semua pegawai mengikuti apel. Semua petugas loket mengikuti apel. Simpulan yang pasti …",
   "opsi": {
-   "A": "Semua peserta tidak hadir dan tidak membawa kartu",
-   "B": "Tidak ada peserta yang membawa kartu",
-   "C": "Ada peserta yang tidak hadir dan semua membawa kartu",
-   "D": "Ada peserta yang tidak hadir atau tidak membawa kartu",
-   "E": "Semua peserta tidak hadir atau tidak membawa kartu"
+   "A": "Tidak ada pegawai yang menjadi petugas loket",
+   "B": "Ada pegawai yang bukan petugas loket",
+   "C": "Semua peserta apel petugas loket",
+   "D": "Ada petugas loket yang tidak apel",
+   "E": "Semua petugas loket bukan pegawai"
   },
-  "pembahasan": "Kuantor dan konjungsi sama-sama diingkari.",
-  "kunci": "D"
+  "pembahasan": "Pegawai yang tidak apel pasti bukan petugas loket.",
+  "kunci": "B"
  },
  {
   "id": "TIU-0073",
@@ -549,16 +549,16 @@
   "subtes": "TIU",
   "materi": "Silogisme",
   "level": "HOTS",
-  "soal": "Jika hujan, acara di aula. Jika di aula, peserta dibatasi. Simpulan sah …",
+  "soal": "Hanya pegawai tetap yang boleh menjadi bendahara. Semua pegawai tetap mengikuti diklat. Wira tidak mengikuti diklat. Simpulan …",
   "opsi": {
-   "A": "Jika tidak di aula, peserta dibatasi",
-   "B": "Jika tidak hujan, peserta tidak dibatasi",
-   "C": "Jika peserta tidak dibatasi, tidak hujan",
-   "D": "Acara pasti di aula",
-   "E": "Jika peserta dibatasi, hujan"
+   "A": "Semua peserta diklat bendahara",
+   "B": "Wira pegawai tetap",
+   "C": "Wira boleh menjadi bendahara",
+   "D": "Wira bukan bendahara",
+   "E": "Wira bendahara sementara"
   },
-  "pembahasan": "Kontraposisi rantai.",
-  "kunci": "C"
+  "pembahasan": "Tanpa diklat, bukan pegawai tetap, sehingga bukan bendahara.",
+  "kunci": "D"
  },
  {
   "id": "TIU-0074",
@@ -566,16 +566,16 @@
   "subtes": "TIU",
   "materi": "Silogisme",
   "level": "HOTS",
-  "soal": "Tiap pegawai unit K menguasai statistik atau desain (boleh keduanya). Semua yang menguasai desain ikut tim publikasi. Dewi pegawai unit K dan tidak menguasai statistik. Maka …",
+  "soal": "Kantor K di timur L. Kantor M di barat L. Kantor N di timur K. Yang pasti …",
   "opsi": {
-   "A": "Dewi menguasai keduanya",
-   "B": "Dewi tidak ikut tim publikasi",
-   "C": "Semua anggota publikasi dari unit K",
-   "D": "Tidak ada simpulan tentang Dewi",
-   "E": "Dewi ikut tim publikasi"
+   "A": "K berada di utara M",
+   "B": "N berada di barat L",
+   "C": "L berada di timur N",
+   "D": "N berada di timur M",
+   "E": "M berada di timur K"
   },
-  "pembahasan": "Ia pasti menguasai desain.",
-  "kunci": "E"
+  "pembahasan": "Urutan barat ke timur: M, L, K, N.",
+  "kunci": "D"
  },
  {
   "id": "TIU-0075",
@@ -583,16 +583,16 @@
   "subtes": "TIU",
   "materi": "Penalaran Induktif",
   "level": "HOTS",
-  "soal": "(2,3)→10; (4,5)→36; (3,7)→30. Maka (6,2)→ …",
+  "soal": "1234 → 2143; 5678 → 6587. Maka 9052 → …",
   "opsi": {
-   "A": "40",
-   "B": "16",
-   "C": "48",
-   "D": "44",
-   "E": "38"
+   "A": "0952",
+   "B": "0925",
+   "C": "2509",
+   "D": "9025",
+   "E": "5209"
   },
-  "pembahasan": "a(a+b).",
-  "kunci": "C"
+  "pembahasan": "Tukar pasangan bersebelahan.",
+  "kunci": "B"
  },
  {
   "id": "TIU-0076",
@@ -634,15 +634,15 @@
   "subtes": "TIU",
   "materi": "Analitis",
   "level": "HOTS",
-  "soal": "L, M, N, O, P antre. P di depan L; M tepat di belakang O; N di belakang P tetapi di depan O; O urutan keempat. Yang pasti benar …",
+  "soal": "Rapat bentrok (berbagi peserta): P–Q, Q–R, R–S, S–T, T–P. Jumlah sesi minimum …",
   "opsi": {
-   "A": "L di depan N",
-   "B": "P antre pertama",
-   "C": "N antre ketiga",
-   "D": "L antre kedua",
-   "E": "M antre keempat"
+   "A": "2",
+   "B": "3",
+   "C": "1",
+   "D": "4",
+   "E": "5"
   },
-  "pembahasan": "Susunan: P-L-N-O-M atau P-N-L-O-M.",
+  "pembahasan": "Siklus ganjil butuh tiga sesi.",
   "kunci": "B"
  },
  {
@@ -651,16 +651,16 @@
   "subtes": "TIU",
   "materi": "Analitis",
   "level": "HOTS",
-  "soal": "Kunci ada di satu dari kotak A–D. Tulisan A: “di B”. B: “tidak di sini”. C: “tidak di sini”. D: “di A”. Hanya satu tulisan benar. Kunci ada di kotak …",
+  "soal": "Empat orang menyeberang malam hari dengan satu senter, maksimal dua orang sekali jalan, mengikuti yang lebih lambat: 1, 2, 5, 8 menit. Waktu minimum …",
   "opsi": {
-   "A": "D",
-   "B": "A",
-   "C": "C",
-   "D": "tidak dapat ditentukan",
-   "E": "B"
+   "A": "15 menit",
+   "B": "16 menit",
+   "C": "13 menit",
+   "D": "17 menit",
+   "E": "19 menit"
   },
-  "pembahasan": "Hanya bila di C, satu-satunya tulisan benar adalah milik B.",
-  "kunci": "C"
+  "pembahasan": "2+1+8+2+2.",
+  "kunci": "A"
  },
  {
   "id": "TIU-0080",
@@ -668,16 +668,16 @@
   "subtes": "TIU",
   "materi": "Analitis",
   "level": "HOTS",
-  "soal": "Dipilih 4 dari A–G. A dan B tidak bersama; jika C dipilih maka D dipilih; minimal satu dari E atau F. Banyak susunan sah …",
+  "soal": "Aturan urutan agenda K, L, M, N: K sebelum L; M bukan pertama; N tepat sebelum K atau tepat sesudah L. Urutan yang memenuhi semua aturan …",
   "opsi": {
-   "A": "12",
-   "B": "18",
-   "C": "20",
-   "D": "16",
-   "E": "14"
+   "A": "N-L-K-M",
+   "B": "N-K-M-L",
+   "C": "K-M-N-L",
+   "D": "K-N-L-M",
+   "E": "M-K-L-N"
   },
-  "pembahasan": "Susunan: ACDE, ACDF, ADEF, ADEG, ADFG, AEFG, BCDE, BCDF, BDEF, BDEG, BDFG, BEFG, CDEF, CDEG, CDFG, DEFG",
-  "kunci": "D"
+  "pembahasan": "Periksa tiap aturan pada tiap urutan.",
+  "kunci": "B"
  },
  {
   "id": "TIU-0081",
@@ -685,16 +685,16 @@
   "subtes": "TIU",
   "materi": "Analitis",
   "level": "HOTS",
-  "soal": "Nilai: C lebih tinggi dari A; A lebih tinggi dari B; D lebih rendah dari B; E di antara A dan B. Peringkat ketiga …",
+  "soal": "D, E, F, G dibagi ke jaga pagi dan malam, masing-masing dua orang. D dan E tidak boleh sama. Jika F malam, G juga malam. Yang tidak mungkin …",
   "opsi": {
-   "A": "D",
-   "B": "B",
-   "C": "A",
-   "D": "C",
-   "E": "E"
+   "A": "G berjaga malam",
+   "B": "D berjaga pagi",
+   "C": "F berjaga malam",
+   "D": "E berjaga pagi",
+   "E": "F berjaga pagi"
   },
-  "pembahasan": "C > A > E > B > D.",
-  "kunci": "E"
+  "pembahasan": "F malam memaksa F dan G bersama, sehingga D dan E terkumpul.",
+  "kunci": "C"
  },
  {
   "id": "TIU-0082",
@@ -702,33 +702,33 @@
   "subtes": "TIU",
   "materi": "Analitis",
   "level": "HOTS",
-  "soal": "U, V, W, X, Y, Z menempati kamar 1–3, masing-masing dua orang. U di kamar 1; V tidak sekamar dengan U; W sekamar dengan X; Y di kamar 3; Z tidak sekamar dengan Y. Teman sekamar U …",
+  "soal": "Syarat: usia ≤35, IPK ≥3, dan sertifikat (tidak wajib bila pengalaman ≥2 tahun). W: 34, 3,2, tanpa sertifikat, 1 th. X: 36, 3,8, ada, 4 th. Y: 29, 3,0, tanpa, 3 th. Z: 25, 2,9, ada, 2 th. Yang lolos …",
   "opsi": {
-   "A": "Z",
-   "B": "X",
-   "C": "Y",
-   "D": "V",
-   "E": "W"
+   "A": "X dan Y",
+   "B": "W dan Y",
+   "C": "Y saja",
+   "D": "W saja",
+   "E": "Y dan Z"
   },
-  "pembahasan": "W–X hanya muat di kamar 2; V tidak boleh bersama U, sehingga Z yang sekamar dengan U.",
-  "kunci": "A"
+  "pembahasan": "Hanya Y memenuhi semua.",
+  "kunci": "C"
  },
  {
   "id": "TIU-0083",
   "paket": 3,
   "subtes": "TIU",
   "materi": "Berhitung",
-  "level": "MOTS",
-  "soal": "4,8% × 1.250 + 3/7 × 98 = …",
+  "level": "HOTS",
+  "soal": "11 + 12 + 13 + … + 40 = …",
   "opsi": {
-   "A": "112",
-   "B": "104",
-   "C": "96",
-   "D": "98",
-   "E": "102"
+   "A": "765",
+   "B": "780",
+   "C": "795",
+   "D": "820",
+   "E": "750"
   },
-  "pembahasan": "60 + 42.",
-  "kunci": "E"
+  "pembahasan": "30 suku × 25,5.",
+  "kunci": "A"
  },
  {
   "id": "TIU-0084",
@@ -736,16 +736,16 @@
   "subtes": "TIU",
   "materi": "Berhitung",
   "level": "HOTS",
-  "soal": "997 × 1.003 = …",
+  "soal": "Rata-rata 1.001, 998, 1.004, dan 997 …",
   "opsi": {
-   "A": "999.009",
-   "B": "999.901",
-   "C": "999.991",
-   "D": "1.000.009",
-   "E": "999.999"
+   "A": "1.001",
+   "B": "1.002",
+   "C": "999",
+   "D": "998",
+   "E": "1.000"
   },
-  "pembahasan": "1000² − 3².",
-  "kunci": "C"
+  "pembahasan": "Simpangan +1−2+4−3 = 0.",
+  "kunci": "E"
  },
  {
   "id": "TIU-0085",
@@ -753,16 +753,16 @@
   "subtes": "TIU",
   "materi": "Berhitung",
   "level": "MOTS",
-  "soal": "(2³ × 3² − 12) : (0,2 × 50) = …",
+  "soal": "8! : 6! = …",
   "opsi": {
-   "A": "7",
-   "B": "60",
-   "C": "6",
-   "D": "5",
-   "E": "12"
+   "A": "56",
+   "B": "14",
+   "C": "48",
+   "D": "2",
+   "E": "64"
   },
-  "pembahasan": "60 : 10.",
-  "kunci": "C"
+  "pembahasan": "8 × 7.",
+  "kunci": "A"
  },
  {
   "id": "TIU-0086",
@@ -787,16 +787,16 @@
   "subtes": "TIU",
   "materi": "Deret Angka",
   "level": "HOTS",
-  "soal": "1, 4, 10, 22, 46, …",
+  "soal": "14, 19, 29, 40, 44, 52, …",
   "opsi": {
-   "A": "94",
-   "B": "96",
-   "C": "90",
-   "D": "70",
-   "E": "92"
+   "A": "62",
+   "B": "60",
+   "C": "57",
+   "D": "54",
+   "E": "59"
   },
-  "pembahasan": "×2 + 2.",
-  "kunci": "A"
+  "pembahasan": "52 + 5 + 2.",
+  "kunci": "E"
  },
  {
   "id": "TIU-0088",
@@ -821,16 +821,16 @@
   "subtes": "TIU",
   "materi": "Deret Angka",
   "level": "HOTS",
-  "soal": "3, 5, 15, 17, 51, 53, …",
+  "soal": "77, 49, 36, 18, …",
   "opsi": {
-   "A": "55",
-   "B": "106",
-   "C": "157",
-   "D": "161",
-   "E": "159"
+   "A": "6",
+   "B": "12",
+   "C": "2",
+   "D": "8",
+   "E": "9"
   },
-  "pembahasan": "Bergantian +2 dan ×3.",
-  "kunci": "E"
+  "pembahasan": "Kalikan digitnya.",
+  "kunci": "D"
  },
  {
   "id": "TIU-0090",
@@ -838,16 +838,16 @@
   "subtes": "TIU",
   "materi": "Deret Angka",
   "level": "HOTS",
-  "soal": "5, 6, 9, 15, 25, 40, …",
+  "soal": "1, 10, 100, 2, 20, 200, 3, …",
   "opsi": {
-   "A": "65",
-   "B": "58",
-   "C": "61",
-   "D": "60",
-   "E": "55"
+   "A": "10",
+   "B": "4",
+   "C": "40",
+   "D": "30",
+   "E": "300"
   },
-  "pembahasan": "Selisih 1, 3, 6, 10, 15, 21.",
-  "kunci": "C"
+  "pembahasan": "Tiga deret bergantian.",
+  "kunci": "D"
  },
  {
   "id": "TIU-0091",
@@ -889,16 +889,16 @@
   "subtes": "TIU",
   "materi": "Perbandingan Kuantitatif",
   "level": "HOTS",
-  "soal": "p dan q bilangan bulat, p + q = 10. x = p; y = q.",
+  "soal": "x = banyak hari dalam 8 minggu; y = banyak hari Januari dan Februari 2027.",
   "opsi": {
-   "A": "hubungan tidak dapat ditentukan",
-   "B": "x > y",
-   "C": "x = y",
-   "D": "x < y",
-   "E": "x = 2y"
+   "A": "x = 2y",
+   "B": "x = y",
+   "C": "x < y",
+   "D": "tidak dapat ditentukan",
+   "E": "x > y"
   },
-  "pembahasan": "Banyak pasangan mungkin.",
-  "kunci": "A"
+  "pembahasan": "56 dan 59.",
+  "kunci": "C"
  },
  {
   "id": "TIU-0094",
@@ -1008,22 +1008,24 @@
   "subtes": "TIU",
   "materi": "Figural Serial",
   "level": "HOTS",
-  "soal": "Gambar berikutnya …",
+  "soal": "Gambar berikutnya dalam urutan ini adalah …",
   "opsi": {
-   "A": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"60\" height=\"60\"><rect x=\"3\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"21\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"39\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"3\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"21\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"39\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"3\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"21\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"39\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/></svg>",
-   "B": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"60\" height=\"60\"><rect x=\"3\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"21\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"39\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"3\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"21\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"39\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"3\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"21\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"39\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/></svg>",
-   "C": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"60\" height=\"60\"><rect x=\"3\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"21\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"39\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"3\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"21\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"39\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"3\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"21\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"39\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/></svg>",
-   "D": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"60\" height=\"60\"><rect x=\"3\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"21\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"39\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"3\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"21\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"39\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"3\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"21\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"39\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/></svg>",
-   "E": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"60\" height=\"60\"><rect x=\"3\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"21\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"39\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"3\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"21\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"39\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"3\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"21\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"39\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/></svg>"
+   "A": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"72\" height=\"72\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"><line x1=\"50\" y1=\"50\" x2=\"10\" y2=\"50\" stroke-width=\"4\"/><line x1=\"10\" y1=\"50\" x2=\"10\" y2=\"10\" stroke-width=\"4\"/><circle cx=\"10\" cy=\"10\" r=\"2\" fill=\"black\"/><circle cx=\"50\" cy=\"10\" r=\"2\" fill=\"black\"/><circle cx=\"50\" cy=\"50\" r=\"2\" fill=\"black\"/><circle cx=\"10\" cy=\"50\" r=\"2\" fill=\"black\"/></svg>",
+   "B": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"72\" height=\"72\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"><line x1=\"50\" y1=\"10\" x2=\"50\" y2=\"50\" stroke-width=\"4\"/><line x1=\"10\" y1=\"50\" x2=\"10\" y2=\"10\" stroke-width=\"4\"/><circle cx=\"10\" cy=\"10\" r=\"2\" fill=\"black\"/><circle cx=\"50\" cy=\"10\" r=\"2\" fill=\"black\"/><circle cx=\"50\" cy=\"50\" r=\"2\" fill=\"black\"/><circle cx=\"10\" cy=\"50\" r=\"2\" fill=\"black\"/></svg>",
+   "C": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"72\" height=\"72\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"><line x1=\"50\" y1=\"10\" x2=\"50\" y2=\"50\" stroke-width=\"4\"/><line x1=\"50\" y1=\"50\" x2=\"10\" y2=\"50\" stroke-width=\"4\"/><circle cx=\"10\" cy=\"10\" r=\"2\" fill=\"black\"/><circle cx=\"50\" cy=\"10\" r=\"2\" fill=\"black\"/><circle cx=\"50\" cy=\"50\" r=\"2\" fill=\"black\"/><circle cx=\"10\" cy=\"50\" r=\"2\" fill=\"black\"/></svg>",
+   "D": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"72\" height=\"72\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"><line x1=\"10\" y1=\"10\" x2=\"50\" y2=\"10\" stroke-width=\"4\"/><line x1=\"10\" y1=\"50\" x2=\"10\" y2=\"10\" stroke-width=\"4\"/><circle cx=\"10\" cy=\"10\" r=\"2\" fill=\"black\"/><circle cx=\"50\" cy=\"10\" r=\"2\" fill=\"black\"/><circle cx=\"50\" cy=\"50\" r=\"2\" fill=\"black\"/><circle cx=\"10\" cy=\"50\" r=\"2\" fill=\"black\"/></svg>",
+   "E": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"72\" height=\"72\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"><line x1=\"10\" y1=\"50\" x2=\"10\" y2=\"10\" stroke-width=\"4\"/><circle cx=\"10\" cy=\"10\" r=\"2\" fill=\"black\"/><circle cx=\"50\" cy=\"10\" r=\"2\" fill=\"black\"/><circle cx=\"50\" cy=\"50\" r=\"2\" fill=\"black\"/><circle cx=\"10\" cy=\"50\" r=\"2\" fill=\"black\"/></svg>"
   },
-  "pembahasan": "Satu petak bertambah menyusuri tepi searah jarum jam.",
+  "pembahasan": "Sisi muncul satu per satu, lalu hilang dengan urutan yang sama.",
   "gambar_urut": [
-   "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"60\" height=\"60\"><rect x=\"3\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"21\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"39\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"3\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"21\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"39\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"3\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"21\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"39\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/></svg>",
-   "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"60\" height=\"60\"><rect x=\"3\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"21\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"39\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"3\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"21\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"39\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"3\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"21\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"39\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/></svg>",
-   "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"60\" height=\"60\"><rect x=\"3\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"21\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"39\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"3\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"21\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"39\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"3\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"21\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"39\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/></svg>",
-   "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"60\" height=\"60\"><rect x=\"3\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"21\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"39\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"3\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"21\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"39\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"3\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"21\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"39\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/></svg>"
+   "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"72\" height=\"72\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"><line x1=\"10\" y1=\"10\" x2=\"50\" y2=\"10\" stroke-width=\"4\"/><circle cx=\"10\" cy=\"10\" r=\"2\" fill=\"black\"/><circle cx=\"50\" cy=\"10\" r=\"2\" fill=\"black\"/><circle cx=\"50\" cy=\"50\" r=\"2\" fill=\"black\"/><circle cx=\"10\" cy=\"50\" r=\"2\" fill=\"black\"/></svg>",
+   "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"72\" height=\"72\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"><line x1=\"10\" y1=\"10\" x2=\"50\" y2=\"10\" stroke-width=\"4\"/><line x1=\"50\" y1=\"10\" x2=\"50\" y2=\"50\" stroke-width=\"4\"/><circle cx=\"10\" cy=\"10\" r=\"2\" fill=\"black\"/><circle cx=\"50\" cy=\"10\" r=\"2\" fill=\"black\"/><circle cx=\"50\" cy=\"50\" r=\"2\" fill=\"black\"/><circle cx=\"10\" cy=\"50\" r=\"2\" fill=\"black\"/></svg>",
+   "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"72\" height=\"72\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"><line x1=\"10\" y1=\"10\" x2=\"50\" y2=\"10\" stroke-width=\"4\"/><line x1=\"50\" y1=\"10\" x2=\"50\" y2=\"50\" stroke-width=\"4\"/><line x1=\"50\" y1=\"50\" x2=\"10\" y2=\"50\" stroke-width=\"4\"/><circle cx=\"10\" cy=\"10\" r=\"2\" fill=\"black\"/><circle cx=\"50\" cy=\"10\" r=\"2\" fill=\"black\"/><circle cx=\"50\" cy=\"50\" r=\"2\" fill=\"black\"/><circle cx=\"10\" cy=\"50\" r=\"2\" fill=\"black\"/></svg>",
+   "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"72\" height=\"72\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"><line x1=\"10\" y1=\"10\" x2=\"50\" y2=\"10\" stroke-width=\"4\"/><line x1=\"50\" y1=\"10\" x2=\"50\" y2=\"50\" stroke-width=\"4\"/><line x1=\"50\" y1=\"50\" x2=\"10\" y2=\"50\" stroke-width=\"4\"/><line x1=\"10\" y1=\"50\" x2=\"10\" y2=\"10\" stroke-width=\"4\"/><circle cx=\"10\" cy=\"10\" r=\"2\" fill=\"black\"/><circle cx=\"50\" cy=\"10\" r=\"2\" fill=\"black\"/><circle cx=\"50\" cy=\"50\" r=\"2\" fill=\"black\"/><circle cx=\"10\" cy=\"50\" r=\"2\" fill=\"black\"/></svg>",
+   "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"72\" height=\"72\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"><line x1=\"50\" y1=\"10\" x2=\"50\" y2=\"50\" stroke-width=\"4\"/><line x1=\"50\" y1=\"50\" x2=\"10\" y2=\"50\" stroke-width=\"4\"/><line x1=\"10\" y1=\"50\" x2=\"10\" y2=\"10\" stroke-width=\"4\"/><circle cx=\"10\" cy=\"10\" r=\"2\" fill=\"black\"/><circle cx=\"50\" cy=\"10\" r=\"2\" fill=\"black\"/><circle cx=\"50\" cy=\"50\" r=\"2\" fill=\"black\"/><circle cx=\"10\" cy=\"50\" r=\"2\" fill=\"black\"/></svg>"
   ],
-  "kunci": "A"
+  "kunci": "A",
+  "tata": "serial"
  },
  {
   "id": "TIU-0101",
@@ -1031,21 +1033,24 @@
   "subtes": "TIU",
   "materi": "Figural Serial",
   "level": "HOTS",
-  "soal": "Gambar berikutnya …",
+  "soal": "Gambar berikutnya dalam urutan ini adalah …",
   "opsi": {
-   "A": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"60\" height=\"60\"><rect x=\"3\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"21\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"39\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"3\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"21\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"39\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"3\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"21\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"39\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/></svg>",
-   "B": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"60\" height=\"60\"><rect x=\"3\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"21\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"39\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"3\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"21\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"39\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"3\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"21\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"39\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/></svg>",
-   "C": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"60\" height=\"60\"><rect x=\"3\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"21\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"39\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"3\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"21\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"39\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"3\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"21\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"39\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/></svg>",
-   "D": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"60\" height=\"60\"><rect x=\"3\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"21\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"39\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"3\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"21\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"39\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"3\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"21\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"39\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/></svg>",
-   "E": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"60\" height=\"60\"><rect x=\"3\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"21\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"39\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"3\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"21\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"39\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"3\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"21\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"39\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/></svg>"
+   "A": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"72\" height=\"72\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"><polygon points=\"12,22 48,22 40,44 30,22\" fill=\"gray\"/></svg>",
+   "B": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"72\" height=\"72\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"><polygon points=\"22,48 22,12 44,20 22,30\" fill=\"gray\"/></svg>",
+   "C": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"72\" height=\"72\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"><polygon points=\"38,12 38,48 16,40 38,30\" fill=\"gray\"/></svg>",
+   "D": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"72\" height=\"72\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"><polygon points=\"38,48 38,12 16,20 38,30\" fill=\"gray\"/></svg>",
+   "E": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"72\" height=\"72\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"><polygon points=\"12,38 48,38 40,16 30,38\" fill=\"gray\"/></svg>"
   },
-  "pembahasan": "Tiap petak turun satu baris dan berputar kembali ke atas.",
+  "pembahasan": "Bergantian: dicerminkan kiri–kanan, lalu diputar 90° searah jarum jam.",
   "gambar_urut": [
-   "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"60\" height=\"60\"><rect x=\"3\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"21\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"39\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"3\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"21\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"39\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"3\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"21\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"39\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/></svg>",
-   "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"60\" height=\"60\"><rect x=\"3\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"21\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"39\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"3\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"21\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"39\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"3\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"21\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"39\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/></svg>",
-   "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"60\" height=\"60\"><rect x=\"3\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"21\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"39\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"3\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"21\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"39\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"3\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"21\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"39\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/></svg>"
+   "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"72\" height=\"72\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"><polygon points=\"22,48 22,12 44,20 22,30\" fill=\"gray\"/></svg>",
+   "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"72\" height=\"72\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"><polygon points=\"38,48 38,12 16,20 38,30\" fill=\"gray\"/></svg>",
+   "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"72\" height=\"72\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"><polygon points=\"12,38 48,38 40,16 30,38\" fill=\"gray\"/></svg>",
+   "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"72\" height=\"72\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"><polygon points=\"48,38 12,38 20,16 30,38\" fill=\"gray\"/></svg>",
+   "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"72\" height=\"72\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"><polygon points=\"22,48 22,12 44,20 22,30\" fill=\"gray\"/></svg>"
   ],
-  "kunci": "A"
+  "kunci": "D",
+  "tata": "serial"
  },
  {
   "id": "TIU-0102",
@@ -1053,21 +1058,22 @@
   "subtes": "TIU",
   "materi": "Figural Analogi",
   "level": "HOTS",
-  "soal": "Gambar 1 : gambar 2 = gambar 3 : …",
+  "soal": "Gambar pertama berbanding gambar kedua, seperti gambar ketiga berbanding …",
   "opsi": {
-   "A": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"60\" height=\"60\"><rect x=\"3\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"21\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"39\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"3\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"21\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"39\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"3\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"21\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"39\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/></svg>",
-   "B": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"60\" height=\"60\"><rect x=\"3\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"21\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"39\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"3\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"21\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"39\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"3\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"21\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"39\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/></svg>",
-   "C": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"60\" height=\"60\"><rect x=\"3\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"21\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"39\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"3\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"21\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"39\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"3\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"21\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"39\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/></svg>",
-   "D": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"60\" height=\"60\"><rect x=\"3\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"21\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"39\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"3\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"21\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"39\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"3\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"21\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"39\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/></svg>",
-   "E": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"60\" height=\"60\"><rect x=\"3\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"21\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"39\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"3\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"21\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"39\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"3\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"21\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"39\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/></svg>"
+   "A": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"72\" height=\"72\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"><polygon points=\"30.0,3.0 53.4,43.5 6.6,43.5\" fill=\"gray\"/><polygon points=\"30.0,19.0 40.5,26.6 36.5,38.9 23.5,38.9 19.5,26.6\" fill=\"black\"/></svg>",
+   "B": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"72\" height=\"72\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"><polygon points=\"30.0,3.0 53.4,43.5 6.6,43.5\" fill=\"white\"/><polygon points=\"30.0,19.0 40.5,26.6 36.5,38.9 23.5,38.9 19.5,26.6\" fill=\"white\"/></svg>",
+   "C": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"72\" height=\"72\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"><polygon points=\"30.0,3.0 55.7,21.7 45.9,51.8 14.1,51.8 4.3,21.7\" fill=\"white\"/><polygon points=\"30.0,19.0 39.5,35.5 20.5,35.5\" fill=\"black\"/></svg>",
+   "D": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"72\" height=\"72\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"><polygon points=\"30.0,3.0 53.4,43.5 6.6,43.5\" fill=\"white\"/><polygon points=\"30.0,19.0 40.5,26.6 36.5,38.9 23.5,38.9 19.5,26.6\" fill=\"black\"/></svg>",
+   "E": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"72\" height=\"72\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"><polygon points=\"30.0,3.0 53.4,43.5 6.6,43.5\" fill=\"black\"/><polygon points=\"30.0,19.0 40.5,26.6 36.5,38.9 23.5,38.9 19.5,26.6\" fill=\"white\"/></svg>"
   },
-  "pembahasan": "Diputar 90° searah jarum jam.",
+  "pembahasan": "Warna bangun luar dan dalam bertukar; bentuknya tetap.",
   "gambar_urut": [
-   "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"60\" height=\"60\"><rect x=\"3\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"21\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"39\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"3\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"21\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"39\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"3\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"21\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"39\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/></svg>",
-   "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"60\" height=\"60\"><rect x=\"3\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"21\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"39\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"3\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"21\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"39\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"3\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"21\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"39\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/></svg>",
-   "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"60\" height=\"60\"><rect x=\"3\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"21\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"39\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"3\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"21\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"39\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"3\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"21\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"39\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/></svg>"
+   "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"72\" height=\"72\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"><polygon points=\"30.0,3.0 57.0,30.0 30.0,57.0 3.0,30.0\" fill=\"gray\"/><circle cx=\"30\" cy=\"30\" r=\"11\" fill=\"white\"/></svg>",
+   "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"72\" height=\"72\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"><polygon points=\"30.0,3.0 57.0,30.0 30.0,57.0 3.0,30.0\" fill=\"white\"/><circle cx=\"30\" cy=\"30\" r=\"11\" fill=\"gray\"/></svg>",
+   "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"72\" height=\"72\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"><polygon points=\"30.0,3.0 53.4,43.5 6.6,43.5\" fill=\"black\"/><polygon points=\"30.0,19.0 40.5,26.6 36.5,38.9 23.5,38.9 19.5,26.6\" fill=\"white\"/></svg>"
   ],
-  "kunci": "A"
+  "kunci": "D",
+  "tata": "analogi"
  },
  {
   "id": "TIU-0103",
@@ -1075,21 +1081,22 @@
   "subtes": "TIU",
   "materi": "Figural Analogi",
   "level": "HOTS",
-  "soal": "Gambar 1 : gambar 2 = gambar 3 : …",
+  "soal": "Gambar pertama berbanding gambar kedua, seperti gambar ketiga berbanding …",
   "opsi": {
-   "A": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"60\" height=\"60\"><rect x=\"3\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"21\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"39\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"3\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"21\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"39\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"3\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"21\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"39\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/></svg>",
-   "B": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"60\" height=\"60\"><rect x=\"3\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"21\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"39\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"3\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"21\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"39\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"3\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"21\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"39\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/></svg>",
-   "C": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"60\" height=\"60\"><rect x=\"3\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"21\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"39\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"3\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"21\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"39\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"3\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"21\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"39\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/></svg>",
-   "D": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"60\" height=\"60\"><rect x=\"3\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"21\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"39\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"3\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"21\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"39\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"3\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"21\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"39\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/></svg>",
-   "E": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"60\" height=\"60\"><rect x=\"3\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"21\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"39\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"3\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"21\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"39\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"3\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"21\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"39\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/></svg>"
+   "A": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"72\" height=\"72\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"><line x1=\"50\" y1=\"10\" x2=\"50\" y2=\"30\" stroke-width=\"3\"/><line x1=\"30\" y1=\"30\" x2=\"50\" y2=\"30\" stroke-width=\"3\"/><line x1=\"50\" y1=\"30\" x2=\"50\" y2=\"50\" stroke-width=\"3\"/><line x1=\"30\" y1=\"50\" x2=\"50\" y2=\"50\" stroke-width=\"3\"/><circle cx=\"10\" cy=\"10\" r=\"1.5\" fill=\"black\"/><circle cx=\"30\" cy=\"10\" r=\"1.5\" fill=\"black\"/><circle cx=\"50\" cy=\"10\" r=\"1.5\" fill=\"black\"/><circle cx=\"10\" cy=\"30\" r=\"1.5\" fill=\"black\"/><circle cx=\"30\" cy=\"30\" r=\"1.5\" fill=\"black\"/><circle cx=\"50\" cy=\"30\" r=\"1.5\" fill=\"black\"/><circle cx=\"10\" cy=\"50\" r=\"1.5\" fill=\"black\"/><circle cx=\"30\" cy=\"50\" r=\"1.5\" fill=\"black\"/><circle cx=\"50\" cy=\"50\" r=\"1.5\" fill=\"black\"/></svg>",
+   "B": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"72\" height=\"72\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"><line x1=\"10\" y1=\"10\" x2=\"30\" y2=\"10\" stroke-width=\"3\"/><line x1=\"30\" y1=\"10\" x2=\"50\" y2=\"10\" stroke-width=\"3\"/><line x1=\"30\" y1=\"10\" x2=\"30\" y2=\"30\" stroke-width=\"3\"/><line x1=\"50\" y1=\"10\" x2=\"50\" y2=\"30\" stroke-width=\"3\"/><circle cx=\"10\" cy=\"10\" r=\"1.5\" fill=\"black\"/><circle cx=\"30\" cy=\"10\" r=\"1.5\" fill=\"black\"/><circle cx=\"50\" cy=\"10\" r=\"1.5\" fill=\"black\"/><circle cx=\"10\" cy=\"30\" r=\"1.5\" fill=\"black\"/><circle cx=\"30\" cy=\"30\" r=\"1.5\" fill=\"black\"/><circle cx=\"50\" cy=\"30\" r=\"1.5\" fill=\"black\"/><circle cx=\"10\" cy=\"50\" r=\"1.5\" fill=\"black\"/><circle cx=\"30\" cy=\"50\" r=\"1.5\" fill=\"black\"/><circle cx=\"50\" cy=\"50\" r=\"1.5\" fill=\"black\"/></svg>",
+   "C": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"72\" height=\"72\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"><line x1=\"10\" y1=\"10\" x2=\"10\" y2=\"30\" stroke-width=\"3\"/><line x1=\"10\" y1=\"30\" x2=\"30\" y2=\"30\" stroke-width=\"3\"/><line x1=\"10\" y1=\"30\" x2=\"10\" y2=\"50\" stroke-width=\"3\"/><line x1=\"10\" y1=\"50\" x2=\"30\" y2=\"50\" stroke-width=\"3\"/><circle cx=\"10\" cy=\"10\" r=\"1.5\" fill=\"black\"/><circle cx=\"30\" cy=\"10\" r=\"1.5\" fill=\"black\"/><circle cx=\"50\" cy=\"10\" r=\"1.5\" fill=\"black\"/><circle cx=\"10\" cy=\"30\" r=\"1.5\" fill=\"black\"/><circle cx=\"30\" cy=\"30\" r=\"1.5\" fill=\"black\"/><circle cx=\"50\" cy=\"30\" r=\"1.5\" fill=\"black\"/><circle cx=\"10\" cy=\"50\" r=\"1.5\" fill=\"black\"/><circle cx=\"30\" cy=\"50\" r=\"1.5\" fill=\"black\"/><circle cx=\"50\" cy=\"50\" r=\"1.5\" fill=\"black\"/></svg>",
+   "D": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"72\" height=\"72\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"><line x1=\"30\" y1=\"10\" x2=\"50\" y2=\"10\" stroke-width=\"3\"/><line x1=\"50\" y1=\"10\" x2=\"50\" y2=\"30\" stroke-width=\"3\"/><line x1=\"30\" y1=\"30\" x2=\"50\" y2=\"30\" stroke-width=\"3\"/><line x1=\"50\" y1=\"30\" x2=\"50\" y2=\"50\" stroke-width=\"3\"/><circle cx=\"10\" cy=\"10\" r=\"1.5\" fill=\"black\"/><circle cx=\"30\" cy=\"10\" r=\"1.5\" fill=\"black\"/><circle cx=\"50\" cy=\"10\" r=\"1.5\" fill=\"black\"/><circle cx=\"10\" cy=\"30\" r=\"1.5\" fill=\"black\"/><circle cx=\"30\" cy=\"30\" r=\"1.5\" fill=\"black\"/><circle cx=\"50\" cy=\"30\" r=\"1.5\" fill=\"black\"/><circle cx=\"10\" cy=\"50\" r=\"1.5\" fill=\"black\"/><circle cx=\"30\" cy=\"50\" r=\"1.5\" fill=\"black\"/><circle cx=\"50\" cy=\"50\" r=\"1.5\" fill=\"black\"/></svg>",
+   "E": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"72\" height=\"72\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"><line x1=\"10\" y1=\"30\" x2=\"10\" y2=\"50\" stroke-width=\"3\"/><line x1=\"30\" y1=\"30\" x2=\"30\" y2=\"50\" stroke-width=\"3\"/><line x1=\"10\" y1=\"50\" x2=\"30\" y2=\"50\" stroke-width=\"3\"/><line x1=\"30\" y1=\"50\" x2=\"50\" y2=\"50\" stroke-width=\"3\"/><circle cx=\"10\" cy=\"10\" r=\"1.5\" fill=\"black\"/><circle cx=\"30\" cy=\"10\" r=\"1.5\" fill=\"black\"/><circle cx=\"50\" cy=\"10\" r=\"1.5\" fill=\"black\"/><circle cx=\"10\" cy=\"30\" r=\"1.5\" fill=\"black\"/><circle cx=\"30\" cy=\"30\" r=\"1.5\" fill=\"black\"/><circle cx=\"50\" cy=\"30\" r=\"1.5\" fill=\"black\"/><circle cx=\"10\" cy=\"50\" r=\"1.5\" fill=\"black\"/><circle cx=\"30\" cy=\"50\" r=\"1.5\" fill=\"black\"/><circle cx=\"50\" cy=\"50\" r=\"1.5\" fill=\"black\"/></svg>"
   },
-  "pembahasan": "Pencerminan atas–bawah.",
+  "pembahasan": "Gambar dicerminkan terhadap diagonal kiri atas ke kanan bawah.",
   "gambar_urut": [
-   "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"60\" height=\"60\"><rect x=\"3\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"21\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"39\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"3\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"21\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"39\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"3\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"21\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"39\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/></svg>",
-   "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"60\" height=\"60\"><rect x=\"3\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"21\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"39\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"3\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"21\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"39\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"3\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"21\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"39\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/></svg>",
-   "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"60\" height=\"60\"><rect x=\"3\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"21\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"39\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"3\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"21\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"39\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"3\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"21\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"39\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/></svg>"
+   "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"72\" height=\"72\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"><line x1=\"10\" y1=\"10\" x2=\"30\" y2=\"10\" stroke-width=\"3\"/><line x1=\"30\" y1=\"10\" x2=\"50\" y2=\"10\" stroke-width=\"3\"/><line x1=\"30\" y1=\"10\" x2=\"30\" y2=\"30\" stroke-width=\"3\"/><circle cx=\"10\" cy=\"10\" r=\"1.5\" fill=\"black\"/><circle cx=\"30\" cy=\"10\" r=\"1.5\" fill=\"black\"/><circle cx=\"50\" cy=\"10\" r=\"1.5\" fill=\"black\"/><circle cx=\"10\" cy=\"30\" r=\"1.5\" fill=\"black\"/><circle cx=\"30\" cy=\"30\" r=\"1.5\" fill=\"black\"/><circle cx=\"50\" cy=\"30\" r=\"1.5\" fill=\"black\"/><circle cx=\"10\" cy=\"50\" r=\"1.5\" fill=\"black\"/><circle cx=\"30\" cy=\"50\" r=\"1.5\" fill=\"black\"/><circle cx=\"50\" cy=\"50\" r=\"1.5\" fill=\"black\"/></svg>",
+   "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"72\" height=\"72\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"><line x1=\"10\" y1=\"10\" x2=\"10\" y2=\"30\" stroke-width=\"3\"/><line x1=\"10\" y1=\"30\" x2=\"30\" y2=\"30\" stroke-width=\"3\"/><line x1=\"10\" y1=\"30\" x2=\"10\" y2=\"50\" stroke-width=\"3\"/><circle cx=\"10\" cy=\"10\" r=\"1.5\" fill=\"black\"/><circle cx=\"30\" cy=\"10\" r=\"1.5\" fill=\"black\"/><circle cx=\"50\" cy=\"10\" r=\"1.5\" fill=\"black\"/><circle cx=\"10\" cy=\"30\" r=\"1.5\" fill=\"black\"/><circle cx=\"30\" cy=\"30\" r=\"1.5\" fill=\"black\"/><circle cx=\"50\" cy=\"30\" r=\"1.5\" fill=\"black\"/><circle cx=\"10\" cy=\"50\" r=\"1.5\" fill=\"black\"/><circle cx=\"30\" cy=\"50\" r=\"1.5\" fill=\"black\"/><circle cx=\"50\" cy=\"50\" r=\"1.5\" fill=\"black\"/></svg>",
+   "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"72\" height=\"72\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"><line x1=\"10\" y1=\"10\" x2=\"10\" y2=\"30\" stroke-width=\"3\"/><line x1=\"10\" y1=\"30\" x2=\"30\" y2=\"30\" stroke-width=\"3\"/><line x1=\"10\" y1=\"30\" x2=\"10\" y2=\"50\" stroke-width=\"3\"/><line x1=\"10\" y1=\"50\" x2=\"30\" y2=\"50\" stroke-width=\"3\"/><circle cx=\"10\" cy=\"10\" r=\"1.5\" fill=\"black\"/><circle cx=\"30\" cy=\"10\" r=\"1.5\" fill=\"black\"/><circle cx=\"50\" cy=\"10\" r=\"1.5\" fill=\"black\"/><circle cx=\"10\" cy=\"30\" r=\"1.5\" fill=\"black\"/><circle cx=\"30\" cy=\"30\" r=\"1.5\" fill=\"black\"/><circle cx=\"50\" cy=\"30\" r=\"1.5\" fill=\"black\"/><circle cx=\"10\" cy=\"50\" r=\"1.5\" fill=\"black\"/><circle cx=\"30\" cy=\"50\" r=\"1.5\" fill=\"black\"/><circle cx=\"50\" cy=\"50\" r=\"1.5\" fill=\"black\"/></svg>"
   ],
-  "kunci": "D"
+  "kunci": "B",
+  "tata": "analogi"
  },
  {
   "id": "TIU-0104",
@@ -1097,26 +1104,27 @@
   "subtes": "TIU",
   "materi": "Figural Matriks",
   "level": "HOTS",
-  "soal": "Tiap baris berpola. Gambar ke-9 …",
+  "soal": "Perhatikan pola tiap baris atau kolom. Gambar yang tepat untuk kotak ke-9 adalah …",
   "opsi": {
-   "A": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"60\" height=\"60\"><rect x=\"3\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"21\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"39\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"3\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"21\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"39\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"3\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"21\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"39\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/></svg>",
-   "B": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"60\" height=\"60\"><rect x=\"3\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"21\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"39\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"3\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"21\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"39\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"3\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"21\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"39\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/></svg>",
-   "C": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"60\" height=\"60\"><rect x=\"3\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"21\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"39\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"3\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"21\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"39\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"3\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"21\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"39\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/></svg>",
-   "D": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"60\" height=\"60\"><rect x=\"3\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"21\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"39\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"3\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"21\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"39\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"3\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"21\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"39\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/></svg>",
-   "E": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"60\" height=\"60\"><rect x=\"3\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"21\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"39\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"3\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"21\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"39\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"3\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"21\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"39\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/></svg>"
+   "A": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"72\" height=\"72\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"><line x1=\"44.1\" y1=\"15.9\" x2=\"15.9\" y2=\"44.1\" stroke-width=\"3\"/><polygon points=\"11.6,48.4 15.9,35.1 24.9,44.1\" fill=\"black\"/></svg>",
+   "B": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"72\" height=\"72\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"><line x1=\"15.9\" y1=\"15.9\" x2=\"44.1\" y2=\"44.1\" stroke-width=\"3\"/><polygon points=\"48.4,48.4 35.1,44.1 44.1,35.1\" fill=\"black\"/></svg>",
+   "C": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"72\" height=\"72\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"><line x1=\"44.1\" y1=\"44.1\" x2=\"15.9\" y2=\"15.9\" stroke-width=\"3\"/><polygon points=\"11.6,11.6 24.9,15.9 15.9,24.9\" fill=\"black\"/></svg>",
+   "D": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"72\" height=\"72\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"><line x1=\"50.0\" y1=\"30.0\" x2=\"10.0\" y2=\"30.0\" stroke-width=\"3\"/><polygon points=\"4.0,30.0 16.4,23.7 16.4,36.3\" fill=\"black\"/></svg>",
+   "E": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"72\" height=\"72\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"><line x1=\"30.0\" y1=\"10.0\" x2=\"30.0\" y2=\"50.0\" stroke-width=\"3\"/><polygon points=\"30.0,56.0 23.7,43.6 36.3,43.6\" fill=\"black\"/></svg>"
   },
-  "pembahasan": "Petak ketiga gabungan dua petak pertama.",
+  "pembahasan": "Besar putaran tiap baris berbeda: 45°, 90°, lalu 135°.",
   "gambar_urut": [
-   "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"60\" height=\"60\"><rect x=\"3\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"21\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"39\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"3\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"21\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"39\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"3\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"21\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"39\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/></svg>",
-   "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"60\" height=\"60\"><rect x=\"3\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"21\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"39\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"3\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"21\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"39\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"3\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"21\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"39\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/></svg>",
-   "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"60\" height=\"60\"><rect x=\"3\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"21\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"39\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"3\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"21\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"39\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"3\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"21\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"39\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/></svg>",
-   "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"60\" height=\"60\"><rect x=\"3\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"21\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"39\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"3\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"21\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"39\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"3\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"21\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"39\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/></svg>",
-   "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"60\" height=\"60\"><rect x=\"3\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"21\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"39\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"3\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"21\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"39\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"3\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"21\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"39\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/></svg>",
-   "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"60\" height=\"60\"><rect x=\"3\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"21\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"39\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"3\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"21\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"39\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"3\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"21\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"39\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/></svg>",
-   "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"60\" height=\"60\"><rect x=\"3\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"21\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"39\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"3\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"21\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"39\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"3\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"21\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"39\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/></svg>",
-   "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"60\" height=\"60\"><rect x=\"3\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"21\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"39\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"3\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"21\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"39\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"3\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"21\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"39\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/></svg>"
+   "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"72\" height=\"72\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"><line x1=\"30.0\" y1=\"50.0\" x2=\"30.0\" y2=\"10.0\" stroke-width=\"3\"/><polygon points=\"30.0,4.0 36.3,16.4 23.7,16.4\" fill=\"black\"/></svg>",
+   "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"72\" height=\"72\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"><line x1=\"15.9\" y1=\"44.1\" x2=\"44.1\" y2=\"15.9\" stroke-width=\"3\"/><polygon points=\"48.4,11.6 44.1,24.9 35.1,15.9\" fill=\"black\"/></svg>",
+   "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"72\" height=\"72\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"><line x1=\"10.0\" y1=\"30.0\" x2=\"50.0\" y2=\"30.0\" stroke-width=\"3\"/><polygon points=\"56.0,30.0 43.6,36.3 43.6,23.7\" fill=\"black\"/></svg>",
+   "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"72\" height=\"72\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"><line x1=\"10.0\" y1=\"30.0\" x2=\"50.0\" y2=\"30.0\" stroke-width=\"3\"/><polygon points=\"56.0,30.0 43.6,36.3 43.6,23.7\" fill=\"black\"/></svg>",
+   "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"72\" height=\"72\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"><line x1=\"30.0\" y1=\"10.0\" x2=\"30.0\" y2=\"50.0\" stroke-width=\"3\"/><polygon points=\"30.0,56.0 23.7,43.6 36.3,43.6\" fill=\"black\"/></svg>",
+   "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"72\" height=\"72\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"><line x1=\"50.0\" y1=\"30.0\" x2=\"10.0\" y2=\"30.0\" stroke-width=\"3\"/><polygon points=\"4.0,30.0 16.4,23.7 16.4,36.3\" fill=\"black\"/></svg>",
+   "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"72\" height=\"72\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"><line x1=\"15.9\" y1=\"44.1\" x2=\"44.1\" y2=\"15.9\" stroke-width=\"3\"/><polygon points=\"48.4,11.6 44.1,24.9 35.1,15.9\" fill=\"black\"/></svg>",
+   "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"72\" height=\"72\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"><line x1=\"30.0\" y1=\"10.0\" x2=\"30.0\" y2=\"50.0\" stroke-width=\"3\"/><polygon points=\"30.0,56.0 23.7,43.6 36.3,43.6\" fill=\"black\"/></svg>"
   ],
-  "kunci": "C"
+  "kunci": "C",
+  "tata": "matriks"
  },
  {
   "id": "TIU-0105",
@@ -1124,26 +1132,27 @@
   "subtes": "TIU",
   "materi": "Figural Matriks",
   "level": "HOTS",
-  "soal": "Tiap baris berpola. Gambar ke-9 …",
+  "soal": "Perhatikan pola tiap baris atau kolom. Gambar yang tepat untuk kotak ke-9 adalah …",
   "opsi": {
-   "A": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"60\" height=\"60\"><rect x=\"3\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"21\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"39\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"3\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"21\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"39\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"3\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"21\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"39\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/></svg>",
-   "B": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"60\" height=\"60\"><rect x=\"3\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"21\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"39\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"3\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"21\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"39\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"3\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"21\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"39\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/></svg>",
-   "C": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"60\" height=\"60\"><rect x=\"3\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"21\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"39\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"3\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"21\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"39\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"3\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"21\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"39\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/></svg>",
-   "D": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"60\" height=\"60\"><rect x=\"3\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"21\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"39\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"3\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"21\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"39\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"3\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"21\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"39\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/></svg>",
-   "E": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"60\" height=\"60\"><rect x=\"3\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"21\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"39\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"3\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"21\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"39\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"3\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"21\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"39\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/></svg>"
+   "A": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"72\" height=\"72\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"><polygon points=\"30.0,4.0 52.5,43.0 7.5,43.0\" fill=\"none\"/><line x1=\"30\" y1=\"22\" x2=\"30\" y2=\"38\" stroke-width=\"4\"/><line x1=\"22\" y1=\"30\" x2=\"38\" y2=\"30\" stroke-width=\"4\"/></svg>",
+   "B": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"72\" height=\"72\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"><polygon points=\"30.0,4.0 52.5,43.0 7.5,43.0\" fill=\"none\"/><circle cx=\"30\" cy=\"30\" r=\"4\" fill=\"black\"/></svg>",
+   "C": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"72\" height=\"72\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"><circle cx=\"30\" cy=\"30\" r=\"26\" fill=\"none\"/><line x1=\"30\" y1=\"22\" x2=\"30\" y2=\"38\" stroke-width=\"4\"/><line x1=\"22\" y1=\"30\" x2=\"38\" y2=\"30\" stroke-width=\"4\"/></svg>",
+   "D": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"72\" height=\"72\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"><polygon points=\"30.0,4.0 52.5,43.0 7.5,43.0\" fill=\"none\"/><line x1=\"22\" y1=\"30\" x2=\"38\" y2=\"30\" stroke-width=\"4\"/></svg>",
+   "E": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"72\" height=\"72\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"><polygon points=\"30.0,4.0 56.0,30.0 30.0,56.0 4.0,30.0\" fill=\"none\"/><line x1=\"30\" y1=\"22\" x2=\"30\" y2=\"38\" stroke-width=\"4\"/><line x1=\"22\" y1=\"30\" x2=\"38\" y2=\"30\" stroke-width=\"4\"/></svg>"
   },
-  "pembahasan": "Petak gambar kedua dihapus dari gambar pertama.",
+  "pembahasan": "Baris menentukan bentuk luar, kolom menentukan tanda di dalam.",
   "gambar_urut": [
-   "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"60\" height=\"60\"><rect x=\"3\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"21\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"39\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"3\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"21\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"39\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"3\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"21\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"39\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/></svg>",
-   "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"60\" height=\"60\"><rect x=\"3\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"21\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"39\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"3\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"21\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"39\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"3\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"21\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"39\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/></svg>",
-   "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"60\" height=\"60\"><rect x=\"3\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"21\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"39\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"3\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"21\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"39\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"3\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"21\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"39\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/></svg>",
-   "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"60\" height=\"60\"><rect x=\"3\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"21\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"39\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"3\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"21\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"39\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"3\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"21\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"39\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/></svg>",
-   "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"60\" height=\"60\"><rect x=\"3\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"21\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"39\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"3\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"21\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"39\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"3\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"21\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"39\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/></svg>",
-   "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"60\" height=\"60\"><rect x=\"3\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"21\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"39\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"3\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"21\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"39\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"3\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"21\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"39\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/></svg>",
-   "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"60\" height=\"60\"><rect x=\"3\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"21\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"39\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"3\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"21\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"39\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"3\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"21\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"39\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/></svg>",
-   "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"60\" height=\"60\"><rect x=\"3\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"21\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"39\" y=\"3\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"3\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"21\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/><rect x=\"39\" y=\"21\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"3\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"21\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"white\"/><rect x=\"39\" y=\"39\" width=\"18\" height=\"18\" stroke=\"black\" fill=\"black\"/></svg>"
+   "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"72\" height=\"72\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"><polygon points=\"30.0,4.0 56.0,30.0 30.0,56.0 4.0,30.0\" fill=\"none\"/><circle cx=\"30\" cy=\"30\" r=\"4\" fill=\"black\"/></svg>",
+   "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"72\" height=\"72\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"><polygon points=\"30.0,4.0 56.0,30.0 30.0,56.0 4.0,30.0\" fill=\"none\"/><line x1=\"22\" y1=\"30\" x2=\"38\" y2=\"30\" stroke-width=\"4\"/></svg>",
+   "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"72\" height=\"72\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"><polygon points=\"30.0,4.0 56.0,30.0 30.0,56.0 4.0,30.0\" fill=\"none\"/><line x1=\"30\" y1=\"22\" x2=\"30\" y2=\"38\" stroke-width=\"4\"/><line x1=\"22\" y1=\"30\" x2=\"38\" y2=\"30\" stroke-width=\"4\"/></svg>",
+   "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"72\" height=\"72\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"><circle cx=\"30\" cy=\"30\" r=\"26\" fill=\"none\"/><circle cx=\"30\" cy=\"30\" r=\"4\" fill=\"black\"/></svg>",
+   "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"72\" height=\"72\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"><circle cx=\"30\" cy=\"30\" r=\"26\" fill=\"none\"/><line x1=\"22\" y1=\"30\" x2=\"38\" y2=\"30\" stroke-width=\"4\"/></svg>",
+   "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"72\" height=\"72\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"><circle cx=\"30\" cy=\"30\" r=\"26\" fill=\"none\"/><line x1=\"30\" y1=\"22\" x2=\"30\" y2=\"38\" stroke-width=\"4\"/><line x1=\"22\" y1=\"30\" x2=\"38\" y2=\"30\" stroke-width=\"4\"/></svg>",
+   "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"72\" height=\"72\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"><polygon points=\"30.0,4.0 52.5,43.0 7.5,43.0\" fill=\"none\"/><circle cx=\"30\" cy=\"30\" r=\"4\" fill=\"black\"/></svg>",
+   "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 60 60\" width=\"72\" height=\"72\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"><polygon points=\"30.0,4.0 52.5,43.0 7.5,43.0\" fill=\"none\"/><line x1=\"22\" y1=\"30\" x2=\"38\" y2=\"30\" stroke-width=\"4\"/></svg>"
   ],
-  "kunci": "E"
+  "kunci": "A",
+  "tata": "matriks"
  },
  {
   "id": "TKP-0091",

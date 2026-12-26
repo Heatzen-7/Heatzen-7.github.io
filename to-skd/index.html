@@ -8,6 +8,7 @@
 <link rel="stylesheet" href="/assets/css/style.css">
 <script src="/assets/js/main.js" defer></script>
 <style>
+#app h2{scroll-margin-top:5rem}
 #app button{font:inherit;color:var(--fg);background:none;border:1px solid var(--line);padding:.55rem .9rem;cursor:pointer}
 #app button:hover{border-color:var(--y)}
 #app button.utama{background:var(--y);color:#000;border-color:var(--y);font-weight:700}
@@ -17,11 +18,14 @@
 #app .opsi{display:flex;gap:.8rem;width:100%;text-align:left;margin:.5rem 0;align-items:center}
 #app .opsi.pilih{border-color:var(--y);box-shadow:inset 4px 0 var(--y)}
 #app .opsi.benar{border-color:#4ade80}
-.gbr{overflow-x:auto;margin:.75rem 0}.gbr svg,.opsi svg{background:#fff}
+.gbr{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center;margin:.75rem 0}.gbr svg,.opsi svg{background:#fff;display:block;flex:none}
+.gbr.matriks{display:grid;grid-template-columns:repeat(3,max-content)}
+.sel{display:grid;place-items:center;width:80px;height:80px;border:1px solid var(--line)}
+.pasang{display:flex;gap:.4rem;align-items:center}.tanya{font-size:2rem;font-weight:800;color:var(--y)}
 .peta{display:grid;grid-template-columns:repeat(auto-fill,minmax(2.6rem,1fr));gap:.35rem;margin-top:1.5rem}
 #app .peta button{padding:.4rem 0}
 #app .peta .isi{background:#333}#app .peta .ragu{background:var(--y);color:#000}#app .peta .kini{outline:2px solid var(--fg)}
-table{border-collapse:collapse;width:100%}td,th{border-bottom:1px solid var(--line);padding:.55rem;text-align:left}
+table{border-collapse:collapse;width:100%}td,th{border-bottom:1px solid var(--line);padding:.5rem .3rem;text-align:left;font-size:.9rem}
 </style>
 </head>
 <body>
@@ -65,8 +69,7 @@ function ujian(){
   function gambar(){
     const q=soal[st.i]; siap=false; selesaiBtn.textContent='Selesai';
     badan.replaceChildren(el('p',{className:'meta',textContent:`Soal ${st.i+1} dari ${soal.length}, ${q.subtes}: ${q.materi}`}),el('p',{textContent:q.soal}));
-    const g=q.gambar?[q.gambar]:q.gambar_urut;
-    if(g){const d=el('div',{className:'gbr'});d.innerHTML=g.join(' ')+(q.gambar?'':' <b style="font-size:2rem">?</b>');badan.append(d)}
+    if(q.gambar_urut) badan.append(papan(q));
     for(const k of 'ABCDE'){const b=tombol('',()=>{st.j[st.i]=k;simpan();gambar()},'opsi'+(st.j[st.i]===k?' pilih':''));
       b.append(el('b',{textContent:k}),isi(el('span'),q.opsi[k]));badan.append(b)}
     const ke=n=>{st.i=n;simpan();gambar()};
@@ -78,6 +81,13 @@ function ujian(){
   function waktu(){const s=Math.max(0,Math.ceil((st.akhir-Date.now())/1000));
     jam.textContent=`${String(s/60|0).padStart(2,'0')}:${String(s%60).padStart(2,'0')}`;if(!s)selesai()}
   gambar();tick=setInterval(waktu,500);waktu();
+}
+// matriks disusun 3×3, analogi A : B = C : ?, serial berderet
+function papan(q){
+  const t='<span class="tanya">?</span>', g=q.gambar_urut, d=el('div',{className:'gbr '+(q.tata||'serial')});
+  const sel=x=>`<span class="sel">${x}</span>`, c=[...g.map(sel),sel(t)];
+  d.innerHTML=q.tata==='analogi'?`<span class="pasang">${c[0]}<b>:</b>${c[1]}</span><b>=</b><span class="pasang">${c[2]}<b>:</b>${c[3]}</span>`:c.join('');
+  return d;
 }
 function skor(){const t={TWK:0,TIU:0,TKP:0};paket[st.p].forEach((q,n)=>t[q.subtes]+=nilai(q,st.j[n]));return t}
 function selesai(){
@@ -91,16 +101,21 @@ function hasil(){
   tabel.innerHTML='<tr><th>Subtes<th>Skor<th>Ambang batas<th>Status</tr>'+Object.keys(AMBANG).map(k=>`<tr><td>${k}<td>${t[k]}<td>${AMBANG[k]}<td>${t[k]>=AMBANG[k]?'Tercapai':'Belum'}`).join('');
   app.replaceChildren(el('h1',{textContent:`${t.TWK+t.TIU+t.TKP} / 550`}),
     el('p',{className:'lead',textContent:lulus?'Ketiga ambang batas tercapai.':'Ada ambang batas yang belum tercapai.'}),
-    tabel,el('p',{},tombol('Kembali ke daftar paket',beranda,'utama')),el('h2',{textContent:'Pembahasan'}));
-  paket[st.p].forEach((q,n)=>{
-    const d=el('details',{className:'baris'},el('summary',{textContent:`${n+1}. ${q.subtes}, poin ${nilai(q,st.j[n])}: ${q.soal}`}));
+    tabel,el('p',{},tombol('Kembali ke daftar paket',beranda,'utama')));
+  // dua kelompok: salah (termasuk kosong dan TKP di bawah 5) di atas, benar di bawah
+  const semua=paket[st.p].map((q,n)=>({q,n}));
+  const grup=[['Salah atau belum maksimal',semua.filter(x=>nilai(x.q,st.j[x.n])<5)],['Dijawab benar',semua.filter(x=>nilai(x.q,st.j[x.n])===5)]];
+  const judul=grup.map(([nama,isiGrup])=>el('h2',{textContent:`${nama} (${isiGrup.length})`}));
+  app.append(el('p',{},...grup.flatMap(([nama,g],i)=>[tombol(`${nama} (${g.length})`,()=>judul[i].scrollIntoView({behavior:'smooth'})),' '])));
+  grup.forEach(([,isiGrup],i)=>{ app.append(judul[i]); isiGrup.forEach(({q,n})=>{
+    const d=el('details',{className:'baris'},el('summary',{textContent:`${n+1}. ${q.subtes}, poin ${nilai(q,st.j[n])}${st.j[n]?'':' (kosong)'}: ${q.soal}`}));
     d.style.display='block';
     d.addEventListener('toggle',()=>{ if(!d.open||d.children.length>1) return;
-      const g=q.gambar?[q.gambar]:q.gambar_urut; if(g){const x=el('div',{className:'gbr'});x.innerHTML=g.join(' ');d.append(x)}
+      if(q.gambar_urut) d.append(papan(q));
       for(const k of 'ABCDE'){const o=el('div',{className:'opsi'+(st.j[n]===k?' pilih':'')+(q.kunci===k||q.skor?.[k]===5?' benar':'')});
         o.append(el('b',{textContent:k}),isi(el('span'),q.opsi[k]),el('span',{className:'meta',textContent:(q.skor?`skor ${q.skor[k]}`:q.kunci===k?'kunci':'')+(st.j[n]===k?' (jawaban Anda)':'')}));d.append(o)}
       d.append(el('p',{textContent:q.pembahasan}));});
-    app.append(d)});
+    app.append(d)}); });
   scrollTo(0,0);
 }
 fetch('data/daftar.json').then(r=>r.json())
