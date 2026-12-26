@@ -1,19 +1,19 @@
 {
  "items": [
   {
+   "sha": "2dfecd363526ca9a19871659b0ff1cd17f61a16e",
+   "tanggal": "2026-12-26T23:26:44Z",
+   "kategori": "Anime",
+   "judul": "Daftar anime dan manga diperbarui",
+   "url": "/anime-list/",
+   "ringkasan": ""
+  },
+  {
    "sha": "a429c988b4284a85b782bb2146ed9d20749c3a2d",
    "tanggal": "2026-12-26T21:10:23+07:00",
    "kategori": "Projects",
    "judul": "PDF baru ditambahkan",
    "url": "/projects/",
-   "ringkasan": ""
-  },
-  {
-   "sha": "0f75c3a22775f7e4341711017ba2306b1147162d",
-   "tanggal": "2026-12-25T23:45:38Z",
-   "kategori": "Anime",
-   "judul": "Daftar anime dan manga diperbarui",
-   "url": "/anime-list/",
    "ringkasan": ""
   },
   {
