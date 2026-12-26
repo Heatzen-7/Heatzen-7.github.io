@@ -1,6 +1,14 @@
 {
  "items": [
   {
+   "sha": "a429c988b4284a85b782bb2146ed9d20749c3a2d",
+   "tanggal": "2026-12-26T21:10:23+07:00",
+   "kategori": "Projects",
+   "judul": "PDF baru ditambahkan",
+   "url": "/projects/",
+   "ringkasan": ""
+  },
+  {
    "sha": "0f75c3a22775f7e4341711017ba2306b1147162d",
    "tanggal": "2026-12-25T23:45:38Z",
    "kategori": "Anime",
@@ -13,14 +21,6 @@
    "tanggal": "2026-12-25T21:04:14+07:00",
    "kategori": "Projects",
    "judul": "Halaman Projects diperbarui",
-   "url": "/projects/",
-   "ringkasan": ""
-  },
-  {
-   "sha": "492c63f64c72be41f4ea7f53320648e3ce927f6e",
-   "tanggal": "2026-12-25T21:02:20+07:00",
-   "kategori": "Projects",
-   "judul": "PDF baru ditambahkan",
    "url": "/projects/",
    "ringkasan": ""
   },
