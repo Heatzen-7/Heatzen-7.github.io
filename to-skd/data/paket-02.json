@@ -659,8 +659,8 @@
    "D": "S dan U",
    "E": "R dan S"
   },
-  "pembahasan": "Sisa dua kursi di tim P harus R–S, sebab T dan U dipisah.",
-  "kunci": "E"
+  "pembahasan": "R-S satu tim sementara T dan U beda tim, otomatis salah satu tim memuat 4 orang.",
+  "kunci": "A"
  },
  {
   "id": "TIU-0045",
