@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Latihan JLPT N5–N3 | Ikhsanudin Muhammad Nurzaini</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&display=swap">
+<link rel="stylesheet" href="/assets/css/style.css">
+<script src="/assets/js/main.js" defer></script>
+<style>
+.soal,.opsi,summary{font-family:"Bricolage Grotesque","Hiragino Sans","Noto Sans JP","Yu Gothic",sans-serif;line-height:2}
+rt{font-size:.55em}
+#app button,#app .tbl,#app input{font:inherit;color:var(--fg);background:none;border:1px solid var(--line);padding:.55rem .9rem;cursor:pointer;text-decoration:none;display:inline-block}
+#app button:hover,#app .tbl:hover{border-color:var(--y)}
+#app .utama{background:var(--y);color:#000;border-color:var(--y);font-weight:700}
+#app input{width:100%;box-sizing:border-box;cursor:text}
+#app h2{scroll-margin-top:5rem}
+.baris{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;justify-content:space-between;padding:.8rem 0;border-bottom:1px solid var(--line)}
+.soal{white-space:pre-line;font-size:1.15rem}
+#app .opsi{display:flex;gap:.8rem;width:100%;text-align:left;margin:.5rem 0;box-sizing:border-box;border:1px solid var(--line);padding:.6rem .9rem}
+#app .opsi.pilih{border-color:var(--y);box-shadow:inset 4px 0 var(--y)}
+#app .opsi.benar{border-color:#4ade80}
+.peta{display:grid;grid-template-columns:repeat(auto-fill,minmax(2.6rem,1fr));gap:.35rem;margin-top:1.5rem}
+#app .peta button{padding:.4rem 0}
+#app .peta .isi{background:#333}#app .peta .kini{outline:2px solid var(--fg)}
+details{padding:.7rem 0;border-bottom:1px solid var(--line)}
+table{border-collapse:collapse;width:100%}td,th{border-bottom:1px solid var(--line);padding:.5rem .3rem;text-align:left}
+</style>
+</head>
+<body>
+<header id="site-header"></header>
+<main><div id="app">Memuat…</div></main>
+<script>
+const app=document.getElementById('app'), PDF='/assets/pdf/aboutnihon.pdf';
+const LV=[['LOTS',1],['MOTS',2],['HOTS',3]], lv=i=>LV[i/33|0];
+let daftar=[], cari='';
+const cache={};
+function el(t,p={},...a){const e=Object.assign(document.createElement(t),p);e.append(...a);return e}
+const teks=s=>s.split(/\{([^{}|]*\|[^{}]*)\}/).map((p,i)=>{if(i%2===0)return p;const [a,b]=p.split('|');return el('ruby',{},a,el('rt',{textContent:b}))});
+const tombol=(t,f,c='')=>el('button',{type:'button',textContent:t,onclick:f,className:c});
+const ambil=u=>fetch(u,{cache:'no-cache'}).then(r=>{if(!r.ok)throw r.status;return r.json()});
+const soalBab=async n=>{const f=(n-1)/10|0;cache[f]??=await ambil(`data/soal-${f}.json`);return cache[f][n]};
+// jawaban hanya disimpan sementara selama tab terbuka, nilai tidak disimpan
+const baca=n=>{try{return JSON.parse(sessionStorage.getItem('jlpt-'+n))}catch{return null}};
+const tulis=(n,v)=>{try{v?sessionStorage.setItem('jlpt-'+n,JSON.stringify(v)):sessionStorage.removeItem('jlpt-'+n)}catch{}};
+
+function beranda(){
+  const isi=el('div');
+  const kotak=el('input',{placeholder:'Cari bab: nomor atau judul',value:cari,oninput:()=>{cari=kotak.value;saring()}});
+  function saring(){
+    const k=cari.trim().toLowerCase(); let g='';
+    isi.replaceChildren();
+    daftar.forEach(([j,grup],i)=>{
+      if(k&&!`${i+1} ${j} ${grup}`.toLowerCase().includes(k)) return;
+      if(grup!==g) isi.append(el('h2',{textContent:g=grup}));
+      isi.append(el('div',{className:'baris'},el('span',{textContent:`${i+1}. ${j}`}),tombol('Buka',()=>location.hash=i+1)));
+    });
+    if(!isi.children.length) isi.append(el('p',{textContent:'Bab tidak ditemukan.'}));
+  }
+  app.replaceChildren(el('h1',{textContent:'Latihan JLPT N5–N3'}),
+    el('p',{className:'lead',textContent:'145 paket, satu paket per bab, 99 soal, tanpa batas waktu.'}),kotak,isi);
+  saring();
+}
+function bab(n){
+  const [judul,grup,hal]=daftar[n-1], lama=baca(n);
+  const pdf=el('a',{className:'tbl',textContent:'Akses materi',href:`${PDF}#page=${hal}`,target:'_blank',rel:'noopener'});
+  app.replaceChildren(el('p',{className:'meta',textContent:grup}),el('h1',{textContent:`Bab ${n}: ${judul}`}),
+    el('p',{textContent:'33 soal LOTS, 33 MOTS, dan 33 HOTS. Tanpa batas waktu.'}),
+    el('p',{},pdf,' ',tombol(lama?'Lanjutkan tes':'Mulai tes',()=>tes(n),'utama')),
+    el('p',{className:'meta',textContent:`Materi bab ini mulai di halaman ${hal} pada PDF.`}),
+    el('p',{},tombol('Daftar bab',()=>location.hash='')));
+}
+async function tes(n){
+  const soal=await soalBab(n), st=baca(n)||{i:0,j:{}};
+  const badan=el('div'), peta=el('div',{className:'peta'}); let yakin=false;
+  const akhir=tombol('Selesai',()=>{const kosong=soal.length-Object.keys(st.j).length;
+    if(kosong&&!yakin){yakin=true;akhir.textContent=`${kosong} belum dijawab. Tekan lagi`;return}
+    tulis(n,null);hasil(n,soal,st.j)});
+  app.replaceChildren(el('div',{className:'baris'},tombol('Keluar',()=>bab(n)),akhir),badan,peta);
+  function ke(i){st.i=Math.max(0,Math.min(soal.length-1,i));tulis(n,st);gambar()}
+  function gambar(){
+    const [s,o]=soal[st.i]; yakin=false; akhir.textContent='Selesai';
+    badan.replaceChildren(el('p',{className:'meta',textContent:`Bab ${n}, soal ${st.i+1} dari ${soal.length}, ${lv(st.i)[0]}`}),el('p',{className:'soal'},...teks(s)));
+    o.forEach((t,k)=>{badan.append(tombol('',()=>{st.j[st.i]=k;tulis(n,st);gambar()},'opsi'+(st.j[st.i]===k?' pilih':'')));
+      badan.lastChild.append(el('b',{textContent:'ABCD'[k]}),el('span',{},...teks(t)))});
+    badan.append(el('div',{className:'baris'},tombol('Sebelumnya',()=>ke(st.i-1)),tombol('Berikutnya',()=>ke(st.i+1),'utama')));
+    peta.replaceChildren(...soal.map((_,i)=>tombol(i+1,()=>ke(i),(i in st.j?'isi':'')+(i===st.i?' kini':''))));
+  }
+  gambar();scrollTo(0,0);
+}
+function hasil(n,soal,j){
+  const benar=i=>j[i]===soal[i][2];
+  const semua=soal.map((q,i)=>i), poin=semua.filter(benar).reduce((a,i)=>a+lv(i)[1],0);
+  const tabel=el('table');
+  tabel.innerHTML='<tr><th>Tingkat<th>Benar<th>Poin</tr>'+LV.map(([nama,b],t)=>{const x=semua.slice(t*33,t*33+33).filter(benar).length;return `<tr><td>${nama} (${b} poin)<td>${x}/33<td>${x*b}/${33*b}`}).join('');
+  const grup=[['Dijawab salah atau kosong',semua.filter(i=>!benar(i))],['Dijawab benar',semua.filter(benar)]];
+  const judul=grup.map(([g,d])=>el('h2',{textContent:`${g} (${d.length})`}));
+  app.replaceChildren(el('h1',{textContent:`Nilai ${Math.round(poin/198*100)} / 100`}),
+    el('p',{className:'lead',textContent:`Bab ${n}: ${poin} dari 198 poin. Nilai ini tidak disimpan.`}),tabel,
+    el('p',{},...grup.flatMap(([g,d],k)=>[tombol(`${g} (${d.length})`,()=>judul[k].scrollIntoView({behavior:'smooth'})),' '])),
+    el('p',{},tombol('Ulangi',()=>tes(n),'utama'),' ',tombol('Daftar bab',()=>location.hash='')));
+  grup.forEach(([,daf],k)=>{app.append(judul[k]);daf.forEach(i=>{
+    const [s,o,kunci,why]=soal[i];
+    const d=el('details',{},el('summary',{},`${i+1}. ${lv(i)[0]}${i in j?'':' (kosong)'}: `,...teks(s)));
+    d.addEventListener('toggle',()=>{if(!d.open||d.children.length>1)return;
+      o.forEach((t,x)=>d.append(el('div',{className:'opsi'+(j[i]===x?' pilih':'')+(x===kunci?' benar':'')},el('b',{textContent:'ABCD'[x]}),el('span',{},...teks(t),(x===kunci?' (kunci)':'')+(j[i]===x?' (jawaban Anda)':'')))));
+      d.append(el('p',{},...teks(why||'Tidak ada pembahasan tertulis untuk soal ini.')))});
+    app.append(d)})});
+  scrollTo(0,0);
+}
+function rute(){const n=+location.hash.slice(1);daftar[n-1]?bab(n):beranda();scrollTo(0,0)}
+ambil('data/daftar.json').then(d=>{daftar=d;onhashchange=rute;rute()}).catch(()=>app.textContent='Data gagal dimuat. Muat ulang halaman.');
+</script>
+</body>
+</html>
