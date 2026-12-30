@@ -651,16 +651,16 @@
   "subtes": "TIU",
   "materi": "Analitis",
   "level": "HOTS",
-  "soal": "P, Q, R, S, T, U dibagi dua tim beranggota tiga. P dan Q berbeda tim; R dan S satu tim; T dan U berbeda tim. Rekan setim P adalah …",
+  "soal": "P, Q, R, S, T, U dibagi dua tim beranggota tiga. P dan Q berbeda tim; R dan S satu tim; T satu tim dengan Q. Rekan setim P adalah …",
   "opsi": {
-   "A": "tidak dapat ditentukan",
-   "B": "R dan T",
-   "C": "T dan U",
-   "D": "S dan U",
-   "E": "R dan S"
+   "A": "S dan U",
+   "B": "R dan U",
+   "C": "tidak dapat ditentukan",
+   "D": "R dan S",
+   "E": "T dan U"
   },
-  "pembahasan": "R-S satu tim sementara T dan U beda tim, otomatis salah satu tim memuat 4 orang.",
-  "kunci": "A"
+  "pembahasan": "Tim Q sudah berisi Q dan T, sisa satu kursi, sehingga R dan S harus di tim P.",
+  "kunci": "D"
  },
  {
   "id": "TIU-0045",

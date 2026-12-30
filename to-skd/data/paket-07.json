@@ -1968,7 +1968,7 @@
    "A": "Tolak karena bukan bagian uraian jabatan Anda",
    "B": "Terima lalu kerjakan semuanya dengan ketelitian berkurang",
    "C": "Terima dan selesaikan yang lama kapan saja sempat",
-   "D": "Fokus pada pemulihan tanpa mencari kambing hitam",
+   "D": "Tunjukkan beban saat ini dan minta keputusan apa yang digeser",
    "E": "Terima lalu serahkan diam-diam kepada tenaga magang"
   },
   "pembahasan": "Penolakan atau penerimaan buta sama-sama merugikan; prioritas diputuskan bersama.",
@@ -2057,7 +2057,7 @@
   "level": "HOTS",
   "soal": "Kenalan mengaku ingin keluar dari kelompok yang merencanakan kekerasan dan takut melapor.",
   "opsi": {
-   "A": "Ajak dialog dan kegiatan lintas unit tanpa mencap",
+   "A": "Dampingi ia menghubungi aparat atau lembaga berwenang yang dapat melindunginya",
    "B": "Minta ia bertahan dulu untuk mengumpulkan bukti",
    "C": "Sebarkan pengakuannya agar kelompok itu takut",
    "D": "Jauhi ia demi keselamatan keluarga Anda",
@@ -2107,7 +2107,7 @@
    "B": "Batalkan seluruh kampanye moderasi",
    "C": "Biarkan dan tanggapi bila ada yang protes",
    "D": "Setujui karena tujuannya melawan radikalisme",
-   "E": "Tolak kriterianya, usulkan indikator perilaku"
+   "E": "Minta diubah agar menyasar perilaku kekerasan, bukan identitas, sebelum disebar"
   },
   "pembahasan": "Pesan antikekerasan tidak boleh memicu permusuhan.",
   "skor": {
