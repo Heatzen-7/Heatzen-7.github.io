@@ -1,6 +1,36 @@
 {
  "anime": [
   {
+   "id": 64084,
+   "title": "Sekai Saikyou no Majo, Hajimemashita",
+   "image": "https://cdn.myanimelist.net/images/anime/1341/159753.jpg",
+   "url": "https://myanimelist.net/anime/64084",
+   "status": "completed",
+   "score": 0,
+   "progress": 12,
+   "total": 12
+  },
+  {
+   "id": 64534,
+   "title": "Koori no Jouheki 2nd Season",
+   "image": "https://cdn.myanimelist.net/images/anime/1963/159754.webp",
+   "url": "https://myanimelist.net/anime/64534",
+   "status": "completed",
+   "score": 0,
+   "progress": 13,
+   "total": 13
+  },
+  {
+   "id": 61578,
+   "title": "Seitokai ni mo Ana wa Aru!",
+   "image": "https://cdn.myanimelist.net/images/anime/1877/160134.jpg",
+   "url": "https://myanimelist.net/anime/61578",
+   "status": "completed",
+   "score": 0,
+   "progress": 12,
+   "total": 12
+  },
+  {
    "id": 63754,
    "title": "Shiotaiou no Satou-san ga Ore ni dake Amai",
    "image": "https://cdn.myanimelist.net/images/anime/1160/160129.jpg",
@@ -33,7 +63,7 @@
   {
    "id": 8675,
    "title": "Seitokai Yakuindomo",
-   "image": "https://cdn.myanimelist.net/images/anime/4/75550.webp",
+   "image": "https://cdn.myanimelist.net/images/anime/4/75550.jpg",
    "url": "https://myanimelist.net/anime/8675",
    "status": "completed",
    "score": 0,
@@ -73,7 +103,7 @@
   {
    "id": 28677,
    "title": "Yamada-kun to 7-nin no Majo",
-   "image": "https://cdn.myanimelist.net/images/anime/2/73700.jpg",
+   "image": "https://cdn.myanimelist.net/images/anime/2/73700.webp",
    "url": "https://myanimelist.net/anime/28677",
    "status": "completed",
    "score": 0,
@@ -83,42 +113,12 @@
   {
    "id": 6512,
    "title": "Nyan Koi!",
-   "image": "https://cdn.myanimelist.net/images/anime/10/18299.jpg",
+   "image": "https://cdn.myanimelist.net/images/anime/10/18299.webp",
    "url": "https://myanimelist.net/anime/6512",
    "status": "completed",
    "score": 0,
    "progress": 12,
    "total": 12
-  },
-  {
-   "id": 53439,
-   "title": "Boushoku no Berserk",
-   "image": "https://cdn.myanimelist.net/images/anime/1951/138462.jpg",
-   "url": "https://myanimelist.net/anime/53439",
-   "status": "completed",
-   "score": 0,
-   "progress": 12,
-   "total": 12
-  },
-  {
-   "id": 52482,
-   "title": "Sasaki to Pii-chan",
-   "image": "https://cdn.myanimelist.net/images/anime/1624/139672.jpg",
-   "url": "https://myanimelist.net/anime/52482",
-   "status": "completed",
-   "score": 0,
-   "progress": 12,
-   "total": 12
-  },
-  {
-   "id": 60310,
-   "title": "Mairimashita! Iruma-kun 4th Season",
-   "image": "https://cdn.myanimelist.net/images/anime/1434/154048.jpg",
-   "url": "https://myanimelist.net/anime/60310",
-   "status": "completed",
-   "score": 0,
-   "progress": 24,
-   "total": 24
   }
  ],
  "manga": [
@@ -205,7 +205,7 @@
   {
    "id": 198008,
    "title": "Koi wa Nail ja Kakusenai",
-   "image": "https://cdn.myanimelist.net/images/manga/2/352154.jpg",
+   "image": "https://cdn.myanimelist.net/images/manga/2/352154.webp",
    "url": "https://myanimelist.net/manga/198008",
    "status": "reading",
    "score": 0,
