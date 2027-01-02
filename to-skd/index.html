@@ -8,7 +8,7 @@
 <link rel="stylesheet" href="/assets/css/style.css">
 <script src="/assets/js/main.js" defer></script>
 <style>
-#app h2{scroll-margin-top:5rem}
+#app h2{scroll-margin-top:5rem}#app p{white-space:pre-line;line-height:1.7}
 #app button{font:inherit;color:var(--fg);background:none;border:1px solid var(--line);padding:.55rem .9rem;cursor:pointer}
 #app button:hover{border-color:var(--y)}
 #app button.utama{background:var(--y);color:#000;border-color:var(--y);font-weight:700}
@@ -108,9 +108,10 @@ function hasil(){
   const judul=grup.map(([nama,isiGrup])=>el('h2',{textContent:`${nama} (${isiGrup.length})`}));
   app.append(el('p',{},...grup.flatMap(([nama,g],i)=>[tombol(`${nama} (${g.length})`,()=>judul[i].scrollIntoView({behavior:'smooth'})),' '])));
   grup.forEach(([,isiGrup],i)=>{ app.append(judul[i]); isiGrup.forEach(({q,n})=>{
-    const d=el('details',{className:'baris'},el('summary',{textContent:`${n+1}. ${q.subtes}, poin ${nilai(q,st.j[n])}${st.j[n]?'':' (kosong)'}: ${q.soal}`}));
+    const d=el('details',{className:'baris'},el('summary',{textContent:`${n+1}. ${q.subtes}, poin ${nilai(q,st.j[n])}${st.j[n]?'':' (kosong)'}: ${q.soal.length>90?q.soal.slice(0,90)+'…':q.soal}`}));
     d.style.display='block';
     d.addEventListener('toggle',()=>{ if(!d.open||d.children.length>1) return;
+      if(q.soal.length>90) d.append(el('p',{textContent:q.soal}));
       if(q.gambar_urut) d.append(papan(q));
       for(const k of 'ABCDE'){const o=el('div',{className:'opsi'+(st.j[n]===k?' pilih':'')+(q.kunci===k||q.skor?.[k]===5?' benar':'')});
         o.append(el('b',{textContent:k}),isi(el('span'),q.opsi[k]),el('span',{className:'meta',textContent:(q.skor?`skor ${q.skor[k]}`:q.kunci===k?'kunci':'')+(st.j[n]===k?' (jawaban Anda)':'')}));d.append(o)}
